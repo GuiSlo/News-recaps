@@ -1,0 +1,349 @@
+{
+  "date": "2026-12-04",
+  "confirmed_date_banner": "Data confermata: 04/12/2026. Solo notizie 03/12/2026 – 04/12/2026.",
+  "edition_summary": "Giornata segnata dal confronto Meloni–von der Leyen sul bilancio UE 2028-2034 e dallo sciopero generale in Italia; all'estero riflettori su NATO a Bruxelles, attrito USA–Regno Unito sullo streaming BBC, esplosione a Sarov e vertice ECO a Teheran.",
+  "generated_at": "2026-12-04T14:48:00+01:00",
+  "model": "edizione-iniziale-verificata",
+  "events": [
+    {
+      "id": "roma-meloni-von-der-leyen-bilancio-ue",
+      "category": "italia",
+      "title": "Vertice Meloni–von der Leyen a Roma: paletti italiani sul bilancio UE",
+      "summary": "A Palazzo Chigi la premier Giorgia Meloni e la presidente della Commissione europea Ursula von der Leyen hanno affrontato il negoziato sul bilancio UE 2028-2034 in vista del Consiglio europeo di metà dicembre [1][2]. L'Italia chiede un accordo equilibrato rifiutando maggiori oneri a scapito di PAC e coesione, mentre Bruxelles certifica i 572 obiettivi del PNRR sbloccando la rata finale da 28,4 miliardi [1][3].",
+      "published_window": "03–04/12/2026",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "context_box": {
+        "place_context": "Palazzo Chigi a Roma ha ospitato il bilaterale dopo le tappe della presidente UE a Parigi e Monaco di Baviera per mediare tra le capitali europee.",
+        "key_figures": [
+          {
+            "name": "Giorgia Meloni",
+            "role": "Presidente del Consiglio dei ministri italiano",
+            "brief_bio": "Leader di Fratelli d'Italia alla guida della coalizione di centrodestra dal 2022, guida la linea negoziale italiana sui fondi europei."
+          },
+          {
+            "name": "Ursula von der Leyen",
+            "role": "Presidente della Commissione europea",
+            "brief_bio": "Esponente del PPE al secondo mandato alla guida dell'esecutivo UE, impegnata a chiudere l'intesa sul bilancio pluriennale."
+          }
+        ],
+        "politics_and_bias": "Roma difende i fondi agricoli e regionali tradizionali contro spinte di alcuni Paesi contributori netti verso un bilancio più centralizzato su difesa e competitività; i dossier industriali toccano anche ETS e settore auto.",
+        "acronyms": [
+          {
+            "term": "QFP",
+            "meaning": "Quadro Finanziario Pluriennale: il bilancio a lungo termine dell'Unione europea (qui riferito al ciclo 2028-2034)."
+          },
+          {
+            "term": "PAC",
+            "meaning": "Politica Agricola Comune: principale capitolo di sostegno UE al settore agricolo."
+          },
+          {
+            "term": "PNRR",
+            "meaning": "Piano Nazionale di Ripresa e Resilienza finanziato con fondi europei post-pandemia."
+          },
+          {
+            "term": "ETS",
+            "meaning": "Emissions Trading System: mercato europeo delle quote di emissione di CO2."
+          }
+        ],
+        "background": "L'incontro precede il Consiglio europeo di dicembre chiamato a impostare le priorità finanziarie dell'UE per il prossimo settennato, mentre l'OCSE ha contestualmente stimato la crescita italiana al 0,8% nel 2026 con deficit sotto il 3%."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Askanews",
+          "title": "Vertice Meloni-von der Leyen sul bilancio UE a Palazzo Chigi",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECSXrzc4_zqt0--6kQ7paz5W2Jsgr2r4DcAllXdjKWwuZYXu46CD0JM4Nx-o_AnTsq_MuUlWvClyVCbE6yu4A2stncD7KDD29O-hJmqggZrZ2rRrdoEs-RvY4ewOMR2s5soAFO83joQc8-9T8zxo-nUt3zmD_fTYZVrLYv_GLgLZyEgJBoE0YVQ8_jl_xB0IaDycYPUxA=",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "AGI",
+          "title": "Negoziato Quadro finanziario pluriennale UE 2028-2034",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRjIKEgHHeUY2MwN4bCCQiXD_zbTDa-BXZKYEWj1ceigrjAm5_ww5-kITjoWvbLs_LB4qmgSYazl9y_swLCITQyGddDL26BJ_-Hliq5UY1j3UeAT0KJExiFsjVYgeRK-sUnYdjLZ8ibBxW30AoCp4xL7AItLs061zUab-vk5owlCSjulPxKJErmAqwvA==",
+          "language": "it"
+        },
+        {
+          "index": 3,
+          "name": "Spes Academy",
+          "title": "PNRR e dossier industriali al confronto di Roma",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF8xkxGdc3K_jZ0thXcfu6zHrfFNMtMtmyau-QmPpXtuvtHcrW1fQWmlNdevGSULNtsuhvErPRITnKu8fzgJ07E3L-_lVFp3NMyLd2mJ9B_PNopSWHaOweYgP26Ckipqs-dVxX8bqk5K62pSY68_9u6UAAcefg6rxHdy64-8FmLDt2HFQ864i7gi0Gcy61UZMvFxFG1QauupmRX8u1AOxQaDVYxPekPQeDU18=",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "italia-sciopero-generale-sindacati-base",
+      "category": "italia",
+      "title": "Sciopero generale dei sindacati di base: disagi su trasporti e servizi",
+      "summary": "La giornata del 4 dicembre è segnata dallo sciopero generale proclamato dalle sigle di base CUB, SGB e USB che interessa trasporto ferroviario, bus, metropolitane, scuola e servizi pubblici [1][2]. Cortei contro carovita e politiche di bilancio si svolgono a Milano, Roma, Genova e Firenze, con momenti di tensione durante le manifestazioni studentesche [1].",
+      "published_window": "04/12/2026",
+      "location": {
+        "name": "Milano",
+        "country": "Italia",
+        "lat": 45.4642,
+        "lng": 9.19
+      },
+      "context_box": {
+        "place_context": "Le mobilitazioni toccano i principali snodi urbani italiani, inclusa Milano dove lo sciopero coinvolge anche il Teatro alla Scala nell'anteprima giovani.",
+        "key_figures": [
+          {
+            "name": "Sindacati di base (CUB, SGB, USB)",
+            "role": "Organizzazioni sindacali autonome promotrici della protesta",
+            "brief_bio": "Sigle extraconfederali che agiscono spesso in autonomia rispetto a CGIL, CISL e UIL su salari, contratti e servizi pubblici."
+          }
+        ],
+        "politics_and_bias": "I promotori contestano manovra economica, inflazione e spese per sicurezza/difesa chiedendo aumenti salariali e investimenti su welfare e trasporto pubblico; la mobilitazione evidenzia la distanza tra sindacalismo di base e politiche dell'esecutivo.",
+        "acronyms": [
+          {
+            "term": "USB",
+            "meaning": "Unione Sindacale di Base: confederazione sindacale autonoma italiana."
+          },
+          {
+            "term": "CUB",
+            "meaning": "Confederazione Unitaria di Base: organizzazione sindacale di base."
+          },
+          {
+            "term": "SGB",
+            "meaning": "Sindacato Generale di Base."
+          }
+        ],
+        "background": "Lo sciopero si inserisce nel confronto d'autunno sulla legge di bilancio, sulle tariffe energetiche e sul potere d'acquisto delle famiglie italiane."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Il Fatto Quotidiano",
+          "title": "Sciopero generale del 4 dicembre: trasporti, scuola e cortei nelle città",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJzeBeORn1FDyDm5fjX7YsZE0PcMY0tZ-SDT-IjDUWDYmzZqoR6yYreQEOMDhjsRHKIBW83goO_Wsic172sWSsHJGotY8Wjvvwc2mGfC5zPE0J3_4XILgAPUS265_1Gnjxv0afCtwS5O7cxPMKWWqaaeK3BpQPuW_GhZlkIXuOgdDuCaX38TvumQl06V7xw6EQ8hgyAO-9-BGIR6sC2afYJg==",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "LumsaNews",
+          "title": "Mobilitazione sindacati di base: settori coinvolti e impatto sui servizi",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFq0yS8hqDSVUeii__Bp_LrpNb_ci5X_QudHJfSUZc7JnWV1QSq6oYNwxlHWcUBLY0p-5sVQvCfq9rBHL0vPWYohEXexC-ahHy6LIcNu5WPA6oSu7Cq6TMiTK65fB8npCCSpCM3T1QnfXZgTVBmp_7esQYJF2w1DCLDBhfGujRx1GBbIvcals3aLwwNpbkilsRaJkF0iCT6CqpXiYY_kQ==",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "bruxelles-nato-rubio-ucraina",
+      "category": "esteri",
+      "title": "Ministeriale NATO a Bruxelles: Rubio avverte su rischi di estensione in Ucraina",
+      "summary": "Alla riunione dei ministri degli Esteri NATO a Bruxelles, il segretario di Stato USA Marco Rubio ha espresso scetticismo sulla volontà di Mosca di negoziare una pace duratura [1][2]. Rubio ha avvertito che droni, missili vaganti e attività ibride possono far estendere il conflitto ad altri Paesi europei, chiedendo all'Europa maggiore condivisione degli oneri di difesa [1][3].",
+      "published_window": "03–04/12/2026",
+      "location": {
+        "name": "Bruxelles",
+        "country": "Belgio",
+        "lat": 50.8503,
+        "lng": 4.3517
+      },
+      "context_box": {
+        "place_context": "Sede del quartier generale dell'Alleanza Atlantica, dove i capi della diplomazia dei Paesi membri coordinano strategia verso Russia e Ucraina.",
+        "key_figures": [
+          {
+            "name": "Marco Rubio",
+            "role": "Segretario di Stato degli Stati Uniti",
+            "brief_bio": "Ex senatore repubblicano della Florida nominato alla guida della diplomazia USA nell'amministrazione Trump."
+          }
+        ],
+        "politics_and_bias": "Washington spinge gli alleati europei ad assumere una quota molto più ampia della propria sicurezza ('burden-sharing') pur mantenendo deterrenza verso Mosca; il Cremlino contesta intanto il ruolo negoziale di capitali europee come Londra e Parigi.",
+        "acronyms": [
+          {
+            "term": "NATO",
+            "meaning": "North Atlantic Treaty Organization: alleanza politico-militare euro-atlantica."
+          }
+        ],
+        "background": "Il vertice arriva in una fase di stallo diplomatico sul conflitto russo-ucraino e di crescenti incidenti nello spazio aereo e infrastrutturale europeo attribuiti a guerra ibrida."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Trieste All News",
+          "title": "NATO a Bruxelles: l'intervento di Rubio su Ucraina e difesa europea",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhJrgI6I8a_z5YZVgggjQOfvxEN9DcRI3V2i8P521dSHmWeAXTvMaaVjCYSeK3E7Q_wD4VMqGdFJmrDp35_rt-9RlikwHqsm-SG4_usYHLYLRk6HvUG4jym-yf7sWe_p7fgdVFovfWYyYp_GBCjSzdNA_n0QQmF0xigL8CrbNXerDAHHcTdv3yfmlzwVd8UTIARfOhpH8=",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Il Fatto Quotidiano",
+          "title": "Negoziati e posizioni USA-Russia alla ministeriale NATO",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIZJWIpIdRRmMFoMb8HsYuYZoVZ-eD8dSsuqgPdiYQpxKmnqcDulH6hqVXPGTSS-xeIcYjLbgpJ6Dm-tyAb6ukxoq8EplCgCT8RLNudFmqh36lvcuEjEK9Q_XVtCShU1wRDTfVSd27LXbto_UDEEA2VBIAmULaanHXzPPsJrZ0VZxfKLoBcWJgHqlu9JE_l5zq",
+          "language": "it"
+        },
+        {
+          "index": 3,
+          "name": "U.S. Department of State",
+          "title": "Secretary Rubio at NATO Foreign Ministers Meeting",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMcBoPI_HMjYDJGY1OF-nOid1p8kHjYyn9wzf1veJORTvo0DeTl_I3KQEBSVxiLthvH8KJ1ZUoMIMoVORSsXKLZyxzYNMsqIxfqn8jdt6r53nOUEpXjV1yox47GnRzK5Ghm9yvlxr0oOgGzcioQinISDIuhpM_bW7cdnOBGnc8wFGyziRU67XB66T1jh4Wq9A=",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "londra-usa-monito-canone-bbc-streaming",
+      "category": "esteri",
+      "title": "Attrito USA–Regno Unito sull'ipotesi di estendere il canone BBC allo streaming",
+      "summary": "Il Dipartimento di Stato statunitense ha formalmente ammonito Londra contro le proposte di applicare il canone televisivo britannico agli utenti di piattaforme streaming come Netflix, Disney+ e Amazon Prime Video [1][2]. Washington ritiene la misura discriminatoria verso aziende americane, mentre la BBC avverte che il modello attuale rischia una 'spirale di declino' [1][2].",
+      "published_window": "04/12/2026",
+      "location": {
+        "name": "Londra",
+        "country": "Regno Unito",
+        "lat": 51.5074,
+        "lng": -0.1278
+      },
+      "context_box": {
+        "place_context": "A Londra governo e parlamento discutono la revisione della Carta Reale della BBC e la sostenibilità del servizio pubblico nell'era on-demand.",
+        "key_figures": [
+          {
+            "name": "BBC Leadership & Governo UK",
+            "role": "Vertici dell'emittente pubblica ed esecutivo britannico",
+            "brief_bio": "L'esecutivo britannico ha precisato che nessuna decisione finale è stata ancora presa, valutando l'impatto sul costo della vita."
+          }
+        ],
+        "politics_and_bias": "La questione intreccia politica culturale britannica (tutela del servizio pubblico contro pressioni sul costo della vita) e politica commerciale USA contro imposte digitali percepite come penalizzanti per le big tech statunitensi.",
+        "acronyms": [
+          {
+            "term": "BBC",
+            "meaning": "British Broadcasting Corporation: radiotelevisione pubblica del Regno Unito finanziata dal licence fee."
+          }
+        ],
+        "background": "Con il calo costante delle famiglie che pagano il canone TV tradizionale, nel Regno Unito sono allo studio formule alternative di finanziamento per il servizio pubblico."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "WKZO / Reuters",
+          "title": "U.S. warns Britain against extending BBC licence fee to streaming users",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEglwC11fWRDjlYN2HgqT4YgTxP8p_GHtarnk68tvqiO1NUBKSB62xbBBdLTa7n5yQzlZqr4jYdatORSyxpH5r_zC_OVa6Pc3BiZRRDWnwIbZZnUB6yEWW_Ov_CuBSvR7kpTIZ2ZpOTdRM_VxAwJ3T-_vzzAQQMJBhbuOx_6-sDg6bVR_8Vj44G4kyLoLPZ2UU33OY=",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Ground News",
+          "title": "US objects to UK proposal on streaming levy for BBC funding",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlhSa90T45H2J2sLs8Yr-walXnNfHd8JXTa--2mNiio-8NwZx3WUBmlPkIHvIdlU4Iq3saNNifI6fLu_mgz_wRyLQUqIQG05K3Z2-ffxmVnUrQky4j7dB7WKKzocKULi7eABx0ZQGED5gy6xmgY3nMoYfiQb9qNrdzep4GcDKiKufeLUPWlCJ3_BZOz-h0bprzkm2IwvzYUyLolWvUNmr2-zbdUktblRjpWHCUYwl6",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "sarov-russia-incidente-centro-nucleare",
+      "category": "sotto_riportata",
+      "title": "Esplosione al centro nucleare di Sarov in Russia: 5 morti, nessuna radiazione",
+      "summary": "Le autorità russe hanno confermato oggi un grave incidente avvenuto nella serata del 3 dicembre al Centro Federale Nucleare di Sarov (oblast di Nižnij Novgorod), costato la vita a cinque dipendenti [1][2]. Secondo Mosca la detonazione accidentale ha riguardato polvere da sparo in un reparto per munizioni convenzionali e i livelli di radioattività sono rimasti normali [2][3].",
+      "published_window": "03–04/12/2026",
+      "location": {
+        "name": "Sarov",
+        "country": "Russia",
+        "lat": 54.9358,
+        "lng": 43.3408
+      },
+      "context_box": {
+        "place_context": "Sarov (nota in epoca sovietica come Arzamas-16) è una città chiusa a circa 370 km a est di Mosca che ospita il principale istituto russo di ricerca e progettazione per le armi nucleari.",
+        "key_figures": [
+          {
+            "name": "Rosatom & Direzione RFNC-VNIIEF",
+            "role": "Agenzia nucleare statale russa e dirigenza del centro",
+            "brief_bio": "Gestiscono il complesso di ricerca di Sarov, sottoposto a stretto segreto militare e industriale."
+          }
+        ],
+        "politics_and_bias": "Essendo Sarov una città chiusa soggetta a restrizioni d'accesso e informazione, le verifiche indipendenti dall'esterno risultano limitate alle dichiarazioni ufficiali russe e al monitoraggio radiologico regionale.",
+        "acronyms": [
+          {
+            "term": "RFNC-VNIIEF",
+            "meaning": "Russian Federal Nuclear Center – All-Russian Research Institute of Experimental Physics: principale centro russo di fisica sperimentale nucleare."
+          }
+        ],
+        "background": "L'incidente avviene mentre gli stabilimenti del complesso militare-industriale russo operano a ritmi elevati dall'inizio del conflitto in Ucraina."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "The Guardian",
+          "title": "Explosion at Russian nuclear weapons research centre in Sarov kills five",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKkhhvyqy-MpygrJuVhUObJ354jIFNFgyLHQaSxUYUqYYepazjWA0Fc0lFZ9w5OyoxCS9E9LufN9Vcmw4xL67kWCci1-e_pPVbGyk2GORTadDMaMXdg0_SPhGVppK9PtpYvykEglhp2YR_X_pWseRjT8lrLpv__rGd8p716Gbk7gkZzguwyucRHZ5JVdT23WcQLefd",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Al Jazeera",
+          "title": "Five killed in blast at Russian nuclear research facility in Sarov",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY4WiXPvS_0SDzJ29srYbCNbJL5p40kYrobGGi2OtLa_jAIhfGOwB5T_CRnShYrHkBPJgDozA9t5P1oRGgWDSRVcjPI35h4Y_GaVb8h0Yfi2Sdi7p_9xo1bDdPvWsetDZ47cY95BJkf3HnlnwbJzemUpbDCKN5sOSbI6c-67kgyPmxHpXLiEOBKrY_crfJPH7scrhoyWoK4PQaln2XApY=",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "CBS News",
+          "title": "Russian authorities report normal radiation after Sarov blast",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgEkkP5pv8BedQuT8stWVQKOcPB95-SHN0VhckXvNcMGSrKA5HhnOTG233hxEagxHezLSGVwrarLTl5Ys9PY0SuvL4bBUxERUPrkNGFpeIcbPm6TA0ai7ApFVq8fyuqgYREGynIAvQKROHcqtMHnJLCHOiVBXeLtYdTX1Q8o3Nfk88",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "teheran-vertice-eco-asia-centrale",
+      "category": "sotto_riportata",
+      "title": "18° Vertice ECO a Teheran: Iran, Turchia, Pakistan e Asia Centrale su commercio e transiti",
+      "summary": "Il 3 e 4 dicembre Teheran ha ospitato per la prima volta dopo 17 anni il vertice dell'Organizzazione per la Cooperazione Economica (ECO), assumendone la presidenza di turno dall'Azerbaigian [1][2]. I 10 Paesi membri hanno discusso corridoi di trasporto, energia e gli obiettivi strategici ECO 2035 per rafforzare gli scambi regionali [1][3].",
+      "published_window": "03–04/12/2026",
+      "location": {
+        "name": "Teheran",
+        "country": "Iran",
+        "lat": 35.6892,
+        "lng": 51.389
+      },
+      "context_box": {
+        "place_context": "Teheran torna a ospitare un vertice di blocco eurasiatico-mediorientale dopo 17 anni, puntando sui corridoi terrestri tra Asia Centrale, Golfo Persico e Turchia.",
+        "key_figures": [
+          {
+            "name": "Masoud Pezeshkian",
+            "role": "Presidente della Repubblica Islamica dell'Iran",
+            "brief_bio": "Assunto alla presidenza di turno dell'ECO per un anno, spinge per piani d'azione triennali su commercio ed energia."
+          },
+          {
+            "name": "Shehbaz Sharif & Emomali Rahmon",
+            "role": "Premier del Pakistan e Presidente del Tagikistan",
+            "brief_bio": "Tra i capi di governo e di Stato presenti di persona insieme a delegazioni di Turchia, Azerbaigian, Asia Centrale e Afghanistan."
+          }
+        ],
+        "politics_and_bias": "Per Teheran l'ECO è uno strumento chiave di integrazione economica con i vicini per attenuare l'impatto delle sanzioni occidentali; i partner bilanciano però i rapporti con l'Iran con le relazioni verso Stati Uniti, Europa e Cina.",
+        "acronyms": [
+          {
+            "term": "ECO",
+            "meaning": "Economic Cooperation Organization: blocco intergovernativo eurasiatico di 10 Paesi (tra cui Iran, Turchia, Pakistan e repubbliche ex sovietiche centroasiatiche)."
+          }
+        ],
+        "background": "Il vertice dà attuazione alla strategia 'ECO Strategic Goals 2035' approvata dal Consiglio dei ministri di Islamabad, mentre ai margini si discute anche di meccanismi valutari comuni."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Iran International",
+          "title": "Iran hosts 18th ECO Summit in Tehran with regional leaders",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJOHC1k6djLQ5PC-aQFG8lqN19fVXGxKJs8ioNJDSDuVK65zAe612N7VqGlDKG1VUe3fE1vAyGl1W7eB7-awu31ffA8w0vcS2Uwr_CwstQbXRPCgvjkMaR0B_Z8_al",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Agenparl",
+          "title": "Vertice ECO a Teheran: cooperazione regionale e obiettivi 2035",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAbZu_UpuEH3fdR1IHeU6oCeLoO-cT9Q1-LW1tEEq7x6VXvUTKNyzc1Rvv9Ayq1W0budaFQ7VNF01MK0OU610siLc9jb7tFvP-BAcy4Xl4pySaD4PvAO40giOO9AN0uFnvTb3bejf2mK79wbrAZVUP_BiWhPwZ41J0ii0aLWXEL0Bd-wXZ5TeysymA",
+          "language": "it"
+        },
+        {
+          "index": 3,
+          "name": "The Nation (Pakistan)",
+          "title": "ECO Summit focuses on trade, transit connectivity and 2035 roadmap",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG32aEORpFW9ooyShQjIyZ2NykOUJP7DjM_5ApPwuMJjcPGO7mAETfpAt3F4puKT-54LRRWOtJIZWa41rHw1QkJiMEP-m3lGl490r5KckxIgGBIoWxFKrb8dfFQwMu-qFge6D0v_shE85rdHyMuN0-XNBa98crThAmnFzJcJ7OQfQ==",
+          "language": "en"
+        }
+      ]
+    }
+  ]
+}

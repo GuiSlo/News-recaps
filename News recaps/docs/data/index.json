@@ -1,0 +1,14 @@
+{
+  "updated_at": "2026-12-04T14:48:51+01:00",
+  "latest_daily": "2026-12-04",
+  "latest_weekly": null,
+  "daily": [
+    {
+      "date": "2026-12-04",
+      "path": "data/daily/2026-12-04.json",
+      "summary": "Giornata segnata dal confronto Meloni–von der Leyen sul bilancio UE 2028-2034 e dallo sciopero generale in Italia; all'estero riflettori su NATO a Bruxelles, attrito USA–Regno Unito sullo streaming BBC, esplosione a Sarov e vertice ECO a Teheran.",
+      "count": 6
+    }
+  ],
+  "weekly": []
+}

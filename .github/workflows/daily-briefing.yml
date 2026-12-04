@@ -1,0 +1,66 @@
+name: Rassegna Quotidiana (24h)
+
+on:
+  schedule:
+    # Copre sia ora solare (UTC+1 -> 05:20 UTC = 06:20 Rome) che ora legale (UTC+2 -> 04:20 UTC = 06:20 Rome).
+    # Lo script verifica l'ora locale Europe/Rome == 6 e salta lo slot non attivo.
+    - cron: "20 4 * * *"
+    - cron: "20 5 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Rigenera anche se l'edizione odierna esiste già"
+        type: boolean
+        default: true
+      date:
+        description: "Data opzionale YYYY-MM-DD (vuoto = oggi Europe/Rome)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  generate-daily:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate daily briefing
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL_DAILY: ${{ vars.GEMINI_MODEL_DAILY || 'gemini-2.5-flash' }}
+        run: |
+          ARGS="--mode daily"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            if [ "${{ inputs.force }}" = "true" ]; then
+              ARGS="$ARGS --force"
+            fi
+            if [ -n "${{ inputs.date }}" ]; then
+              ARGS="$ARGS --date ${{ inputs.date }}"
+            fi
+          else
+            ARGS="$ARGS --target-rome-hour 6"
+          fi
+          python3 -m scripts.generate_briefing $ARGS
+
+      - name: Commit & push new edition
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain docs/data)" ]; then
+            git add docs/data
+            git commit -m "chore(daily): aggiorna rassegna quotidiana"
+            git push
+          else
+            echo "Nessun aggiornamento da committare."
+          fi

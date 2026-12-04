@@ -1,0 +1,18 @@
+{
+  "name": "Cronaca & Geopolitica — Rassegna 24h",
+  "short_name": "Cronaca 24h",
+  "description": "Rassegna stampa quotidiana delle ultime 24 ore e dossier geopolitico domenicale con globo 3D interattivo.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "lang": "it-IT",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
