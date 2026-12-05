@@ -43,7 +43,7 @@ jobs:
       - name: Generate weekly briefing
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL_WEEKLY: ${{ vars.GEMINI_MODEL_WEEKLY || 'gemini-2.5-flash' }}
+          GEMINI_MODEL_WEEKLY: ${{ vars.GEMINI_MODEL_WEEKLY || 'gemini-3.5-flash-lite' }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           SITE_URL: ${{ vars.SITE_URL || 'https://guislo.github.io/News-recaps/' }}
         run: |

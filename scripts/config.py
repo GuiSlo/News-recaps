@@ -16,8 +16,8 @@ INDEX_PATH = DATA_DIR / "index.json"
 
 ROME_TZ = ZoneInfo("Europe/Rome")
 
-DEFAULT_DAILY_MODEL = os.environ.get("GEMINI_MODEL_DAILY", "gemini-2.5-flash")
-DEFAULT_WEEKLY_MODEL = os.environ.get("GEMINI_MODEL_WEEKLY", "gemini-2.5-flash")
+DEFAULT_DAILY_MODEL = os.environ.get("GEMINI_MODEL_DAILY", "gemini-3.5-flash-lite")
+DEFAULT_WEEKLY_MODEL = os.environ.get("GEMINI_MODEL_WEEKLY", "gemini-3.5-flash-lite")
 
 MONTHS_IT = {
     1: "gennaio",
