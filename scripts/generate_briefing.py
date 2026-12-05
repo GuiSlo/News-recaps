@@ -88,31 +88,66 @@ def extract_grounding_sources(response: object) -> list[dict[str, str]]:
     return sources
 
 
+def _list_generate_models(client: object) -> list[str]:
+    """Elenca i model ID validi che supportano generateContent per questa API key."""
+    names: list[str] = []
+    try:
+        for m in client.models.list():
+            actions = getattr(m, "supported_actions", None) or []
+            if "generateContent" in actions or not actions:
+                name = getattr(m, "name", "")
+                if name.startswith("models/"):
+                    name = name.removeprefix("models/")
+                if name and "gemini" in name:
+                    names.append(name)
+    except Exception:  # noqa: BLE001
+        pass
+    return names
+
+
 def _call_gemini(prompt: str, model_name: str, api_key: str) -> tuple[str, list[dict[str, str]]]:
     from google import genai
     from google.genai import errors, types
 
     client = genai.Client(api_key=api_key)
-    try:
-        response = client.models.generate_content(
-            model=model_name,
-            contents=prompt,
-            config=types.GenerateContentConfig(
-                tools=[types.Tool(google_search=types.GoogleSearch())],
-                temperature=0.2,
-            ),
-        )
-    except errors.ClientError as exc:
-        if exc.code == 429:
-            raise RuntimeError(
-                f"Quota Gemini API esaurita o non abilitata per '{model_name}' (429 RESOURCE_EXHAUSTED). "
-                "Verifica i limiti/fatturazione su https://ai.dev/rate-limit (Google Search Grounding "
-                "richiede spesso il tier Pay-as-you-go attivo su Google AI Studio)."
-            ) from exc
-        raise
-    text = response.text or ""
-    grounding = extract_grounding_sources(response)
-    return text, grounding
+    candidates = [model_name]
+    available = _list_generate_models(client)
+    for fallback in available:
+        if fallback not in candidates and any(k in fallback for k in ("flash-lite", "flash")):
+            candidates.append(fallback)
+
+    last_exc: Exception | None = None
+    for idx, candidate in enumerate(candidates[:4]):
+        try:
+            if idx > 0:
+                print(f"Provo modello alternativo: {candidate}...")
+            response = client.models.generate_content(
+                model=candidate,
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    tools=[types.Tool(google_search=types.GoogleSearch())],
+                    temperature=0.2,
+                ),
+            )
+            text = response.text or ""
+            grounding = extract_grounding_sources(response)
+            return text, grounding
+        except errors.ClientError as exc:
+            last_exc = exc
+            if exc.code in {400, 404, 429}:
+                print(
+                    f"Modello '{candidate}' non utilizzabile ({exc.code}): {exc.message}",
+                    file=sys.stderr,
+                )
+                continue
+            raise
+
+    available_preview = ", ".join(available[:12]) if available else "nessuno rilevato"
+    raise RuntimeError(
+        f"Nessun modello Gemini ha risposto con successo (ultimo errore: {last_exc}). "
+        f"Model ID validi per questa chiave: {available_preview}. "
+        "Verifica i limiti/fatturazione su https://ai.dev/rate-limit."
+    ) from last_exc
 
 
 def _validate_payload(mode: str, payload: dict) -> dict:
