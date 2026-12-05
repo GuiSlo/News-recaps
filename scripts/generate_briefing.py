@@ -89,8 +89,9 @@ def extract_grounding_sources(response: object) -> list[dict[str, str]]:
 
 
 def _list_generate_models(client: object) -> list[str]:
-    """Elenca i model ID validi che supportano generateContent per questa API key."""
+    """Elenca i model ID testuali validi che supportano generateContent per questa API key."""
     names: list[str] = []
+    excluded = ("image", "nano-banana", "tts", "audio", "robotics", "computer-use")
     try:
         for m in client.models.list():
             actions = getattr(m, "supported_actions", None) or []
@@ -98,7 +99,7 @@ def _list_generate_models(client: object) -> list[str]:
                 name = getattr(m, "name", "")
                 if name.startswith("models/"):
                     name = name.removeprefix("models/")
-                if name and "gemini" in name:
+                if name and "gemini" in name and not any(bad in name for bad in excluded):
                     names.append(name)
     except Exception:  # noqa: BLE001
         pass
@@ -110,14 +111,24 @@ def _call_gemini(prompt: str, model_name: str, api_key: str) -> tuple[str, list[
     from google.genai import errors, types
 
     client = genai.Client(api_key=api_key)
-    candidates = [model_name]
+    preferred_order = [
+        "gemini-3.5-flash",
+        "gemini-3.5-flash-lite",
+        "gemini-3.1-flash-lite",
+        "gemini-2.5-flash-lite",
+        "gemini-2.5-pro",
+    ]
     available = _list_generate_models(client)
+    candidates: list[str] = [model_name]
+    for pref in preferred_order:
+        if (not available or pref in available) and pref not in candidates:
+            candidates.append(pref)
     for fallback in available:
-        if fallback not in candidates and any(k in fallback for k in ("flash-lite", "flash")):
+        if fallback not in candidates and any(k in fallback for k in ("flash", "pro")):
             candidates.append(fallback)
 
     last_exc: Exception | None = None
-    for idx, candidate in enumerate(candidates[:4]):
+    for idx, candidate in enumerate(candidates[:8]):
         try:
             if idx > 0:
                 print(f"Provo modello alternativo: {candidate}...")
