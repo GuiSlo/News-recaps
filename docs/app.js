@@ -18,6 +18,15 @@ const state = {
 const el = {
   btnDaily: document.getElementById("btn-mode-daily"),
   btnWeekly: document.getElementById("btn-mode-weekly"),
+  btnNotify: document.getElementById("btn-notify"),
+  notifyDot: document.getElementById("notify-dot"),
+  notifyModal: document.getElementById("notify-modal"),
+  notifyBackdrop: document.getElementById("notify-backdrop"),
+  btnCloseNotify: document.getElementById("btn-close-notify"),
+  btnEnableBrowserNotify: document.getElementById("btn-enable-browser-notify"),
+  browserNotifyStatus: document.getElementById("browser-notify-status"),
+  rssUrlText: document.getElementById("rss-url-text"),
+  btnCopyRss: document.getElementById("btn-copy-rss"),
   btnArchive: document.getElementById("btn-archive"),
   btnCloseArchive: document.getElementById("btn-close-archive"),
   archiveBackdrop: document.getElementById("archive-backdrop"),
@@ -70,6 +79,7 @@ async function bootstrap() {
 
     updateModeButtons();
     renderArchiveList();
+    checkNewEditionNotification();
     await loadEdition(state.mode, state.date);
   } catch (err) {
     el.confirmedBanner.textContent = "Nessuna rassegna disponibile";
@@ -178,6 +188,7 @@ function renderEdition() {
   }
 
   bindCardInteractions();
+  setupScrollObserver();
 }
 
 function renderDailyCard(item, idx) {
@@ -502,8 +513,16 @@ function bindEvents() {
 
   el.btnTheme.addEventListener("click", () => {
     const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
-    applyTheme(next);
+    applyTheme(next, { persist: true });
   });
+
+  if (el.btnNotify) {
+    el.btnNotify.addEventListener("click", openNotifyModal);
+    el.btnCloseNotify.addEventListener("click", closeNotifyModal);
+    el.notifyBackdrop.addEventListener("click", closeNotifyModal);
+    el.btnEnableBrowserNotify.addEventListener("click", requestBrowserNotifications);
+    el.btnCopyRss.addEventListener("click", copyRssUrl);
+  }
 
   window.addEventListener("hashchange", () => {
     const parsed = parseHash();
@@ -513,6 +532,125 @@ function bindEvents() {
 
 function closeArchive() {
   el.archiveDrawer.setAttribute("aria-hidden", "true");
+}
+
+function openNotifyModal() {
+  if (el.rssUrlText) {
+    el.rssUrlText.textContent = new URL("feed.xml", window.location.href).href;
+  }
+  updateNotifyStatusText();
+  el.notifyModal.setAttribute("aria-hidden", "false");
+  if (el.notifyDot) el.notifyDot.hidden = true;
+}
+
+function closeNotifyModal() {
+  el.notifyModal.setAttribute("aria-hidden", "true");
+}
+
+function updateNotifyStatusText() {
+  if (!el.browserNotifyStatus) return;
+  if (!("Notification" in window)) {
+    el.browserNotifyStatus.textContent = "Notifiche browser non supportate su questo browser (usa ntfy o RSS).";
+    return;
+  }
+  const map = {
+    granted: "Notifiche attive.",
+    denied: "Notifiche bloccate nelle impostazioni del browser.",
+    default: "Non ancora attivate.",
+  };
+  el.browserNotifyStatus.textContent = `Stato: ${map[Notification.permission] || Notification.permission}`;
+}
+
+async function requestBrowserNotifications() {
+  if (!("Notification" in window)) {
+    updateNotifyStatusText();
+    return;
+  }
+  const perm = await Notification.requestPermission();
+  updateNotifyStatusText();
+  if (perm === "granted") {
+    new Notification("Cronaca & Geopolitica", {
+      body: "Notifiche attivate per le nuove rassegne quotidiane e domenicali.",
+      icon: "icon.svg",
+    });
+  }
+}
+
+async function copyRssUrl() {
+  const rssUrl = new URL("feed.xml", window.location.href).href;
+  try {
+    await navigator.clipboard.writeText(rssUrl);
+    el.btnCopyRss.textContent = "Copiato!";
+    setTimeout(() => {
+      el.btnCopyRss.textContent = "Copia link";
+    }, 1800);
+  } catch {
+    el.btnCopyRss.textContent = "Seleziona URL";
+  }
+}
+
+function checkNewEditionNotification() {
+  if (!state.index) return;
+  const lastDaily = localStorage.getItem("cronaca-last-seen-daily");
+  const lastWeekly = localStorage.getItem("cronaca-last-seen-weekly");
+  const newDaily = state.index.latest_daily && lastDaily && state.index.latest_daily !== lastDaily;
+  const newWeekly = state.index.latest_weekly && lastWeekly && state.index.latest_weekly !== lastWeekly;
+
+  if ((newDaily || newWeekly) && el.notifyDot) {
+    el.notifyDot.hidden = false;
+    if ("Notification" in window && Notification.permission === "granted") {
+      const msg = newWeekly
+        ? `Nuovo Dossier Domenicale (${formatDateShort(state.index.latest_weekly)})`
+        : `Nuova Rassegna 24h (${formatDateShort(state.index.latest_daily)})`;
+      new Notification("Nuova rassegna disponibile", { body: msg, icon: "icon.svg" });
+    }
+  }
+
+  if (state.index.latest_daily) {
+    localStorage.setItem("cronaca-last-seen-daily", state.index.latest_daily);
+  }
+  if (state.index.latest_weekly) {
+    localStorage.setItem("cronaca-last-seen-weekly", state.index.latest_weekly);
+  }
+}
+
+let scrollObserver = null;
+
+function setupScrollObserver() {
+  if (scrollObserver) {
+    scrollObserver.disconnect();
+    scrollObserver = null;
+  }
+  if (window.innerWidth > 980 || !("IntersectionObserver" in window)) return;
+
+  const cards = document.querySelectorAll(".news-card");
+  if (!cards.length) return;
+
+  scrollObserver = new IntersectionObserver(
+    (entries) => {
+      const visible = entries
+        .filter((entry) => entry.isIntersecting)
+        .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+      if (!visible.length) return;
+      const itemId = visible[0].target.getAttribute("data-id");
+      if (itemId && itemId !== state.activeItemId) {
+        state.activeItemId = itemId;
+        document.querySelectorAll(".news-card").forEach((card) => {
+          card.classList.toggle("active", card.getAttribute("data-id") === itemId);
+        });
+        const items =
+          state.mode === "daily" ? state.edition?.events || [] : state.edition?.dossiers || [];
+        const found = items.find((i) => i.id === itemId);
+        if (found?.location) {
+          el.globeActivePlace.textContent = `${found.location.name}, ${found.location.country}`;
+        }
+        globe.focusItem(itemId, { openPopup: false });
+      }
+    },
+    { rootMargin: "-35% 0px -45% 0px", threshold: [0.15, 0.45] }
+  );
+
+  cards.forEach((card) => scrollObserver.observe(card));
 }
 
 function updateModeButtons() {
@@ -531,13 +669,23 @@ function updateFilterChips() {
 
 function initTheme() {
   const saved = localStorage.getItem("cronaca-theme");
-  const prefersDark = window.matchMedia?.("(prefers-color-scheme: dark)").matches;
-  applyTheme(saved || (prefersDark ? "dark" : "light"));
+  const media = window.matchMedia?.("(prefers-color-scheme: dark)");
+  applyTheme(saved || (media?.matches ? "dark" : "light"), { persist: false });
+
+  if (media?.addEventListener) {
+    media.addEventListener("change", (ev) => {
+      if (!localStorage.getItem("cronaca-theme")) {
+        applyTheme(ev.matches ? "dark" : "light", { persist: false });
+      }
+    });
+  }
 }
 
-function applyTheme(theme) {
+function applyTheme(theme, { persist = false } = {}) {
   document.documentElement.setAttribute("data-theme", theme);
-  localStorage.setItem("cronaca-theme", theme);
+  if (persist) {
+    localStorage.setItem("cronaca-theme", theme);
+  }
   globe.setTheme(theme);
 }
 

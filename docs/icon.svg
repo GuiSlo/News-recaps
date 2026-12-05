@@ -4,17 +4,50 @@
       <stop offset="0%" stop-color="#0f172a"/>
       <stop offset="100%" stop-color="#1e293b"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#0284c7"/>
+    <linearGradient id="calTop" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
     </linearGradient>
   </defs>
+
+  <!-- Sfondo arrotondato -->
   <rect width="512" height="512" rx="112" fill="url(#bg)"/>
-  <circle cx="256" cy="256" r="144" fill="none" stroke="url(#accent)" stroke-width="18"/>
-  <ellipse cx="256" cy="256" rx="72" ry="144" fill="none" stroke="#38bdf8" stroke-width="10" stroke-opacity="0.65"/>
-  <line x1="112" y1="256" x2="400" y2="256" stroke="#38bdf8" stroke-width="10" stroke-opacity="0.65"/>
-  <line x1="136" y1="184" x2="376" y2="184" stroke="#38bdf8" stroke-width="8" stroke-opacity="0.45"/>
-  <line x1="136" y1="328" x2="376" y2="328" stroke="#38bdf8" stroke-width="8" stroke-opacity="0.45"/>
-  <circle cx="312" cy="196" r="18" fill="#f97316" stroke="#ffffff" stroke-width="6"/>
-  <circle cx="204" cy="288" r="16" fill="#22c55e" stroke="#ffffff" stroke-width="5"/>
+
+  <!-- Calendario (a sinistra) -->
+  <g transform="translate(64, 108)">
+    <!-- Corpo calendario -->
+    <rect x="0" y="24" width="232" height="256" rx="28" fill="#f8fafc"/>
+    <!-- Fascia superiore calendario -->
+    <path d="M0 52 C0 36.5 12.5 24 28 24 L204 24 C219.5 24 232 36.5 232 52 L232 88 L0 88 Z" fill="url(#calTop)"/>
+    <!-- Anelli calendario -->
+    <rect x="46" y="0" width="22" height="46" rx="11" fill="#e2e8f0" stroke="#0f172a" stroke-width="4"/>
+    <rect x="164" y="0" width="22" height="46" rx="11" fill="#e2e8f0" stroke="#0f172a" stroke-width="4"/>
+    <!-- Griglia giorni -->
+    <rect x="30" y="114" width="38" height="32" rx="7" fill="#cbd5e1"/>
+    <rect x="82" y="114" width="38" height="32" rx="7" fill="#cbd5e1"/>
+    <rect x="134" y="114" width="38" height="32" rx="7" fill="#cbd5e1"/>
+    <rect x="30" y="162" width="38" height="32" rx="7" fill="#cbd5e1"/>
+    <rect x="82" y="162" width="38" height="32" rx="7" fill="#0284c7"/>
+    <rect x="134" y="162" width="38" height="32" rx="7" fill="#cbd5e1"/>
+    <rect x="30" y="210" width="38" height="32" rx="7" fill="#cbd5e1"/>
+    <rect x="82" y="210" width="38" height="32" rx="7" fill="#cbd5e1"/>
+    <rect x="134" y="210" width="38" height="32" rx="7" fill="#10b981"/>
+  </g>
+
+  <!-- Giornale avvolto (di fianco a destra, leggermente inclinato) -->
+  <g transform="translate(314, 118) rotate(8 68 136)">
+    <!-- Corpo arrotolato principale -->
+    <rect x="12" y="12" width="112" height="252" rx="22" fill="#e2e8f0" stroke="#0f172a" stroke-width="6"/>
+    <!-- Ombra e piega del foglio esterno -->
+    <path d="M36 62 L100 62" stroke="#475569" stroke-width="10" stroke-linecap="round"/>
+    <path d="M36 94 L100 94" stroke="#64748b" stroke-width="8" stroke-linecap="round"/>
+    <path d="M36 122 L88 122" stroke="#94a3b8" stroke-width="8" stroke-linecap="round"/>
+    <!-- Fascetta elastica / nastrino -->
+    <rect x="10" y="152" width="116" height="26" rx="6" fill="#f97316"/>
+    <!-- Spirale superiore del giornale arrotolato -->
+    <ellipse cx="68" cy="24" rx="44" ry="16" fill="#cbd5e1" stroke="#334155" stroke-width="5"/>
+    <ellipse cx="68" cy="24" rx="22" ry="7" fill="#475569"/>
+    <!-- Lembo inferiore arrotolato -->
+    <path d="M12 232 C12 252 44 264 68 264 C92 264 124 252 124 232" fill="none" stroke="#94a3b8" stroke-width="5"/>
+  </g>
 </svg>

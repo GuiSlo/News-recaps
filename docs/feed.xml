@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Cronaca &amp; Geopolitica — Rassegna</title>
+    <link>https://guislo.github.io/News-recaps/</link>
+    <description>Rassegna quotidiana 24h e dossier geopolitico domenicale.</description>
+    <language>it-IT</language>
+    <item>
+      <title>Rassegna 24h · 2026-12-04</title>
+      <link>https://guislo.github.io/News-recaps/#daily/2026-12-04</link>
+      <guid isPermaLink="false">daily-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 +0100</pubDate>
+      <description>Giornata segnata dal confronto Meloni–von der Leyen sul bilancio UE 2028-2034 e dallo sciopero generale in Italia; all&#x27;estero riflettori su NATO a Bruxelles, attrito USA–Regno Unito sullo streaming BBC, esplosione a Sarov e vertice ECO a Teheran.</description>
+    </item>
+  </channel>
+</rss>

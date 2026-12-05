@@ -114,6 +114,39 @@ def _validate_payload(mode: str, payload: dict) -> dict:
     return validated.model_dump()
 
 
+def _send_ntfy_notification(mode: str, target_date: date, summary: str) -> None:
+    """Invia una notifica push opzionale via ntfy.sh se NTFY_TOPIC è configurato."""
+    topic = os.environ.get("NTFY_TOPIC", "").strip()
+    if not topic:
+        return
+
+    import urllib.request
+
+    site_url = os.environ.get(
+        "SITE_URL", "https://guislo.github.io/News-recaps/"
+    ).strip()
+    title = (
+        f"Rassegna 24h ({target_date.strftime('%d/%m')})"
+        if mode == "daily"
+        else f"Dossier Domenicale ({target_date.strftime('%d/%m')})"
+    )
+    req = urllib.request.Request(
+        f"https://ntfy.sh/{topic}",
+        data=summary.encode("utf-8"),
+        headers={
+            "Title": title,
+            "Click": f"{site_url}#{mode}/{target_date.isoformat()}",
+            "Tags": "newspaper,earth_africa",
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=10):
+            print(f"Notifica ntfy inviata sul topic '{topic}'.")
+    except Exception as exc:  # noqa: BLE001
+        print(f"Avviso: invio notifica ntfy fallito ({exc}).", file=sys.stderr)
+
+
 def generate_briefing(
     mode: str,
     target_date: date,
@@ -163,6 +196,11 @@ def generate_briefing(
             )
             print(f"Salvata edizione valida in {out_path} (grounding chunks: {len(grounding)}).")
             build_index()
+            _send_ntfy_notification(
+                mode=mode,
+                target_date=target_date,
+                summary=validated.get("edition_summary", "Nuova rassegna disponibile."),
+            )
             return out_path
         except Exception as exc:  # noqa: BLE001
             last_error = exc
@@ -183,9 +221,11 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--date", help="Data target YYYY-MM-DD (default: oggi Europe/Rome)")
     parser.add_argument("--model", help="Override del modello Gemini")
     parser.add_argument(
+        "--min-rome-hour",
         "--target-rome-hour",
+        dest="min_rome_hour",
         type=int,
-        help="Esegue solo se l'ora corrente Europe/Rome corrisponde (gestione ora legale/solare).",
+        help="Esegue solo se l'ora corrente Europe/Rome >= valore (gestione ora legale/solare e ritardi cron).",
     )
     parser.add_argument("--force", action="store_true", help="Rigenera anche se già presente.")
     parser.add_argument("--dry-run", action="store_true", help="Stampa il prompt compilato ed esce.")
@@ -196,11 +236,11 @@ def main() -> int:
     args = parse_args()
     rome_now = datetime.now(ROME_TZ)
 
-    if args.target_rome_hour is not None and not args.force and not args.dry_run:
-        if rome_now.hour != args.target_rome_hour:
+    if args.min_rome_hour is not None and not args.force and not args.dry_run:
+        if rome_now.hour < args.min_rome_hour:
             print(
-                f"Ora corrente Europe/Rome {rome_now.hour:02d}:{rome_now.minute:02d} != "
-                f"target {args.target_rome_hour:02d}:xx (cambio ora legale/solare). Skip."
+                f"Ora corrente Europe/Rome {rome_now.hour:02d}:{rome_now.minute:02d} < "
+                f"minimo {args.min_rome_hour:02d}:00 (cambio ora legale/solare). Skip."
             )
             return 0
 

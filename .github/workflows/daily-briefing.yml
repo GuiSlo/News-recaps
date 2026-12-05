@@ -2,8 +2,8 @@ name: Rassegna Quotidiana (24h)
 
 on:
   schedule:
-    # Copre sia ora solare (UTC+1 -> 05:20 UTC = 06:20 Rome) che ora legale (UTC+2 -> 04:20 UTC = 06:20 Rome).
-    # Lo script verifica l'ora locale Europe/Rome == 6 e salta lo slot non attivo.
+    # Copre ora solare (05:20 UTC = 06:20 Rome) e ora legale (04:20 UTC = 06:20 Rome).
+    # --min-rome-hour 6 salta lo slot anticipato in inverno ma esegue anche in caso di ritardo della coda GitHub.
     - cron: "20 4 * * *"
     - cron: "20 5 * * *"
   workflow_dispatch:
@@ -19,6 +19,12 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
 
 jobs:
   generate-daily:
@@ -39,6 +45,8 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL_DAILY: ${{ vars.GEMINI_MODEL_DAILY || 'gemini-2.5-flash' }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          SITE_URL: ${{ vars.SITE_URL || 'https://guislo.github.io/News-recaps/' }}
         run: |
           ARGS="--mode daily"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
@@ -49,7 +57,7 @@ jobs:
               ARGS="$ARGS --date ${{ inputs.date }}"
             fi
           else
-            ARGS="$ARGS --target-rome-hour 6"
+            ARGS="$ARGS --min-rome-hour 6"
           fi
           python3 -m scripts.generate_briefing $ARGS
 
@@ -57,10 +65,26 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -n "$(git status --porcelain docs/data)" ]; then
-            git add docs/data
+          if [ -n "$(git status --porcelain docs/)" ]; then
+            git add docs/data docs/feed.xml
             git commit -m "chore(daily): aggiorna rassegna quotidiana"
             git push
           else
             echo "Nessun aggiornamento da committare."
           fi
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy-pages:
+    needs: generate-daily
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
