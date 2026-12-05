@@ -55,9 +55,24 @@ const globe = new NewsGlobe("globe-map", {
 });
 
 initTheme();
+syncTopbarHeight();
 bindEvents();
 registerSW();
 bootstrap();
+
+function syncTopbarHeight() {
+  const topbar = document.querySelector(".topbar");
+  if (!topbar) return;
+  const update = () => {
+    document.documentElement.style.setProperty("--topbar-h", `${topbar.offsetHeight}px`);
+  };
+  update();
+  if ("ResizeObserver" in window) {
+    new ResizeObserver(update).observe(topbar);
+  } else {
+    window.addEventListener("resize", update);
+  }
+}
 
 async function bootstrap() {
   try {
@@ -647,7 +662,7 @@ function setupScrollObserver() {
         globe.focusItem(itemId, { openPopup: false });
       }
     },
-    { rootMargin: "-35% 0px -45% 0px", threshold: [0.15, 0.45] }
+    { rootMargin: "-22% 0px -35% 0px", threshold: [0.1, 0.35] }
   );
 
   cards.forEach((card) => scrollObserver.observe(card));

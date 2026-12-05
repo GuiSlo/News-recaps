@@ -821,7 +821,13 @@ body {
     position: relative;
     z-index: 2;
     padding-top: 38dvh;
+    padding-bottom: 22dvh;
     gap: 20px;
+    pointer-events: none;
+  }
+
+  .cards-container {
+    gap: 32dvh;
     pointer-events: none;
   }
 
