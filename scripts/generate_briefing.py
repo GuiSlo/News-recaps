@@ -90,17 +90,26 @@ def extract_grounding_sources(response: object) -> list[dict[str, str]]:
 
 def _call_gemini(prompt: str, model_name: str, api_key: str) -> tuple[str, list[dict[str, str]]]:
     from google import genai
-    from google.genai import types
+    from google.genai import errors, types
 
     client = genai.Client(api_key=api_key)
-    response = client.models.generate_content(
-        model=model_name,
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            tools=[types.Tool(google_search=types.GoogleSearch())],
-            temperature=0.2,
-        ),
-    )
+    try:
+        response = client.models.generate_content(
+            model=model_name,
+            contents=prompt,
+            config=types.GenerateContentConfig(
+                tools=[types.Tool(google_search=types.GoogleSearch())],
+                temperature=0.2,
+            ),
+        )
+    except errors.ClientError as exc:
+        if exc.code == 429:
+            raise RuntimeError(
+                f"Quota Gemini API esaurita o non abilitata per '{model_name}' (429 RESOURCE_EXHAUSTED). "
+                "Verifica i limiti/fatturazione su https://ai.dev/rate-limit (Google Search Grounding "
+                "richiede spesso il tier Pay-as-you-go attivo su Google AI Studio)."
+            ) from exc
+        raise
     text = response.text or ""
     grounding = extract_grounding_sources(response)
     return text, grounding
