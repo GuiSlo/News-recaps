@@ -1,8 +1,14 @@
 {
-  "updated_at": "2026-12-05T16:30:19+01:00",
-  "latest_daily": "2026-12-04",
+  "updated_at": "2026-12-07T17:47:33+01:00",
+  "latest_daily": "2026-12-07",
   "latest_weekly": null,
   "daily": [
+    {
+      "date": "2026-12-07",
+      "path": "data/daily/2026-12-07.json",
+      "summary": "La rassegna dell'inizio settimana evidenzia decisive evoluzioni politiche in Israele con il tentativo di insediamento di un nuovo governo senza Netanyahu, l'escalation di attacchi con droni nella Penisola Arabica, i nodi di politica ed emergenza infrastrutturale in Italia e cruciali passaggi finanziari per l'Ucraina.",
+      "count": 6
+    },
     {
       "date": "2026-12-04",
       "path": "data/daily/2026-12-04.json",
