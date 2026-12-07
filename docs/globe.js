@@ -124,19 +124,24 @@ export class NewsGlobe {
     if (!entry || !this.map) return;
     this.highlightMarker(itemId);
     const isMobileBg = window.innerWidth <= 980;
-    const offset = isMobileBg ? [0, -Math.round(window.innerHeight * 0.16)] : [0, 0];
     this.map.flyTo({
       center: [entry.loc.lng, entry.loc.lat],
-      zoom: isMobileBg ? 3.8 : 4.3,
-      offset,
-      speed: 1.15,
-      curve: 1.35,
+      zoom: isMobileBg ? 3.9 : 4.3,
+      offset: [0, 0],
+      speed: 1.25,
+      curve: 1.3,
       essential: true,
     });
     const popup = entry.marker.getPopup();
     if (openPopup && popup && !popup.isOpen()) {
       entry.marker.togglePopup();
     }
+  }
+
+  setVerticalShift(px) {
+    const canvas = document.getElementById(this.containerId);
+    if (!canvas) return;
+    canvas.style.transform = px ? `translate3d(0, ${px.toFixed(1)}px, 0)` : "";
   }
 
   resetView() {

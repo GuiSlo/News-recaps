@@ -774,6 +774,10 @@ body {
   color: var(--text-muted);
 }
 
+.mobile-scroll-rail {
+  display: none;
+}
+
 /* Tablet & Mobile (iPad / iPhone): Globo 3D fisso sullo sfondo, notizie scorrono sopra */
 @media (max-width: 980px) {
   .layout {
@@ -782,35 +786,64 @@ body {
     padding-top: 0;
   }
 
+  .mobile-scroll-rail {
+    display: block;
+    position: fixed;
+    top: var(--topbar-h);
+    bottom: 0;
+    width: 22vw;
+    z-index: 2;
+    pointer-events: auto;
+    touch-action: pan-y;
+    background: transparent;
+  }
+
+  .mobile-scroll-rail-left {
+    left: 0;
+  }
+
+  .mobile-scroll-rail-right {
+    right: 0;
+  }
+
   .globe-column {
     position: fixed;
     left: 0;
     right: 0;
-    top: calc(var(--topbar-h) + env(safe-area-inset-top));
+    top: var(--topbar-h);
     bottom: 0;
     z-index: 1;
   }
 
   .globe-card {
+    position: relative;
     height: 100%;
+    overflow: hidden;
     border-radius: 0;
     border: none;
-    display: flex;
-    flex-direction: column;
     box-shadow: none;
   }
 
   .globe-toolbar {
-    background: color-mix(in srgb, var(--surface) 84%, transparent);
+    position: relative;
+    z-index: 3;
+    background: color-mix(in srgb, var(--surface) 86%, transparent);
     backdrop-filter: blur(12px);
     -webkit-backdrop-filter: blur(12px);
-    z-index: 3;
   }
 
   .globe-canvas {
-    flex: 1 1 auto;
-    height: auto;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: -25%;
+    height: 150%;
     min-height: 0;
+    will-change: transform;
+  }
+
+  #globe-map .maplibregl-ctrl-top-right {
+    display: none;
   }
 
   .globe-legend {
@@ -819,20 +852,19 @@ body {
 
   .feed-column {
     position: relative;
-    z-index: 2;
-    padding-top: 38dvh;
-    padding-bottom: 22dvh;
-    gap: 20px;
+    z-index: 3;
+    padding-top: 14px;
+    padding-bottom: 62dvh;
+    gap: 28dvh;
     pointer-events: none;
   }
 
   .cards-container {
-    gap: 32dvh;
+    gap: 54dvh;
     pointer-events: none;
   }
 
   .banner-card,
-  .filter-bar,
   .news-card,
   .audit-card,
   .empty-state {
@@ -861,7 +893,8 @@ body {
   }
 
   .feed-column {
-    padding-top: 36dvh;
+    padding-top: 12px;
+    padding-bottom: 64dvh;
   }
 
   .news-card {

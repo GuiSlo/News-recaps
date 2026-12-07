@@ -64,6 +64,8 @@
   </header>
 
   <main class="layout">
+    <div class="mobile-scroll-rail mobile-scroll-rail-left" aria-hidden="true"></div>
+    <div class="mobile-scroll-rail mobile-scroll-rail-right" aria-hidden="true"></div>
     <section class="globe-column" aria-label="Globo geografico delle notizie">
       <div class="globe-card" id="globe-card">
         <div class="globe-toolbar">
@@ -89,13 +91,6 @@
       <div id="banner-card" class="banner-card">
         <div class="banner-status" id="confirmed-banner">Caricamento rassegna...</div>
         <p class="banner-summary" id="edition-summary"></p>
-      </div>
-
-      <div id="category-filters" class="filter-bar" role="group" aria-label="Filtra per categoria">
-        <button class="filter-chip active" data-filter="all">Tutte</button>
-        <button class="filter-chip" data-filter="italia">Italia</button>
-        <button class="filter-chip" data-filter="esteri">Esteri</button>
-        <button class="filter-chip" data-filter="sotto_riportata">Poco coperte</button>
       </div>
 
       <div id="cards-container" class="cards-container"></div>

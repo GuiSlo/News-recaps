@@ -1,4 +1,4 @@
-const CACHE_NAME = "cronaca-pwa-v1";
+const CACHE_NAME = "cronaca-pwa-v2";
 const STATIC_ASSETS = [
   "./",
   "./index.html",
@@ -33,31 +33,14 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Network-first per i dati JSON così le nuove edizioni sono subito visibili
-  if (url.pathname.includes("/data/")) {
-    event.respondWith(
-      fetch(request)
-        .then((response) => {
-          const clone = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
-          return response;
-        })
-        .catch(() => caches.match(request))
-    );
-    return;
-  }
-
-  // Stale-while-revalidate per asset statici locali
+  // Network-first per tutti gli asset locali così UI e dati JSON restano sempre sincronizzati
   event.respondWith(
-    caches.match(request).then((cached) => {
-      const fetchPromise = fetch(request)
-        .then((response) => {
-          const clone = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
-          return response;
-        })
-        .catch(() => cached);
-      return cached || fetchPromise;
-    })
+    fetch(request)
+      .then((response) => {
+        const clone = response.clone();
+        caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
+        return response;
+      })
+      .catch(() => caches.match(request))
   );
 });

@@ -10,7 +10,6 @@ const state = {
   index: null,
   mode: "daily",
   date: null,
-  filter: "all",
   edition: null,
   activeItemId: null,
 };
@@ -41,7 +40,6 @@ const el = {
   globeLegend: document.getElementById("globe-legend"),
   confirmedBanner: document.getElementById("confirmed-banner"),
   editionSummary: document.getElementById("edition-summary"),
-  categoryFilters: document.getElementById("category-filters"),
   cardsContainer: document.getElementById("cards-container"),
   auditContainer: document.getElementById("audit-container"),
   currentDateLabel: document.getElementById("current-date-label"),
@@ -113,9 +111,7 @@ function parseHash() {
 
 async function loadEdition(mode, dateStr) {
   state.mode = mode;
-  state.filter = "all";
   updateModeButtons();
-  updateFilterChips();
 
   const entries = (state.index && state.index[mode]) || [];
   let targetDate = dateStr;
@@ -171,7 +167,6 @@ function renderEdition() {
     : ed.confirmed_period_banner;
   el.editionSummary.textContent = ed.edition_summary || "";
 
-  el.categoryFilters.hidden = !isDaily;
   el.globeLegend.innerHTML = isDaily
     ? `
       <span class="legend-item"><i class="dot dot-italia"></i>Italia</span>
@@ -180,11 +175,7 @@ function renderEdition() {
     `
     : `<span class="legend-item"><i class="dot dot-weekly"></i>Dossier geopolitico settimanale</span>`;
 
-  const rawItems = isDaily ? ed.events || [] : ed.dossiers || [];
-  const visibleItems =
-    isDaily && state.filter !== "all"
-      ? rawItems.filter((item) => item.category === state.filter)
-      : rawItems;
+  const visibleItems = isDaily ? ed.events || [] : ed.dossiers || [];
 
   globe.setItems(visibleItems, state.mode);
   el.globePinCount.textContent = `${visibleItems.length} pin`;
@@ -203,7 +194,7 @@ function renderEdition() {
   }
 
   bindCardInteractions();
-  setupScrollObserver();
+  setupMobileGlobeChoreography();
 }
 
 function renderDailyCard(item, idx) {
@@ -499,14 +490,6 @@ function bindEvents() {
     if (state.mode !== "weekly") loadEdition("weekly", state.index?.latest_weekly);
   });
 
-  el.categoryFilters.querySelectorAll("[data-filter]").forEach((chip) => {
-    chip.addEventListener("click", () => {
-      state.filter = chip.getAttribute("data-filter");
-      updateFilterChips();
-      renderEdition();
-    });
-  });
-
   el.btnResetGlobe.addEventListener("click", () => {
     el.globeActivePlace.textContent = "Vista globale";
     globe.resetView();
@@ -629,43 +612,70 @@ function checkNewEditionNotification() {
   }
 }
 
-let scrollObserver = null;
+let mobileScrollRaf = null;
+let mobileScrollHandler = null;
 
-function setupScrollObserver() {
-  if (scrollObserver) {
-    scrollObserver.disconnect();
-    scrollObserver = null;
+function setupMobileGlobeChoreography() {
+  if (mobileScrollHandler) {
+    window.removeEventListener("scroll", mobileScrollHandler);
+    window.removeEventListener("resize", mobileScrollHandler);
+    mobileScrollHandler = null;
   }
-  if (window.innerWidth > 980 || !("IntersectionObserver" in window)) return;
 
-  const cards = document.querySelectorAll(".news-card");
-  if (!cards.length) return;
+  const update = () => {
+    mobileScrollRaf = null;
+    if (window.innerWidth > 980) {
+      globe.setVerticalShift(0);
+      return;
+    }
 
-  scrollObserver = new IntersectionObserver(
-    (entries) => {
-      const visible = entries
-        .filter((entry) => entry.isIntersecting)
-        .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
-      if (!visible.length) return;
-      const itemId = visible[0].target.getAttribute("data-id");
-      if (itemId && itemId !== state.activeItemId) {
-        state.activeItemId = itemId;
-        document.querySelectorAll(".news-card").forEach((card) => {
-          card.classList.toggle("active", card.getAttribute("data-id") === itemId);
-        });
-        const items =
-          state.mode === "daily" ? state.edition?.events || [] : state.edition?.dossiers || [];
-        const found = items.find((i) => i.id === itemId);
-        if (found?.location) {
-          el.globeActivePlace.textContent = `${found.location.name}, ${found.location.country}`;
-        }
-        globe.focusItem(itemId, { openPopup: false });
+    const cards = Array.from(document.querySelectorAll(".news-card"));
+    if (!cards.length) {
+      globe.setVerticalShift(0);
+      return;
+    }
+
+    const vh = window.innerHeight;
+    let activeCard = cards[0];
+    for (const card of cards) {
+      const rect = card.getBoundingClientRect();
+      if (rect.top <= vh * 0.82) {
+        activeCard = card;
+      } else {
+        break;
       }
-    },
-    { rootMargin: "-22% 0px -35% 0px", threshold: [0.1, 0.35] }
-  );
+    }
 
-  cards.forEach((card) => scrollObserver.observe(card));
+    const activeRect = activeCard.getBoundingClientRect();
+    const startBottom = vh * 0.92;
+    const endBottom = vh * 0.28;
+    const progress = Math.min(1, Math.max(0, (startBottom - activeRect.bottom) / (startBottom - endBottom)));
+    const shiftPx = (1 - progress) * (vh * 0.23);
+    globe.setVerticalShift(shiftPx);
+
+    const itemId = activeCard.getAttribute("data-id");
+    if (itemId && itemId !== state.activeItemId) {
+      state.activeItemId = itemId;
+      cards.forEach((c) => c.classList.toggle("active", c.getAttribute("data-id") === itemId));
+      const items =
+        state.mode === "daily" ? state.edition?.events || [] : state.edition?.dossiers || [];
+      const found = items.find((i) => i.id === itemId);
+      if (found?.location) {
+        el.globeActivePlace.textContent = `${found.location.name}, ${found.location.country}`;
+      }
+      globe.focusItem(itemId, { openPopup: false });
+    }
+  };
+
+  mobileScrollHandler = () => {
+    if (!mobileScrollRaf) {
+      mobileScrollRaf = window.requestAnimationFrame(update);
+    }
+  };
+
+  window.addEventListener("scroll", mobileScrollHandler, { passive: true });
+  window.addEventListener("resize", mobileScrollHandler, { passive: true });
+  update();
 }
 
 function updateModeButtons() {
@@ -674,12 +684,6 @@ function updateModeButtons() {
   el.btnDaily.setAttribute("aria-selected", String(isDaily));
   el.btnWeekly.classList.toggle("active", !isDaily);
   el.btnWeekly.setAttribute("aria-selected", String(!isDaily));
-}
-
-function updateFilterChips() {
-  el.categoryFilters.querySelectorAll("[data-filter]").forEach((chip) => {
-    chip.classList.toggle("active", chip.getAttribute("data-filter") === state.filter);
-  });
 }
 
 function initTheme() {
