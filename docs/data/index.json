@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T17:47:33+01:00",
+  "updated_at": "2026-12-07T17:54:30+01:00",
   "latest_daily": "2026-12-07",
-  "latest_weekly": null,
+  "latest_weekly": "2026-12-06",
   "daily": [
     {
       "date": "2026-12-07",
@@ -16,5 +16,14 @@
       "count": 6
     }
   ],
-  "weekly": []
+  "weekly": [
+    {
+      "date": "2026-12-06",
+      "path": "data/weekly/2026-12-06.json",
+      "summary": "La settimana dal 30 novembre al 6 dicembre 2026 è stata caratterizzata da una marcata escalation militare nello Stretto di Hormuz tra forze statunitensi e iraniane, dall'avvio di un'aggressiva campagna tariffaria degli USA contro 14 economie partner, dall'inasprimento dei raid energetici russi in Ucraina affiancati da tentativi diplomatici guidati dalla Casa Bianca, e dall'avvio di un serrato scrutinio del Congresso americano sui semiconduttori ad alta tecnologia destinati al mercato cinese.",
+      "count": 4,
+      "week_start": "2026-11-30",
+      "sources_score": 9
+    }
+  ]
 }
