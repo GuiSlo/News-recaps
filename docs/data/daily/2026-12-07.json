@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-07",
+  "confirmed_date_banner": "Data confermata: 07/12/2026. Solo notizie 06/12/2026 – 07/12/2026.",
+  "edition_summary": "La rassegna dell'inizio settimana evidenzia decisive evoluzioni politiche in Israele con il tentativo di insediamento di un nuovo governo senza Netanyahu, l'escalation di attacchi con droni nella Penisola Arabica, i nodi di politica ed emergenza infrastrutturale in Italia e cruciali passaggi finanziari per l'Ucraina.",
+  "generated_at": "2026-12-07T17:47:33+01:00",
+  "model": "gemini-3.5-flash",
+  "events": [
+    {
+      "id": "le-pen-atreju-alleanza-destre",
+      "category": "italia",
+      "title": "Atreju 2026: Marine Le Pen lancia da Roma il 'Rinascimento europeo' con Meloni",
+      "summary": "Sul palco della manifestazione politica Atreju a Roma, Marine Le Pen ha proposto la creazione di un'alleanza strutturata tra le forze sovraniste e conservatrici europee insieme alla premier Giorgia Meloni [1][2]. L'intervento si è focalizzato sulla dura contestazione delle politiche ambientali dell'UE e sulla richiesta di una svolta nell'impianto istituzionale comunitario [1].",
+      "published_window": "Ultime 24h (06/12/2026 pomeriggio - 07/12/2026 mattina)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.8902,
+        "lng": 12.4922
+      },
+      "context_box": {
+        "place_context": "Il Circo Massimo a Roma ospita l'evento annuale della destra italiana, divenuto palcoscenico di dibattito politico internazionale.",
+        "key_figures": [
+          {
+            "name": "Marine Le Pen",
+            "role": "Capogruppo del Rassemblement National alla Camera francese",
+            "brief_bio": "Figura di riferimento della destra nazionalista francese e più volte candidata alla presidenza."
+          },
+          {
+            "name": "Giorgia Meloni",
+            "role": "Presidente del Consiglio dei Ministri dell'Italia",
+            "brief_bio": "Leader di Fratelli d'Italia e guida del governo di centrodestra dal 2022."
+          }
+        ],
+        "politics_and_bias": "Rafforzamento dei legami politici tra la destra italiana ed europea in vista delle future trattative istituzionali nell'Unione Europea.",
+        "acronyms": [
+          {
+            "term": "UE",
+            "meaning": "Unione Europea, organizzazione economico-politica composta da 27 stati membri."
+          }
+        ],
+        "background": "L'evento Atreju 2026 rappresenta il consueto appuntamento politico di fine anno per la maggioranza di governo italiana con ospiti internazionali."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "ANSA",
+          "title": "Ad Atreju il giorno di Le Pen: 'Con Giorgia contro le follie Ue'",
+          "url": "https://www.ansa.it/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "RaiNews",
+          "title": "Marine Le Pen: 'Costruiremo una nuova grande Europa'",
+          "url": "https://www.rainews.it/",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "incidente-a1-valdarno-gpl",
+      "category": "italia",
+      "title": "A1 paralizzata in Valdarno per il ribaltamento di un'autocisterna con 25.000 litri di GPL",
+      "summary": "Nella notte tra il 6 e il 7 dicembre un'autocisterna contenente circa 24.600 litri di GPL si è ribaltata sull'autostrada A1 tra Incisa e Valdarno a seguito di un urto con un altro pesante [1][2]. L'incidente ha imposto la chiusura dell'arteria in entrambe le direzioni durante gli spostamenti per il ponte dell'Immacolata, mobilitando squadre specializzate NBCR per il travaso [1][2].",
+      "published_window": "Ultime 24h (07/12/2026 notte/mattina)",
+      "location": {
+        "name": "Reggello / Valdarno",
+        "country": "Italia",
+        "lat": 43.6826,
+        "lng": 11.4589
+      },
+      "context_box": {
+        "place_context": "Il nodo autostradale toscano dell'A1 è il perno principale della viabilità italiana di collegamento tra Nord e Sud.",
+        "key_figures": [],
+        "politics_and_bias": "Il blocco evidenzia la forte sensibilità della rete autostradale di fronte ad emergenze con trasporti di sostanze pericolose durante festività nazionali.",
+        "acronyms": [
+          {
+            "term": "GPL",
+            "meaning": "Gas di Petrolio Liquefatto, miscela di idrocarburi ad elevata infiammabilità."
+          },
+          {
+            "term": "NBCR",
+            "meaning": "Nucleo dei Vigili del Fuoco specializzato in rischio Nucleare, Biologico, Chimico e Radiologico."
+          }
+        ],
+        "background": "L'urto del mezzo pesante contro le barriere divisorie New Jersey ha provocato l'invasione di entrambe le carreggiate rendendo necessarie deviazioni strategiche di lunga percorrenza."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "La Nazione",
+          "title": "Incidente sull'A1 tra Incisa e Valdarno, tratto chiuso: scontro tra camion e cisterna Gpl",
+          "url": "https://www.lanazione.it/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Fanpage",
+          "title": "Schianto tra camion e autocisterna con 24.600 litri di GPL si ribalta in A1",
+          "url": "https://www.fanpage.it/",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "israele-eisenkot-annuncio-governo",
+      "category": "esteri",
+      "title": "Israele: Eisenkot comunica a Herzog la formazione di un governo senza Netanyahu",
+      "summary": "Gadi Eisenkot ha notificato al presidente Isaac Herzog di aver completato le intese per un esecutivo di emergenza e di minoranza a poche ore dalla scadenza del mandato esplorativo [1][2]. L'operazione politica intende estromettere dal potere Benjamin Netanyahu in vista del voto di fiducia in Parlamento [1][2].",
+      "published_window": "Ultime 24h (06/12/2026 sera - 07/12/2026 mattina)",
+      "location": {
+        "name": "Gerusalemme",
+        "country": "Israele",
+        "lat": 31.7683,
+        "lng": 35.2137
+      },
+      "context_box": {
+        "place_context": "Gerusalemme costituisce il cuore istituzionale di Israele ed è la sede della Knesset e della Presidenza dello Stato.",
+        "key_figures": [
+          {
+            "name": "Gadi Eisenkot",
+            "role": "Leader del partito Yashar ed ex Capo di Stato Maggiore delle forze armate",
+            "brief_bio": "Generale a riposo e figura centrale della coalizione centrista di opposizione."
+          },
+          {
+            "name": "Benjamin Netanyahu",
+            "role": "Primo Ministro uscente di Israele",
+            "brief_bio": "Leader del partito conservatore Likud, al potere per quasi un trentennio."
+          }
+        ],
+        "politics_and_bias": "Duro confronto tra la coalizione del cambiamento a guida centrista e il Blocco di destra nazionalista guidato da Netanyahu.",
+        "acronyms": [
+          {
+            "term": "IDF",
+            "meaning": "Israel Defense Forces, le forze di difesa militari dello Stato d'Israele."
+          }
+        ],
+        "background": "L'annuncio giunge dopo quattro settimane di serrati negoziati elettorali avviati a seguito del voto politico straordinario di fine ottobre."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Reuters",
+          "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
+          "url": "https://www.reuters.com/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Sky TG24",
+          "title": "Israele, Eisenkot annuncia nuovo governo. Media: fiducia non prima di giovedì",
+          "url": "https://tg24.sky.it/",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "attacco-houthi-grattacielo-riyadh",
+      "category": "esteri",
+      "title": "Arabia Saudita: drone degli Houthi colpisce la Al Faisaliah Tower a Riyadh",
+      "summary": "Un attacco condotto con drone dal movimento Houthi ha colpito la facciata della Al Faisaliah Tower nel centro finanziario di Riyadh [1][2]. La Protezione Civile saudita ha confermato danni lievi e l'assenza di feriti, mentre le forze yemenite hanno rivendicato l'azione come rappresaglia per i bombardamenti su Sanaa [1][2].",
+      "published_window": "Ultime 24h (06/12/2026 sera - 07/12/2026)",
+      "location": {
+        "name": "Riyadh",
+        "country": "Arabia Saudita",
+        "lat": 24.6903,
+        "lng": 46.6853
+      },
+      "context_box": {
+        "place_context": "Riyadh è il centro economico, finanziario e governativo del Regno saudita.",
+        "key_figures": [
+          {
+            "name": "Yahya Saree",
+            "role": "Portavoce militare del movimento Houthi",
+            "brief_bio": "Ufficiale responsabile degli annunci operativi delle forze Ansar Allah nello Yemen."
+          }
+        ],
+        "politics_and_bias": "La recrudescenza degli sbandamenti militari riflette il persistere delle tensioni geopolitiche tra le milizie filo-iraniane e la coalizione a guida saudita.",
+        "acronyms": [
+          {
+            "term": "GCC",
+            "meaning": "Gulf Cooperation Council, il Consiglio di Cooperazione del Golfo."
+          }
+        ],
+        "background": "L'attacco segue gli avvertimenti diffusi dal gruppo ribelle yemenita all'indirizzo di specifici obiettivi commerciali nella capitale saudita."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Al Jazeera",
+          "title": "Houthi drone strikes iconic Riyadh tower",
+          "url": "https://www.aljazeera.com/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "The Independent",
+          "title": "Houthis hit Saudi Arabia's first skyscraper as Middle East tensions mount",
+          "url": "https://www.independent.co.uk/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "fmi-ucraina-accordo-tranche-1-6-miliardi",
+      "category": "sotto_riportata",
+      "title": "Ucraina e FMI raggiungono l'accordo a livello di staff per 1,6 miliardi di dollari",
+      "summary": "Il Fondo Monetario Internazionale e le autorità di Kiev hanno siglato l'accordo tecnico sulle ultime revisioni del programma di aiuti Extended Fund Facility da 8,1 miliardi di dollari [1][2]. Lo sblocco della tranche da 1,6 miliardi resta subordinato al formale impegno dei donatori internazionali e alla successiva ratifica del cda FMI [1][2].",
+      "published_window": "Ultime 24h (06/12/2026 - 07/12/2026)",
+      "location": {
+        "name": "Kiev",
+        "country": "Ucraina",
+        "lat": 50.4501,
+        "lng": 30.5234
+      },
+      "context_box": {
+        "place_context": "Kiev è il centro decisionale dove si programmano le misure di stabilità macroeconomica di fronte al prosieguo del conflitto.",
+        "key_figures": [
+          {
+            "name": "Gavin Gray",
+            "role": "Capo missione FMI per l'Ucraina",
+            "brief_bio": "Funzionario del Fondo Monetario che dirige le negoziazioni finanziarie con l'esecutivo ucraino."
+          }
+        ],
+        "politics_and_bias": "Il supporto finanziario si intreccia con i percorsi di riforma strutturale richiesti dagli alleati occidentali per il processo di integrazione europea.",
+        "acronyms": [
+          {
+            "term": "FMI",
+            "meaning": "Fondo Monetario Internazionale, istituzione finanziaria multilaterale con sede a Washington."
+          },
+          {
+            "term": "EFF",
+            "meaning": "Extended Fund Facility, meccanismo di finanziamento a lungo termine del Fondo Monetario."
+          }
+        ],
+        "background": "L'economia ucraina risente dei continui attacchi alle infrastrutture critiche ed energetiche, con stime di contrazione del PIL dello 0,8% per l'anno in corso."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "The Kyiv Independent",
+          "title": "Ukraine reaches deal on $1.6 billion IMF tranche as negotiations conclude",
+          "url": "https://kyivindependent.com/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "IMF",
+          "title": "IMF Staff Reach Staff-Level Agreement on Ukraine's Extended Fund Facility Arrangement",
+          "url": "https://www.imf.org/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "usa-esecuzione-nidal-hasan-fort-hood",
+      "category": "sotto_riportata",
+      "title": "Stati Uniti: eseguita la condanna a morte dell'ex maggiore Nidal Hasan a Fort Hood",
+      "summary": "Le autorità della giustizia militare statunitense hanno portato a termine l'esecuzione dell'ex maggiore Nidal Hasan tramite plotone di fucilazione nella base di Fort Hood [1][2]. Si tratta della prima condanna a morte di tipo militare eseguita con questo metodo negli USA dal 1945 [1][2].",
+      "published_window": "Ultime 24h (06/12/2026 - 07/12/2026)",
+      "location": {
+        "name": "Fort Hood",
+        "country": "Stati Uniti",
+        "lat": 31.1352,
+        "lng": -97.7788
+      },
+      "context_box": {
+        "place_context": "La base militare di Fort Hood in Texas è stata il luogo dell'attentato del 2009 ed è la sede in cui è stata condotta la pena capitale.",
+        "key_figures": [
+          {
+            "name": "Nidal Hasan",
+            "role": "Ex psichiatra ed ex ufficiale dell'esercito degli Stati Uniti",
+            "brief_bio": "Autore della strage militare del 2009 condannato alla pena di morte dalla corte marziale."
+          }
+        ],
+        "politics_and_bias": "Il ricorso alla pena di morte nel sistema di giustizia militare riaccende le discussioni sull'applicazione della pena capitale negli Stati Uniti.",
+        "acronyms": [
+          {
+            "term": "USA",
+            "meaning": "Stati Uniti d'America."
+          }
+        ],
+        "background": "Hasan venne condannato nel 2013 per l'uccisione di 13 persone e il ferimento di oltre 30 militari; l'ordine d'esecuzione ha ricevuto la firma presidenziale nel corso del 2026."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Reuters",
+          "title": "The execution of Nidal Hasan: A Reuters eyewitness account",
+          "url": "https://www.reuters.com/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "PBS News",
+          "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood",
+          "url": "https://www.pbs.org/",
+          "language": "en"
+        }
+      ]
+    }
+  ]
+}

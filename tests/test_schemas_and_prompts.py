@@ -47,10 +47,12 @@ class PromptAndPipelineTests(unittest.TestCase):
             self.assertIn("lat", ev["location"])
             self.assertIn("lng", ev["location"])
 
-    def test_build_index_lists_initial_edition(self) -> None:
+    def test_build_index_lists_editions(self) -> None:
         idx = build_index()
-        self.assertEqual(idx["latest_daily"], "2026-12-04")
-        self.assertEqual(len(idx["daily"]), 1)
+        self.assertGreaterEqual(len(idx["daily"]), 1)
+        self.assertEqual(idx["latest_daily"], idx["daily"][0]["date"])
+        dates = {item["date"] for item in idx["daily"]}
+        self.assertIn("2026-12-04", dates)
 
 
 if __name__ == "__main__":

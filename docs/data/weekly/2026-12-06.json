@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-06",
+  "week_start": "2026-11-30",
+  "confirmed_period_banner": "Settimana confermata: 30/11/2026 – 06/12/2026.",
+  "edition_summary": "La settimana dal 30 novembre al 6 dicembre 2026 è stata caratterizzata da una marcata escalation militare nello Stretto di Hormuz tra forze statunitensi e iraniane, dall'avvio di un'aggressiva campagna tariffaria degli USA contro 14 economie partner, dall'inasprimento dei raid energetici russi in Ucraina affiancati da tentativi diplomatici guidati dalla Casa Bianca, e dall'avvio di un serrato scrutinio del Congresso americano sui semiconduttori ad alta tecnologia destinati al mercato cinese.",
+  "generated_at": "2026-12-07T17:54:30+01:00",
+  "model": "gemini-3.5-flash",
+  "dossiers": [
+    {
+      "id": "escalation-stretto-hormuz-usa-iran",
+      "region": "Medio Oriente",
+      "title": "Escalation nello Stretto di Hormuz: scontro navale e incidente aereo tra USA e Iran",
+      "executive_summary": "Negli ultimi sette giorni le tensioni nel Golfo Persico si sono inasprite a seguito di una serie di incidenti navali e aerei tra le forze armate statunitensi e le Guardie della Rivoluzione Islamica iraniana (IRGC) [1]. Il 6 dicembre 2026, il Comando Centrale degli Stati Uniti (CENTCOM) ha confermato di aver neutralizzato un battello autonomo iraniano intento a posare mine navali nella rotta strategica dello Stretto di Hormuz [2]. Nel corso del medesimo ingaggio, un caccia F-16 americano è precipitato nell'area in un episodio inizialmente attribuito a difesa aerea ostile e successivamente classificato da Washington come fuoco amico durante le operazioni anti-drone, innescando immediate ripercussioni sulla stabilità dei trasporti petroliferi globali [3].",
+      "location": {
+        "name": "Stretto di Hormuz",
+        "country": "Iran / Oman",
+        "lat": 26.56,
+        "lng": 56.25
+      },
+      "context_box": {
+        "historical_background": "Lo Stretto di Hormuz rappresenta uno dei punti di strozzatura (chokepoints) energetici più critici al mondo, attraverso il quale transita quotidianamente circa un quinto del petrolio greggio consumato a livello globale. In seguito al progressivo deterioramento degli accordi sul nucleare (JCPOA) e all'aumento della presenza navale statunitense nel Golfo, Teheran ha adottato la dottrina della 'difesa attiva', rispondendo alla pressione economica con pattuigliamenti aggressivi, posa di minacce alla navigazione commerciale e minacce di blocco dello stretto.",
+        "political_alignments": "Gli Stati Uniti e gli alleati regionali sostengono l'inviolabilità del principio di libertà di navigazione nelle acque internazionali e difendono il proprio contingente navale come baluardo della sicurezza energetica. Al contrario, la Repubblica Islamica dell'Iran considera la presenza militare occidentale come un'ingerenza ostile e un'aggressione diretta alla propria sovranità marittima.",
+        "key_figures": [
+          {
+            "name": "Donald Trump",
+            "role": "Presidente degli Stati Uniti",
+            "profile": "Sostenitore della politica di massima pressione contro Teheran, ha ribadito la determinazione di Washington nel proteggere le rotte marittime commerciali e rispondere con decisione ad azioni ostili nel Golfo."
+          },
+          {
+            "name": "Michael Kurilla",
+            "role": "Comandante Generale del CENTCOM",
+            "profile": "Ufficiale dell'Esercito americano a capo delle operazioni militari statunitensi in Medio Oriente, responsabile del coordinamento della sicurezza navale e delle indagini sull'abbattimento dell'F-16."
+          },
+          {
+            "name": "Alireza Tangsiri",
+            "role": "Comandante della Marina dell'IRGC",
+            "profile": "Vertice delle forze marittime della Guardia Rivoluzionaria iraniana, promotore di strategie di guerra asimmetrica, inclusi droni marittimi e mine navali nello Stretto di Hormuz."
+          }
+        ],
+        "acronyms": [
+          {
+            "term": "CENTCOM",
+            "meaning": "United States Central Command, comando militare USA per l'area del Medio Oriente e dell'Asia centrale."
+          },
+          {
+            "term": "IRGC",
+            "meaning": "Islamic Revolutionary Guard Corps, corpo di élite delle forze armate della Repubblica Islamica dell'Iran."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "gCaptain / CENTCOM",
+          "title": "US Says F-16 Fighter Downed Near Strait of Hormuz Due To Friendly Fire",
+          "url": "https://gcaptain.com/us-says-f-16-fighter-downed-near-strait-of-hormuz-due-to-friendly-fire/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Daily Sabah",
+          "title": "Iran war's energy impact 7 times Russia-Ukraine shock, Şimşek says",
+          "url": "https://www.dailysabah.com/business/economy/iran-wars-energy-impact-7-times-russia-ukraine-shock-simsek-says",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "Deutsche Bank Research",
+          "title": "Frank Kelly's Geopolitical Week Ahead: Tensions escalate between Iran, US and Saudi Arabia",
+          "url": "https://www.dws.com/insights/geopolitical-week-ahead/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "nuova-ondata-dazi-usa-sezione-301",
+      "region": "Globale",
+      "title": "Commercio Globale: nuova offensiva tariffaria degli USA contro 14 nazioni partner",
+      "executive_summary": "Nel corso della settimana l'amministrazione statunitense ha formalizzato un vasto pacchetto tariffario applicato ai sensi della Sezione 301 del Trade Act del 1974 e dell'IEEPA contro 14 economie internazionali [1]. Il provvedimento introduce dazi sulle importazioni provenienti dalla Malesia (18%-25%), dal Vietnam (35%) e dalla Cina (fino al 40%), estendendosi anche ad altri mercati asiatici ed europei [2]. La decisione segue la pronuncia della Corte Suprema che aveva invalido precedenti decreti emergenziali, spingendo la rappresentanza commerciale USTR a riconsiderare i fondamenti giuridici per sanzionare presunte pratiche scorrette della manifattura estera [3].",
+      "location": {
+        "name": "Washington D.C.",
+        "country": "Stati Uniti",
+        "lat": 38.8951,
+        "lng": -77.0364
+      },
+      "context_box": {
+        "historical_background": "La Sezione 301 del Trade Act statunitense autorizza il Presidente a imporre ritorsioni commerciali unilaterali qualora un paese estero adotti politiche ritenute irragionevoli o discriminatorie nei confronti delle merci e dei servizi americani. Dopo che i primi dazi d'emergenza IEEPA promulgati dalla Casa Bianca sono stati respinti sul piano costituzionale, la rappresentanza USTR ha ristrutturato la propria offensiva legale prendendo di mira i settori tecnologici ed elettronici dell'Asia-Pacifico.",
+        "political_alignments": "La Casa Bianca motiva la stretta protezionistica con l'esigenza di difendere la base manifatturiera interna, riequilibrare i disavanzi commerciali ed eliminare i sussidi statali distorsivi. Per contro, le nazioni interessate (in primis i paesi membri dell'ASEAN e l'Unione Europea) denunciano l'impatto destabilizzante delle misure unilaterali sulle filiere produttive e preannunciano ricorsi e contromisure.",
+        "key_figures": [
+          {
+            "name": "Howard Lutnick",
+            "role": "Segretario al Commercio degli Stati Uniti",
+            "profile": "Figura chiave nell'orientamento economico dell'amministrazione Trump, promotore di tariffe aggressive volte a favorire il reshoring industriale sul suolo americano."
+          },
+          {
+            "name": "Jamieson Greer",
+            "role": "Rappresentante per il Commercio degli Stati Uniti (USTR)",
+            "profile": "Avvocato ed esecutore tecnico delle sanzioni commerciali, incaricato di negoziare gli accordi bilaterali di reciprocità tariffaria."
+          },
+          {
+            "name": "Tengku Zafrul Aziz",
+            "role": "Ministro del Commercio e dell'Industria della Malesia",
+            "profile": "Esponente di spicco dei paesi ASEAN colpiti, impegnato nel coordinare le risposte regionali e nel richiedere esenzioni per la filiera dei semiconduttori."
+          }
+        ],
+        "acronyms": [
+          {
+            "term": "USTR",
+            "meaning": "United States Trade Representative, agenzia dell'esecutivo americano responsabile delle politiche commerciali internazionali."
+          },
+          {
+            "term": "IEEPA",
+            "meaning": "International Emergency Economic Powers Act, legge federale sulle sanzioni d'emergenza economica."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "The Edge Malaysia",
+          "title": "Fresh round of US tariffs poses limited near-term threat to Malaysia's exports",
+          "url": "https://theedgemalaysia.com/node/736128",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Deutsche Bank Research",
+          "title": "Geopolitical Week Ahead: Trump Administration announces new tariffs",
+          "url": "https://www.dws.com/insights/geopolitical-week-ahead/",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "FDD Geopolitical News",
+          "title": "US Trade Representative publishes Section 301 findings on global trade",
+          "url": "https://www.fdd.org/analysis/2026/11/30/geopolitical-news/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "guerra-ucraina-strategia-energetica-russa-kushner",
+      "region": "Europa",
+      "title": "Guerra in Ucraina: escalation di bombardamenti alla rete elettrica e canale diplomatico Kushner",
+      "executive_summary": "Nella prima settimana di dicembre 2026, la Russia ha intensificato la campagna di raid aerei sferrati contro la rete di trasmissione elettrica e le centrali idriche e termiche ucraine, mirando a comprometterne la tenuta in vista dei mesi più rigidi dell'inverno [1]. Allo stesso tempo, si registra per la prima volta un impatto significativo anche sulle infrastrutture energetiche delle regioni di confine all'interno della Federazione Russa, colpite dai droni a lungo raggio di Kiev [2]. Sul versante diplomatico, l'intervista rilasciata dall'inviato speciale americano Jared Kushner ha sollevato interrogativi tra gli alleati NATO riguardo al perimetro delle trattative di pace promosse da Washington [3].",
+      "location": {
+        "name": "Kiev",
+        "country": "Ucraina",
+        "lat": 50.4501,
+        "lng": 30.5234
+      },
+      "context_box": {
+        "historical_background": "Dall'inizio dell'invasione su vasta scala nel 2022, Mosca ha ripetutamente utilizzato la distruzione delle infrastrutture civili come leva strategica per fiaccare la resistenza dell'Ucraina. Negli ultimi due anni, mentre Kiev ha potenziato il proprio arsenale droni per colpire depositi di carburante e raffinerie russe, il sistema energetico ucraino ha subito danni strutturali profondi, dipendendo in misura crescente dall'assistenza tecnica e dalla protezione antiaerea fornita dall'Occidente.",
+        "political_alignments": "Il governo ucraino esige garanzie vincolanti di sicurezza ed esclude qualsiasi cessione territoriale incontrollata, sollecitando l'invio immediato di sistemi di difesa missilistica. La Russia intende sfruttare la pressione sul fronte civile per imporre condizioni di resa politica, mentre l'amministrazione americana spinge per accelerare i canali di dialogo prima dell'insediamento delle nuova maggioranza al Congresso.",
+        "key_figures": [
+          {
+            "name": "Volodymyr Zelenskyy",
+            "role": "Presidente dell'Ucraina",
+            "profile": "Leader del governo di Kiev, costantemente impegnato ad assicurare forniture di difesa aerea e supporto finanziario per il ripristino delle centrali danneggiate."
+          },
+          {
+            "name": "Vladimir Putin",
+            "role": "Presidente della Federazione Russa",
+            "profile": "Capo dello Stato russo, determinatore della strategia di pressione logistica e bellica contro la popolazione e le infrastrutture critiche ucraine."
+          },
+          {
+            "name": "Jared Kushner",
+            "role": "Inviato Speciale degli Stati Uniti",
+            "profile": "Diplomatico incaricato dalla Casa Bianca di sondare in via riservata le condizioni operative per un possibile piano di cessate il fuoco tra Kiev e Mosca."
+          }
+        ],
+        "acronyms": [
+          {
+            "term": "NATO",
+            "meaning": "North Atlantic Treaty Organization, alleanza di difesa collettiva tra paesi euro-atlantici."
+          },
+          {
+            "term": "OSINT",
+            "meaning": "Open Source Intelligence, analisi informativa condotta tramite il monitoraggio di fonti aperte e satellitari."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Atlantic Council / UkraineAlert",
+          "title": "As Putin tries to freeze Ukraine, Russians also face winter woes",
+          "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-putin-tries-to-freeze-ukraine-russians-also-face-winter-woes/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Institute for the Study of War (ISW)",
+          "title": "Russian Offensive Campaign Assessment & Infrastructure Damage",
+          "url": "https://www.understandingwar.org/backgrounder/russia-ukraine-war-report-december-2026",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "Atlantic Council",
+          "title": "Kushner interview raises questions over US role in Russia-Ukraine talks",
+          "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/kushner-interview-raises-questions-over-us-role-in-russia-ukraine-talks/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "scrutinio-congresso-usa-nvidia-semiconduttori-cina",
+      "region": "Americhe",
+      "title": "Tecnologia e Geopolitica: il Congresso USA interroga Nvidia sulle esportazioni verso la Cina",
+      "executive_summary": "Il 1° e il 3 dicembre 2026, il CEO di Nvidia, Jensen Huang, è stato ascoltato in audizioni riservate e pubbliche dinanzi a quattro commissioni del Congresso degli Stati Uniti a Washington [1]. L'inchiesta congressuale verte sull'individuazione di processori grafici di ultima generazione Blackwell all'interno di data center operati da strutture vicine all'intelligence di Pechino, nonché sulle indagini avviate da FBI e SEC [2]. I parlamentari hanno duramente messo in discussione l'efficacia dei controlli all'esportazione del Dipartimento del Commercio, paventando rischi critici per la sicurezza nazionale e il predominio tecnologico americano nell'IA [3].",
+      "location": {
+        "name": "Washington D.C. / Silicon Valley",
+        "country": "Stati Uniti",
+        "lat": 37.3875,
+        "lng": -122.0575
+      },
+      "context_box": {
+        "historical_background": "Nel quadro della competizione strategica sulle tecnologie dual-use, gli Stati Uniti hanno progressivamente inasprito i limiti all'esportazione di microchip e acceleratori avanzati indispensabili per addestrare modelli d'intelligenza artificiale. Nonostante le revisioni alle architetture d'hardware effettuate dalle aziende americane per rispettare le soglie legali, rapporti d'intelligence indicano il ricorso a triangolazioni commerciali e società di comodo per aggirare l'embargo ed equipaggiare centri di calcolo cinesi.",
+        "political_alignments": "I bipartisan nel Congresso chiedono una chiusura totale dei canali di export tecnologico e la massima sanzione contro i soggetti privati che violano le restrizioni. I vertici del settore tecnologico difendono invece la legittimità della propria condotta, sostenendo che un'eccessiva frammentazione dei mercati danneggi la capacità di investimento della ricerca e dello sviluppo occidentale.",
+        "key_figures": [
+          {
+            "name": "Jensen Huang",
+            "role": "CEO di Nvidia",
+            "profile": "Cofondatore e capo esecutivo del colosso dei microchip di Santa Clara, chiamato a giustificare di fronte ai legislatori l'integrità delle filiere distributive globali della sua azienda."
+          },
+          {
+            "name": "Howard Lutnick",
+            "role": "Segretario al Commercio degli Stati Uniti",
+            "profile": "Responsabile dell'applicazione dei controlli tecnologici del Bureau of Industry and Security (BIS), convocato in Parlamento per chiarire le lacune nella vigilanza."
+          },
+          {
+            "name": "John Moolenaar",
+            "role": "Presidente della Commissione Selezionata sulla Cina del Congresso",
+            "profile": "Deputato alla guida dell'organo congressuale incaricato di contrastare lo spionaggio economico e il trasferimento non autorizzato di tecnologie critiche verso Pechino."
+          }
+        ],
+        "acronyms": [
+          {
+            "term": "SEC",
+            "meaning": "Securities and Exchange Commission, ente governativo statunitense preposto alla vigilanza sui mercati finanziari."
+          },
+          {
+            "term": "FBI",
+            "meaning": "Federal Bureau of Investigation, agenzia federale di polizia giudiziaria ed intelligenza interna degli USA."
+          },
+          {
+            "term": "CCP",
+            "meaning": "Chinese Communist Party, Partito Comunista Cinese."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Deutsche Bank Research",
+          "title": "Nvidia scrutiny moves to Washington: Jensen Huang testifies before Congress",
+          "url": "https://www.dws.com/insights/geopolitical-week-ahead/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Wall Street Journal / FDD",
+          "title": "Congressional committees investigate Nvidia Blackwell chip placement in China",
+          "url": "https://www.fdd.org/analysis/2026/11/30/geopolitical-news/",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "Reuters",
+          "title": "Lawmakers press Commerce Department over semiconductor export control loopholes",
+          "url": "https://www.reuters.com/technology/us-congress-nvidia-china-semiconductor-inquiry-2026",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "sources_audit": {
+    "summary": "Il parco fonti impiegato per l'edizione del dossier settimanale (30/11/2026 – 06/12/2026) raccoglie un mix bilanciato di agenzie internazionali primarie (Reuters), quotidiani economico-finanziari regionali (The Edge Malaysia, Daily Sabah), organi istituzionali militari/di intelligence (CENTCOM) e centri d'analisi geopolitica indipendenti (Atlantic Council, ISW, FDD, Deutsche Bank Research).",
+    "score": 9,
+    "score_rationale": "Il punteggio di 9/10 riflette l'elevata rispondenza e freschezza cronologica delle notizie, tutte rigorosamente riferite alla finestra 30/11/2026 – 06/12/2026. La corroborazione incrociata tra dichiarazioni ufficiali di governo e reportage giornalistici indipendenti garantisce l'assenza di bias ideologici unilatari.",
+    "source_breakdown": [
+      {
+        "name": "gCaptain / US CENTCOM",
+        "type": "Stampa marittima specializzata / Fonte militare istituzionale",
+        "reliability_note": "Massima accuratezza su dinamiche d'ingaggio navale ed incidenti nello Stretto di Hormuz."
+      },
+      {
+        "name": "Atlantic Council",
+        "type": "Think tank di analisi geopolitica",
+        "reliability_note": "Rigoroso bilanciamento nell'esame delle infrastrutture energetiche nell'Europa dell'Est e sui canali di mediazione."
+      },
+      {
+        "name": "Deutsche Bank Research",
+        "type": "Analisi economico-geopolitica",
+        "reliability_note": "Trasparenza e accuratezza sull'agenda politica di Washington, audizioni al Congresso e dazi Sezione 301."
+      },
+      {
+        "name": "The Edge Malaysia",
+        "type": "Testata economico-finanziaria regionale",
+        "reliability_note": "Prospettiva diretta e imparziale dalle economie dell'Asia-Pacifico sull'impatto dei dazi USTR."
+      }
+    ]
+  }
+}
