@@ -3,10 +3,13 @@
 from __future__ import annotations
 
 import json
+import tempfile
 import unittest
 from datetime import date
+from pathlib import Path
+from unittest import mock
 
-from scripts.build_index import build_index
+import scripts.build_index as build_index_mod
 from scripts.config import DAILY_DIR
 from scripts.generate_briefing import extract_json_object, render_prompt
 
@@ -48,7 +51,13 @@ class PromptAndPipelineTests(unittest.TestCase):
             self.assertIn("lng", ev["location"])
 
     def test_build_index_lists_editions(self) -> None:
-        idx = build_index()
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_dir = Path(tmp)
+            with (
+                mock.patch.object(build_index_mod, "INDEX_PATH", tmp_dir / "index.json"),
+                mock.patch.object(build_index_mod, "DOCS_DIR", tmp_dir),
+            ):
+                idx = build_index_mod.build_index()
         self.assertGreaterEqual(len(idx["daily"]), 1)
         self.assertEqual(idx["latest_daily"], idx["daily"][0]["date"])
         dates = {item["date"] for item in idx["daily"]}
