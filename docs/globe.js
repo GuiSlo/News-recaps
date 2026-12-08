@@ -631,15 +631,32 @@ export class NewsGlobe {
     }
     this.highlightMarker(itemId);
     const isMobileBg = window.innerWidth <= 980;
-    this.map.flyTo({
-      center: [entry.loc.lng, entry.loc.lat],
-      zoom: isMobileBg ? 3.8 : 4.2,
-      offset: [0, 0],
-      duration: 1550,
-      curve: 1.25,
-      easing: (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2),
-      essential: true,
-    });
+    const targetZoom = isMobileBg ? 3.8 : 4.2;
+    const cur = this.map.getCenter();
+    const distDeg = Math.hypot(entry.loc.lng - cur.lng, entry.loc.lat - cur.lat);
+    const easeInOutCubic = (t) =>
+      t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+
+    if (distDeg > 35) {
+      this.map.flyTo({
+        center: [entry.loc.lng, entry.loc.lat],
+        zoom: targetZoom,
+        offset: [0, 0],
+        duration: 1600,
+        curve: 1.05,
+        easing: easeInOutCubic,
+        essential: true,
+      });
+    } else {
+      this.map.easeTo({
+        center: [entry.loc.lng, entry.loc.lat],
+        zoom: targetZoom,
+        offset: [0, 0],
+        duration: 1350,
+        easing: easeInOutCubic,
+        essential: true,
+      });
+    }
     const popup = entry.marker.getPopup();
     if (openPopup && popup && !popup.isOpen()) {
       entry.marker.togglePopup();
@@ -735,15 +752,30 @@ function sanitizePolygonRings(rings, minStep) {
     const ring = rings[rIdx];
     if (!ring || ring.length < 4) continue;
 
+    // Se l'anello attraversa l'antimeridiano (±180°, es. punta estrema Chukotka in Russia),
+    // proietta i pochi vertici oltre il margine sull'emisfero dominante senza scartare il Paese
+    // né generare fasce avvolgenti sulla sfera.
     let crossesAntimeridian = false;
+    let eastCount = 0;
+    let westCount = 0;
+    for (let i = 0; i < ring.length; i++) {
+      if (ring[i][0] >= 0) eastCount++;
+      else westCount++;
+      if (i > 0 && Math.abs(ring[i][0] - ring[i - 1][0]) > 170) {
+        crossesAntimeridian = true;
+      }
+    }
+    const clampEast = crossesAntimeridian && eastCount >= westCount;
+    const clampWest = crossesAntimeridian && westCount > eastCount;
+
     const decimated = [];
     for (let i = 0; i < ring.length; i++) {
-      const lng = Math.max(-179.95, Math.min(179.95, ring[i][0]));
+      let lng = ring[i][0];
+      if (clampEast && lng < 0) lng = 179.95;
+      else if (clampWest && lng > 0) lng = -179.95;
+      lng = Math.max(-179.95, Math.min(179.95, lng));
       const lat = Math.max(-84.5, Math.min(84.5, ring[i][1]));
-      if (i > 0 && Math.abs(lng - ring[i - 1][0]) > 170) {
-        crossesAntimeridian = true;
-        break;
-      }
+
       if (
         decimated.length === 0 ||
         i === ring.length - 1 ||
@@ -754,8 +786,8 @@ function sanitizePolygonRings(rings, minStep) {
       }
     }
 
-    if (crossesAntimeridian || decimated.length < 4) {
-      if (rIdx === 0) return null; // scarta questo poligono avvolgente
+    if (decimated.length < 4) {
+      if (rIdx === 0) return null;
       continue;
     }
 

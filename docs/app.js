@@ -612,8 +612,10 @@ function checkNewEditionNotification() {
   }
 }
 
-let mobileScrollRaf = null;
+let mobileAnimRaf = null;
 let mobileScrollHandler = null;
+let currentShiftPx = 0;
+let targetShiftPx = 0;
 
 function setupMobileGlobeChoreography() {
   if (mobileScrollHandler) {
@@ -621,17 +623,35 @@ function setupMobileGlobeChoreography() {
     window.removeEventListener("resize", mobileScrollHandler);
     mobileScrollHandler = null;
   }
+  if (mobileAnimRaf) {
+    window.cancelAnimationFrame(mobileAnimRaf);
+    mobileAnimRaf = null;
+  }
+
+  const animateShift = () => {
+    const diff = targetShiftPx - currentShiftPx;
+    if (Math.abs(diff) < 0.35) {
+      currentShiftPx = targetShiftPx;
+      globe.setVerticalShift(currentShiftPx);
+      mobileAnimRaf = null;
+      return;
+    }
+    currentShiftPx += diff * 0.1;
+    globe.setVerticalShift(currentShiftPx);
+    mobileAnimRaf = window.requestAnimationFrame(animateShift);
+  };
 
   const update = () => {
-    mobileScrollRaf = null;
     if (window.innerWidth > 980) {
+      targetShiftPx = 0;
+      currentShiftPx = 0;
       globe.setVerticalShift(0);
       return;
     }
 
     const cards = Array.from(document.querySelectorAll(".news-card"));
     if (!cards.length) {
-      globe.setVerticalShift(0);
+      targetShiftPx = 0;
       return;
     }
 
@@ -639,7 +659,7 @@ function setupMobileGlobeChoreography() {
     let activeCard = cards[0];
     for (const card of cards) {
       const rect = card.getBoundingClientRect();
-      if (rect.top <= vh * 0.62) {
+      if (rect.top <= vh * 0.58) {
         activeCard = card;
       } else {
         break;
@@ -647,16 +667,17 @@ function setupMobileGlobeChoreography() {
     }
 
     const activeRect = activeCard.getBoundingClientRect();
-    const startBottom = vh * 0.95;
-    const endBottom = vh * 0.28;
+    const startBottom = vh * 0.92;
+    const endBottom = vh * 0.30;
     const rawT = Math.min(
       1,
       Math.max(0, (startBottom - activeRect.bottom) / (startBottom - endBottom))
     );
-    // Curva S fluida: partenza morbida, picco a metà schermo, rallentamento dolce al centro
     const smoothT = rawT * rawT * (3 - 2 * rawT);
-    const shiftPx = (1 - smoothT) * (vh * 0.16);
-    globe.setVerticalShift(shiftPx);
+    targetShiftPx = (1 - smoothT) * (vh * 0.1);
+    if (!mobileAnimRaf) {
+      mobileAnimRaf = window.requestAnimationFrame(animateShift);
+    }
 
     const itemId = activeCard.getAttribute("data-id");
     if (itemId && itemId !== state.activeItemId) {
@@ -672,12 +693,7 @@ function setupMobileGlobeChoreography() {
     }
   };
 
-  mobileScrollHandler = () => {
-    if (!mobileScrollRaf) {
-      mobileScrollRaf = window.requestAnimationFrame(update);
-    }
-  };
-
+  mobileScrollHandler = update;
   window.addEventListener("scroll", mobileScrollHandler, { passive: true });
   window.addEventListener("resize", mobileScrollHandler, { passive: true });
   update();
