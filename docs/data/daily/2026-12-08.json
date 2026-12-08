@@ -1,0 +1,384 @@
+{
+  "date": "2026-12-08",
+  "confirmed_date_banner": "Data confermata: 08/12/2026. Solo notizie 07/12/2026 – 08/12/2026.",
+  "edition_summary": "Le ultime 24 ore vedono forti frizioni politiche in Italia sulle alleanze europee e sulla manovra economica, mentre sul piano internazionale gli USA inaspriscono le sanzioni contro il petrolio iraniano e la Germania avvia colloqui strategici con la Cina a Pechino. In parallelo, emergono sviluppi diplomatici e ambientali poco coperti dai media tradizionali, tra il disgelo tra Tagikistan e Talebani e le nuove iniziative private sull'agricoltura rigenerativa.",
+  "generated_at": "2026-12-08T16:19:19+01:00",
+  "model": "gemini-3.5-flash",
+  "events": [
+    {
+      "id": "frizioni-governo-italiano-le-pen-tajani",
+      "category": "italia",
+      "title": "Scontro nel governo sulle destre europee: Tajani si smarca da Meloni e Salvini",
+      "summary": "All'indomani dell'intervento di Marine Le Pen ad Atreju, il ministro degli Esteri Antonio Tajani ha fortemente criticato un'eventuale vittoria del Rassemblement National in Francia, definendola un rischio per la tenuta dell'Unione Europea [1][2]. La presa di distanza ha evidenziato una spaccatura nella maggioranza rispetto a Matteo Salvini e Giorgia Meloni, intenzionati ad aprire al dialogo con la destra sovranista [3].",
+      "published_window": "Ultime 24h (07/12/2026 - 08/12/2026)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "context_box": {
+        "place_context": "Roma è la capitale italiana e sede della manifestazione politica Atreju tenutasi al Circo Massimo.",
+        "key_figures": [
+          {
+            "name": "Antonio Tajani",
+            "role": "Vicepresidente del Consiglio e Ministro degli Esteri",
+            "brief_bio": "Leader di Forza Italia e figura di riferimento del Partito Popolare Europeo in Italia."
+          },
+          {
+            "name": "Matteo Salvini",
+            "role": "Vicepresidente del Consiglio e Ministro delle Infrastrutture",
+            "brief_bio": "Segretario della Lega e sostenitore di un'alleanza tra sovranisti e conservatori a Bruxelles."
+          }
+        ],
+        "politics_and_bias": "Divergenze strategiche in vista delle dinamiche politiche europee tra la linea europeista moderata (Forza Italia/PPE) e la linea sovranista (Lega/Patrioti e FdI/ECR).",
+        "acronyms": [
+          {
+            "term": "PPE",
+            "meaning": "Partito Popolare Europeo, la principale formazione di centrodestra nel Parlamento Europeo."
+          }
+        ],
+        "background": "La presenza di Marine Le Pen alla kermesse di Fratelli d'Italia ha riacceso le tensioni sotterranee tra le diverse componenti del centrodestra italiano riguardo alle future maggioranze nell'UE."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Sky TG24",
+          "title": "Le Pen spacca il centrodestra, Tajani contro Meloni e Salvini: a rischio la tenuta dell'Europa",
+          "url": "https://tg24.sky.it/politica/2026/12/08/rassegna-stampa-prime-pagine-giornali-8-dicembre",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Il Riformista",
+          "title": "Tajani contro Le Pen, messaggio a Meloni e Salvini: Non ci si può alleare con estrema destra",
+          "url": "https://www.ilriformista.it/tajani-contro-le-pen-messaggio-a-meloni-e-salvini-25007648/",
+          "language": "it"
+        },
+        {
+          "index": 3,
+          "name": "il Giornale",
+          "title": "Frenata di Tajani: Con Le Pen l'Ue è a rischio. Il nodo Germania",
+          "url": "https://www.ilgiornale.it/news/europa/frenata-tajani-con-le-pen-lue-rischio-nodo-germania-2407654.html",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "manovra-2027-tensione-condono-edilizio",
+      "category": "italia",
+      "title": "Manovra 2027: stallo nel governo sul condono edilizio e modifiche al Superbonus",
+      "summary": "Il confronto nella maggioranza sulla Legge di Bilancio 2027 registra stallo attorno all'emendamento sul condono edilizio sostenuto dalla Lega [1][2]. Nel frattempo, il ministro dell'Economia Giancarlo Giorgetti ha aperto a modifiche sulla norma spalma-crediti del Superbonus a seguito delle forti proteste di banche e imprese [3][4].",
+      "published_window": "Ultime 24h (07/12/2026 - 08/12/2026)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "context_box": {
+        "place_context": "Sede del Ministero dell'Economia e delle commissioni parlamentari responsabili dell'esame della Manovra.",
+        "key_figures": [
+          {
+            "name": "Giancarlo Giorgetti",
+            "role": "Ministro dell'Economia e delle Finanze",
+            "brief_bio": "Esponente della Lega impegnato nella tutela dei saldi di bilancio e nella gestione del debito pubblico."
+          },
+          {
+            "name": "Nello Musumeci",
+            "role": "Ministro per le Politiche del Mare e la Protezione Civile",
+            "brief_bio": "Esponente di Fratelli d'Italia critico sulle sanatorie in aree a rischio idrogeologico o vincolate."
+          }
+        ],
+        "politics_and_bias": "La trattativa riflette la mediazione tra le richieste della Lega sulla regolarizzazione degli immobili e l'esigenza di Fratelli d'Italia e Mef di garantire rigore finanziario e sicurezza del territorio.",
+        "acronyms": [
+          {
+            "term": "MEF",
+            "meaning": "Ministero dell'Economia e delle Finanze dell'insediamento governativo."
+          }
+        ],
+        "background": "Il Parlamento è in attesa degli emendamenti ufficiali del governo e dei relatori entro il 10 dicembre per procedere con le votazioni in Commissione Bilancio."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Sky TG24",
+          "title": "Manovra, ancora stallo sul condono. Giorgetti conferma stop allo spalmacrediti Superbonus",
+          "url": "https://tg24.sky.it/economia/2026/12/08/manovra-2027-legge-di-bilancio-news",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "La Sintesi",
+          "title": "Il condono edilizio divide la maggioranza, Giorgetti fa marcia indietro sul Superbonus",
+          "url": "https://lasintesi.online/condono-edilizio-maggioranza-giorgetti-superbonus/",
+          "language": "it"
+        },
+        {
+          "index": 3,
+          "name": "LaPresse",
+          "title": "Manovra, Giorgetti apre alle modifiche sullo spalma-crediti del Superbonus",
+          "url": "https://www.lapresse.it/economia/2026/12/07/manovra-giorgetti-apre-alle-modifiche-sullo-spalma-crediti-del-superbonus/",
+          "language": "it"
+        },
+        {
+          "index": 4,
+          "name": "Il Dubbio",
+          "title": "Superbonus, Giorgetti cede: crediti pagati fino all'ultimo centesimo",
+          "url": "https://www.ildubbio.news/politica/superbonus-giorgetti-cede-crediti-pagati-fino-allultimo-centesimo-eb3r752a",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "usa-sanzioni-flotta-ombra-petrolio-iraniano",
+      "category": "esteri",
+      "title": "USA inaspriscono le sanzioni contro la rete ombra del petrolio iraniano",
+      "summary": "Il Dipartimento del Tesoro degli Stati Uniti ha emesso sanzioni contro 35 entità, individui e navi nell'ambito dell'Operation Economic Outcast [1][2]. La misura colpisce un'articolata rete marittima riconducibile all'ex deputato ucraino Viktor Baranskyi, accusata di aver facilitato il contrabbando di petrolio iraniano per centinaia di milioni di dollari [2][3].",
+      "published_window": "Ultime 24h (08/12/2026)",
+      "location": {
+        "name": "Washington D.C.",
+        "country": "Stati Uniti",
+        "lat": 38.9072,
+        "lng": -77.0369
+      },
+      "context_box": {
+        "place_context": "Capitale federale degli Stati Uniti e centro direzionale dell'Office of Foreign Assets Control (OFAC).",
+        "key_figures": [
+          {
+            "name": "Scott Bessent",
+            "role": "Segretario al Tesoro degli Stati Uniti",
+            "brief_bio": "Dirigente dell'amministrazione statunitense responsabile della strategia di pressione economica internazionale."
+          },
+          {
+            "name": "Viktor Baranskyi",
+            "role": "Ex parlamentare ucraino e cittadino russo",
+            "brief_bio": "Capo di una rete informale di società di comodo impiegate per aggirare i blocchi navali e il sanzionamento del greggio."
+          }
+        ],
+        "politics_and_bias": "Le sanzioni rientrano nella linea dura di Washington per azzerare l'export petrolifero iraniano e tagliare le risorse al regime di Teheran.",
+        "acronyms": [
+          {
+            "term": "OFAC",
+            "meaning": "Office of Foreign Assets Control, agenzia del Tesoro USA che gestisce le sanzioni finanziarie esterne."
+          }
+        ],
+        "background": "L'Operation Economic Outcast rappresenta una vasta campagna di monitoraggio e sequestro delle navi cisterna che eludono le sanzioni internazionali sul commercio di idrocarburi."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "U.S. Department of the Treasury",
+          "title": "Operation Economic Outcast Targets Major Oil Network",
+          "url": "https://home.treasury.gov/news/press-releases/jy2776",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "IntelliNews",
+          "title": "US sanctions 35 targets in Iran oil network run by ex-Ukrainian MP",
+          "url": "https://www.intellinews.com/us-sanctions-35-targets-in-iran-oil-network-run-by-ex-ukrainian-mp-357182/",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "Kurdistan24",
+          "title": "US Sanctions Shipping Network Moving Iranian Oil",
+          "url": "https://www.kurdistan24.net/en/story/37628-US-Sanctions-Shipping-Network-Moving-Iranian-Oil",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "dialogo-strategico-germania-cina-pechino",
+      "category": "esteri",
+      "title": "Nono dialogo strategico Germania-Cina a Pechino su sicurezza e Ucraina",
+      "summary": "Il ministro degli Esteri cinese Wang Yi e l'omologo tedesco Johann Wadephul hanno tenuto a Pechino il nono ciclo del Dialogo Strategico Cina-Germania [1][2]. Durante i colloqui, Berlino ha sollecitato la Cina a usare la propria influenza sul Cremlino per fermare il conflitto in Ucraina, mentre Pechino ha richiamato il rispetto del principio di 'Unica Cina' [3][4].",
+      "published_window": "Ultime 24h (07/12/2026 - 08/12/2026)",
+      "location": {
+        "name": "Pechino",
+        "country": "Cina",
+        "lat": 39.9042,
+        "lng": 116.4074
+      },
+      "context_box": {
+        "place_context": "Sede della diplomazia e del governo della Repubblica Popolare Cinese.",
+        "key_figures": [
+          {
+            "name": "Wang Yi",
+            "role": "Ministro degli Esteri della Cina",
+            "brief_bio": "Membro del Politburo della Cina e responsabile dell'indirizzo diplomatico di Pechino."
+          },
+          {
+            "name": "Johann Wadephul",
+            "role": "Ministro degli Esteri della Germania",
+            "brief_bio": "Vertice del Ministero degli Esteri tedesco impegnato nelle relazioni bilaterali con la Cina."
+          }
+        ],
+        "politics_and_bias": "Equilibrio geopolitico tra le esigenze commerciali tedesche in Asia e la posizione diplomatica occidentale sulla Guerra in Ucraina.",
+        "acronyms": [
+          {
+            "term": "CPC",
+            "meaning": "Communist Party of China (Partito Comunista Cinese)."
+          }
+        ],
+        "background": "L'incontro rappresenta la principale piattaforma istituzionale bilaterale tra la prima economia europea e il colosso cinese prima del 55° anniversario delle relazioni diplomatiche."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Ministry of Foreign Affairs of China",
+          "title": "China and Germany Hold the Ninth Round of China-Germany Strategic Dialogue",
+          "url": "https://www.fmprc.gov.cn/mfa_eng/zxxx_662805/202612/t20261207_11529124.html",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Xinhua News",
+          "title": "China, Germany hold strategic dialogue on diplomacy, security",
+          "url": "https://english.news.cn/20261207/9463b2f159a44976a4bf7453488f28d8/c.html",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "UNITED24 Media",
+          "title": "Germany Urges China to Tell Putin War Will Not Succeed During High-Level Talks",
+          "url": "https://united24media.com/world/germany-urges-china-to-tell-putin-war-will-not-succeed-during-high-level-talks-in-beijing-4521",
+          "language": "en"
+        },
+        {
+          "index": 4,
+          "name": "Global Times",
+          "title": "China sends an unusual signal; hopefully Germany reads it correctly",
+          "url": "https://www.globaltimes.cn/page/202612/1324701.shtml",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "disgelo-tagikistan-talebani-vertice-eco",
+      "category": "sotto_riportata",
+      "title": "Disgelo a sorpresa tra Tagikistan e Talebani al vertice ECO a Teheran",
+      "summary": "A margine del vertice dell'Organizzazione per la Cooperazione Economica (ECO) a Teheran, il presidente tagiko Emomali Rahmon si è intrattenuto in colloquio con il ministro degli Esteri talebano Amir Khan Muttaqi [1][2]. Il breve incontro riflette una svolta pragmatica nelle relazioni dell'Asia centrale, indirizzata all'apertura delle rotte commerciali regionali [2][3].",
+      "published_window": "Ultime 24h (07/12/2026 - 08/12/2026)",
+      "location": {
+        "name": "Teheran",
+        "country": "Iran",
+        "lat": 35.6892,
+        "lng": 51.389
+      },
+      "context_box": {
+        "place_context": "Sede dell'18° vertice dei capi di Stato dell'Organizzazione per la Cooperazione Economica.",
+        "key_figures": [
+          {
+            "name": "Emomali Rahmon",
+            "role": "Presidente del Tagikistan",
+            "brief_bio": "Capo di Stato tagiko in carica dal 1994, storicamente riluttante a interazioni formali con l'amministrazione talebana."
+          },
+          {
+            "name": "Amir Khan Muttaqi",
+            "role": "Ministro degli Esteri del regime Talebano",
+            "brief_bio": "Esponente diplomatico di Kabul focalizzato sul ripristino dei collegamenti commerciali nell'Asia centrale."
+          }
+        ],
+        "politics_and_bias": "Strategia pragmatica delle nazioni dell'Asia centrale volta a mettere al sicuro i propri confini e agevolare il commercio merci mantenendo la riserva di non concedere il riconoscimento normativo de jure.",
+        "acronyms": [
+          {
+            "term": "ECO",
+            "meaning": "Economic Cooperation Organization, organizzazione politica ed economica intergovernativa asiatica."
+          }
+        ],
+        "background": "Dushanbe era stata tra le posizioni più intransigenti del blocco centroasiatico contro il regime dei Talebani dopo la presa di potere dell'agosto 2021."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "8AM Media",
+          "title": "From Language to Interests: Signs of Change in Tajikistan-Taliban Ties",
+          "url": "https://8am.media/eng/from-language-to-interests-signs-of-change-in-tajikistan-taliban-ties/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "IntelliNews",
+          "title": "Tajik president criticises closure of Afghanistan-Pakistan border",
+          "url": "https://www.intellinews.com/tajik-president-criticises-closure-of-afghanistan-pakistan-border-357091/",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "Havli Substack",
+          "title": "Is Uzbekistan preparing a family handover?",
+          "url": "https://havli.substack.com/p/is-uzbekistan-preparing-a-family",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "mars-danone-partnership-agricoltura-rigenerativa",
+      "category": "sotto_riportata",
+      "title": "Mars e Danone investono 2,8 milioni di dollari nell'agricoltura rigenerativa",
+      "summary": "I gruppi alimentari Mars e Danone USA hanno avviato una partnership congiunta da 2,8 milioni di dollari destinata a supportare le fattorie lattiero-casearie negli USA [1][2]. Il programma quinquennale mira a introdurre pratiche per la salute dei suoli, la gestione degli effluenti e la riduzione delle emissioni nella filiera [3][4].",
+      "published_window": "Ultime 24h (08/12/2026)",
+      "location": {
+        "name": "White Plains",
+        "country": "Stati Uniti",
+        "lat": 41.034,
+        "lng": -73.7629
+      },
+      "context_box": {
+        "place_context": "Sede della divisione nordamericana di Danone e centro operativo dell'accordo di investimento sostenibile.",
+        "key_figures": [
+          {
+            "name": "Ryan Smith",
+            "role": "Direttore dell'Agricoltura Rigenerativa presso Danone USA",
+            "brief_bio": "Dirigente impegnato nei programmi ambientali per la riduzione dell'impronta di carbonio della filiera lattiera."
+          },
+          {
+            "name": "Martin Terwilliger",
+            "role": "General Manager di Mars Ice Cream",
+            "brief_bio": "Responsabile delle operazioni commerciali e delle iniziative di sostenibilità per la linea gelati di Mars."
+          }
+        ],
+        "politics_and_bias": "Iniziativa industriale privata diretta a decarbonizzare le catene di approvvigionamento alimentari (Scope 3) attraverso incentivi ai produttori locali.",
+        "acronyms": [
+          {
+            "term": "GHG",
+            "meaning": "Greenhouse Gases, i gas a effetto serra la cui riduzione costituisce un target per le multinazionali al 2050."
+          }
+        ],
+        "background": "La produzione di latte rappresenta una delle principali fonti indirette di gas serra per l'industria Dolciaria e dei dessert surgelati, motivando progetti condivisi tra competitor di mercato."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Mars Official",
+          "title": "Mars and Danone USA launch regenerative agriculture pilot partnership",
+          "url": "https://www.mars.com/news-and-stories/press-releases-statements/mars-danone-pilot-partnership-regenerative-agriculture",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "FoodBev Media",
+          "title": "Danone USA and Mars launch $2.8m regenerative agriculture partnership",
+          "url": "https://www.foodbev.com/news/mars-and-danone-invest-2-8m-in-regenerative-agriculture-partnership-for-us-dairy-farms/",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "DairyNews Today",
+          "title": "Mars and Danone invest $2.8m in regenerative agriculture at US dairy farms",
+          "url": "https://dairynews.today/us/news/mars-and-danone-invest-2-8m-in-regenerative-agriculture-at-two-us-dairy-farms.html",
+          "language": "en"
+        },
+        {
+          "index": 4,
+          "name": "Wisevoter",
+          "title": "Mars, Danone Launch $2.8M Dairy Farm Partnership",
+          "url": "https://wisevoter.com/news/mars-danone-launch-2-8m-dairy-farm-partnership/",
+          "language": "en"
+        }
+      ]
+    }
+  ]
+}

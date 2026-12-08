@@ -1,8 +1,19 @@
 {
+<<<<<<< HEAD
   "updated_at": "2026-12-08T16:30:56+01:00",
   "latest_daily": "2026-12-07",
+=======
+  "updated_at": "2026-12-08T16:19:19+01:00",
+  "latest_daily": "2026-12-08",
+>>>>>>> 692cfe60088164adcb2514264d09fa2fd272fa00
   "latest_weekly": "2026-12-06",
   "daily": [
+    {
+      "date": "2026-12-08",
+      "path": "data/daily/2026-12-08.json",
+      "summary": "Le ultime 24 ore vedono forti frizioni politiche in Italia sulle alleanze europee e sulla manovra economica, mentre sul piano internazionale gli USA inaspriscono le sanzioni contro il petrolio iraniano e la Germania avvia colloqui strategici con la Cina a Pechino. In parallelo, emergono sviluppi diplomatici e ambientali poco coperti dai media tradizionali, tra il disgelo tra Tagikistan e Talebani e le nuove iniziative private sull'agricoltura rigenerativa.",
+      "count": 6
+    },
     {
       "date": "2026-12-07",
       "path": "data/daily/2026-12-07.json",
