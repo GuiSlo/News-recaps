@@ -1,4 +1,4 @@
-const CACHE_NAME = "cronaca-pwa-v2";
+const CACHE_NAME = "cronaca-pwa-v3";
 const STATIC_ASSETS = [
   "./",
   "./index.html",
@@ -6,7 +6,10 @@ const STATIC_ASSETS = [
   "./app.js",
   "./globe.js",
   "./manifest.webmanifest",
-  "./icon.svg"
+  "./icon.svg",
+  "./icon-192.png",
+  "./icon-512.png",
+  "./apple-touch-icon.png"
 ];
 
 self.addEventListener("install", (event) => {
