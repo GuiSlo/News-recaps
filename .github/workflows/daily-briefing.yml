@@ -2,10 +2,10 @@ name: Rassegna Quotidiana (24h)
 
 on:
   schedule:
-    # Copre ora solare (05:20 UTC = 06:20 Rome) e ora legale (04:20 UTC = 06:20 Rome).
-    # --min-rome-hour 6 salta lo slot anticipato in inverno ma esegue anche in caso di ritardo della coda GitHub.
-    - cron: "20 4 * * *"
-    - cron: "20 5 * * *"
+    # Minuto fuori picco (:37) anticipato per compensare la coda GitHub Actions e coprire ora solare/legale.
+    # --min-rome-hour 5 evita esecuzioni notturne ma lascia margine per essere pronti entro le 07:00 Europe/Rome.
+    - cron: "37 3 * * *"
+    - cron: "37 4 * * *"
   workflow_dispatch:
     inputs:
       force:
@@ -57,7 +57,7 @@ jobs:
               ARGS="$ARGS --date ${{ inputs.date }}"
             fi
           else
-            ARGS="$ARGS --min-rome-hour 6"
+            ARGS="$ARGS --min-rome-hour 5"
           fi
           python3 -m scripts.generate_briefing $ARGS
 

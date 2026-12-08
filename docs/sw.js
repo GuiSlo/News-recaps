@@ -1,10 +1,11 @@
-const CACHE_NAME = "cronaca-pwa-v3";
+const CACHE_NAME = "cronaca-pwa-v4";
 const STATIC_ASSETS = [
   "./",
   "./index.html",
   "./styles.css",
   "./app.js",
   "./globe.js",
+  "./data/world_features.json",
   "./manifest.webmanifest",
   "./icon.svg",
   "./icon-192.png",

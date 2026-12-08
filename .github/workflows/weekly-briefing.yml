@@ -2,9 +2,9 @@ name: Rassegna Domenicale (7 giorni)
 
 on:
   schedule:
-    # Copre ora solare (06:50 UTC = 07:50 Rome) e ora legale (05:50 UTC = 07:50 Rome).
-    - cron: "50 5 * * 0"
-    - cron: "50 6 * * 0"
+    # Minuto fuori picco (:17) anticipato per compensare la coda GitHub Actions e coprire ora solare/legale.
+    - cron: "17 5 * * 0"
+    - cron: "17 6 * * 0"
   workflow_dispatch:
     inputs:
       force:

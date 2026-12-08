@@ -49,6 +49,15 @@ Ambiente personale di rassegna stampa accessibile da **Mac, iPhone e iPad** (PWA
    - `Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: main, Folder: /docs`.
 6. **Apri l'URL di GitHub Pages su Safari** (Mac, iPhone, iPad) e su iOS/iPadOS usa **Condividi → Aggiungi alla schermata Home** per installarla come app!
 
+### Trigger mattutino puntuale al minuto (opzionale, gratis con cron-job.org)
+I `schedule` gratuiti di GitHub Actions possono subire ritardi di coda. Per avere la rassegna **puntualmente alle 06:20** (e domenica alle **07:55** `Europe/Rome`):
+1. Crea un **Fine-grained Personal Access Token** su GitHub (`Settings → Developer settings → Personal access tokens`) limitato solo al repo `News-recaps` con permesso **Actions: Read and write**.
+2. Su [cron-job.org](https://cron-job.org) (gratuito, fuso `Europe/Rome` con ora legale automatica) imposta un `POST` verso:
+   - Quotidiana (`06:20`): `https://api.github.com/repos/GuiSlo/News-recaps/actions/workflows/daily-briefing.yml/dispatches`
+   - Domenicale (`07:55`): `https://api.github.com/repos/GuiSlo/News-recaps/actions/workflows/weekly-briefing.yml/dispatches`
+   - Header: `Authorization: Bearer <TOKEN>`, `Accept: application/vnd.github+json`, `Content-Type: application/json`
+   - Body: `{"ref":"main","inputs":{"force":"false"}}`
+
 ## Esecuzione locale e futura migrazione al Mac Mini
 ### Anteprima locale immediata
 ```bash

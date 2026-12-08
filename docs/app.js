@@ -639,7 +639,7 @@ function setupMobileGlobeChoreography() {
     let activeCard = cards[0];
     for (const card of cards) {
       const rect = card.getBoundingClientRect();
-      if (rect.top <= vh * 0.82) {
+      if (rect.top <= vh * 0.62) {
         activeCard = card;
       } else {
         break;
@@ -647,10 +647,15 @@ function setupMobileGlobeChoreography() {
     }
 
     const activeRect = activeCard.getBoundingClientRect();
-    const startBottom = vh * 0.92;
+    const startBottom = vh * 0.95;
     const endBottom = vh * 0.28;
-    const progress = Math.min(1, Math.max(0, (startBottom - activeRect.bottom) / (startBottom - endBottom)));
-    const shiftPx = (1 - progress) * (vh * 0.23);
+    const rawT = Math.min(
+      1,
+      Math.max(0, (startBottom - activeRect.bottom) / (startBottom - endBottom))
+    );
+    // Curva S fluida: partenza morbida, picco a metà schermo, rallentamento dolce al centro
+    const smoothT = rawT * rawT * (3 - 2 * rawT);
+    const shiftPx = (1 - smoothT) * (vh * 0.16);
     globe.setVerticalShift(shiftPx);
 
     const itemId = activeCard.getAttribute("data-id");
