@@ -1,8 +1,14 @@
 {
-  "updated_at": "2026-12-08T16:44:43+01:00",
-  "latest_daily": "2026-12-08",
+  "updated_at": "2026-12-09T06:21:19+01:00",
+  "latest_daily": "2026-12-09",
   "latest_weekly": "2026-12-06",
   "daily": [
+    {
+      "date": "2026-12-09",
+      "path": "data/daily/2026-12-09.json",
+      "summary": "La rassegna delle ultime 24 ore evidenzia dibattiti interni alla maggioranza di governo in Italia ed elevate tensioni geopolitiche tra Washington, NATO e Mosca, affiancati da importanti rilanci finanziari a Milano e da report internazionali su sicurezza e libertà di stampa.",
+      "count": 6
+    },
     {
       "date": "2026-12-08",
       "path": "data/daily/2026-12-08.json",

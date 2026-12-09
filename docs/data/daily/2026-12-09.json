@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-09",
+  "confirmed_date_banner": "Data confermata: 09/12/2026. Solo notizie 08/12/2026 – 09/12/2026.",
+  "edition_summary": "La rassegna delle ultime 24 ore evidenzia dibattiti interni alla maggioranza di governo in Italia ed elevate tensioni geopolitiche tra Washington, NATO e Mosca, affiancati da importanti rilanci finanziari a Milano e da report internazionali su sicurezza e libertà di stampa.",
+  "generated_at": "2026-12-09T06:21:19+01:00",
+  "model": "gemini-3.5-flash",
+  "events": [
+    {
+      "id": "tensione-maggioranza-atreju-le-pen",
+      "category": "italia",
+      "title": "Tensioni nel governo italiano su Le Pen e le alleanze europee ad Atreju",
+      "summary": "Nel corso della manifestazione Atreju a Roma, le posizioni della leader francese Marine Le Pen hanno riacceso il dibattito all'interno della maggioranza di governo [1]. Il ministro degli Esteri Antonio Tajani ha richiamato i rischi per la stabilità dell'Unione Europea in caso di alleanze con la destra radicale, mentre il vicepresidente del Consiglio Matteo Salvini ha sostenuto la fattibilità di una maggioranza alternativa a Bruxelles [2].",
+      "published_window": "Ultime 24h (08/12/2026)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "context_box": {
+        "place_context": "Roma ospita la manifestazione Atreju, storico punto di incontro del centrodestra italiano e palcoscenico per i confronti d'indirizzo politico.",
+        "key_figures": [
+          {
+            "name": "Antonio Tajani",
+            "role": "Ministro degli Affari Esteri e Vicepresidente del Consiglio",
+            "brief_bio": "Segretario di Forza Italia ed esponente di rilievo del Partito Popolare Europeo."
+          },
+          {
+            "name": "Matteo Salvini",
+            "role": "Ministro delle Infrastrutture e Vicepresidente del Consiglio",
+            "brief_bio": "Segretario della Lega e sostenitore dell'alleanza con i gruppi sovranisti europei."
+          }
+        ],
+        "politics_and_bias": "Il dibattito rispecchia la dialettica tra la componente moderata filoeuropea di Forza Italia e l'ala eurosettica della Lega.",
+        "acronyms": [
+          {
+            "term": "PPE",
+            "meaning": "Partito Popolare Europeo, il gruppo politico moderato di centrodestra nel Parlamento Europeo."
+          }
+        ],
+        "background": "Le prospettive sugli assetti di governo a Bruxelles provocano periodiche divergenze di visione strategica all'interno della coalizione italiana."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Corriere della Sera",
+          "title": "L'asse con Le Pen divide il governo: Tajani avverte sui rischi per l'Ue",
+          "url": "https://www.corriere.it",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "La Repubblica",
+          "title": "Le Pen spacca il governo: scontro tra Tajani e Salvini sulle alleanze europee",
+          "url": "https://www.repubblica.it",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "usa-shutdown-minaccia-aiuti-ucraina-nato",
+      "category": "esteri",
+      "title": "USA, scontro sul bilancio: a rischio i fondi per l'Ucraina e l'impegno NATO",
+      "summary": "A pochi giorni dalla scadenza dell'11 dicembre per evitare lo shutdown del governo federale negli Stati Uniti, l'amministrazione di Washington intensifica le trattative con il Congresso [1]. L'esecutivo guidato da Donald Trump ha ipotizzato la sospensione degli aiuti militari all'Ucraina e la rideterminazione della presenza delle truppe americane nei Paesi NATO in assenza di un accordo di finanziamento [2].",
+      "published_window": "Ultime 24h (08/12/2026 sera)",
+      "location": {
+        "name": "Washington D.C.",
+        "country": "Stati Uniti",
+        "lat": 38.9072,
+        "lng": -77.0369
+      },
+      "context_box": {
+        "place_context": "Washington D.C. è la capitale politica statunitense, sede del Congresso a Capitol Hill e del Dipartimento della Difesa al Pentagono.",
+        "key_figures": [
+          {
+            "name": "Donald Trump",
+            "role": "Presidente degli Stati Uniti d'America",
+            "brief_bio": "Capo di Stato americano impegnato nei negoziati di bilancio con le Camere."
+          },
+          {
+            "name": "Pete Hegseth",
+            "role": "Segretario alla Difesa degli Stati Uniti",
+            "brief_bio": "Responsabile delle direttive operative e della gestione del personale militare americano."
+          }
+        ],
+        "politics_and_bias": "La vertenza contrappone le posizioni della maggioranza repubblicana alla Camera a quelle dell'opposizione democratica e dei senatori moderati.",
+        "acronyms": [
+          {
+            "term": "NATO",
+            "meaning": "North Atlantic Treaty Organization, alleanza militare difensiva tra Stati nordamericani ed europei."
+          }
+        ],
+        "background": "Le scadenze del bilancio federale degli Stati Uniti generano con frequenza stalli legislativi con impatto sulla continuità dei programmi federali e internazionali."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "New York Times",
+          "title": "Shutdown showdown: Trump administration signals potential cuts to Ukraine aid",
+          "url": "https://www.nytimes.com",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "RSI Info",
+          "title": "Shutdown, le minacce di Trump e la pressione sul Congresso di Washington",
+          "url": "https://www.rsi.ch",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "russia-chiede-ritiro-nato-europa-orientale",
+      "category": "esteri",
+      "title": "Mosca subordina il piano di pace in Ucraina al ritiro delle forze NATO ad Est",
+      "summary": "Il Cremlino ha ribadito che la conclusione di un accordo di pace durevole in Ucraina resta legata all'arretramento della presenza militare della NATO nell'Europa centrale ed orientale [1]. Il portavoce Dmitry Peskov ha affermato che la netta chiusura pronunciata dal Segretario Generale dell'Alleanza, Mark Rutte, rende più complessa l'apertura dei negoziati diplomatici [2].",
+      "published_window": "Ultime 24h (08/12/2026)",
+      "location": {
+        "name": "Mosca",
+        "country": "Russia",
+        "lat": 55.7558,
+        "lng": 37.6173
+      },
+      "context_box": {
+        "place_context": "Mosca è la capitale della Federazione Russa e centro decisionale per la politica estera e strategica del Paese.",
+        "key_figures": [
+          {
+            "name": "Dmitry Peskov",
+            "role": "Portavoce del Presidente della Federazione Russa",
+            "brief_bio": "Rappresentante ufficiale della presidenza russa per i rapporti con i media e la diplomazia."
+          },
+          {
+            "name": "Mark Rutte",
+            "role": "Segretario Generale della NATO",
+            "brief_bio": "Dirigente supremo dell'Alleanza Atlantica incaricato della coordinazione difensiva alleata."
+          }
+        ],
+        "politics_and_bias": "La Russia persegue l'obiettivo di ridefinire la sicurezza europea, mentre i Paesi NATO difendono la sovranità decisionale degli Stati membri.",
+        "acronyms": [
+          {
+            "term": "ISW",
+            "meaning": "Institute for the Study of War, istituto di ricerca geopolitica e militare basato a Washington."
+          }
+        ],
+        "background": "Le richieste di Mosca si riallacciano alle proposte presentate nel dicembre 2021 volte a limitare la presenza NATO nei Paesi addebitati all'ex blocco orientale."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Institute for the Study of War",
+          "title": "Russian Offensive Campaign Assessment, December 8, 2026",
+          "url": "https://www.understandingwar.org",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Reuters",
+          "title": "Kremlin says NATO rejection of troop rollback complicates peace prospects",
+          "url": "https://www.reuters.com",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "intesa-sanpaolo-rilancio-opas-mps-delisting",
+      "category": "italia",
+      "title": "Intesa Sanpaolo rilancia con 911 milioni su MPS puntando al delisting",
+      "summary": "Nell'ambito dell'offerta pubblica di acquisto e scambio promossa su Banca Monte dei Paschi di Siena, Intesa Sanpaolo ha annunciato un rilancio di 911 milioni di euro [1]. L'obiettivo dichiarato è raggiungere la soglia per lo squeeze-out e revocare la quotazione delle azioni MPS da Borsa Italiana, facendo seguito ai via libera delle autorità antitrust [2].",
+      "published_window": "Ultime 24h (08/12/2026 - 09/12/2026)",
+      "location": {
+        "name": "Milano",
+        "country": "Italia",
+        "lat": 45.4642,
+        "lng": 9.19
+      },
+      "context_box": {
+        "place_context": "Milano è la capitale economico-finanziaria d'Italia e sede della Borsa Italiana.",
+        "key_figures": [
+          {
+            "name": "Carlo Messina",
+            "role": "Consigliere Delegato e CEO di Intesa Sanpaolo",
+            "brief_bio": "Dirigente del primo gruppo bancario italiano per attivi e presenza sul territorio."
+          }
+        ],
+        "politics_and_bias": "L'operazione bancaria incide sulle dinamiche di sistema del mercato finanziario nazionale sotto il controllo di Bankitalia e BCE.",
+        "acronyms": [
+          {
+            "term": "AGCM",
+            "meaning": "Autorità Garante della Concorrenza e del Mercato, l'organo antitrust della Repubblica Italiana."
+          },
+          {
+            "term": "MPS",
+            "meaning": "Banca Monte dei Paschi di Siena S.p.A., lo storico istituto di credito senese."
+          }
+        ],
+        "background": "La progressiva dismissione delle quote pubbliche in MPS ha avviato una fase di riassetto istituzionale e consolidamento nel settore bancario italiano."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Milano Finanza",
+          "title": "Mps, Intesa Sanpaolo rilancia di 911 milioni per accelerare sullo squeeze out",
+          "url": "https://www.milanofinanza.it",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Teleborsa / ANSA",
+          "title": "Intesa Sanpaolo, l'OPAS su MPS completa i passaggi autorizzativi",
+          "url": "https://www.teleborsa.it",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "rapporto-rsf-2026-giornalisti-aggressioni",
+      "category": "sotto_riportata",
+      "title": "Report RSF 2026: calano i giornalisti uccisi, ma aumentano le aggressioni nei cortei",
+      "summary": "Il bilancio annuale 2026 di Reporter Senza Frontiere evidenzia 35 giornalisti uccisi nel mondo a causa del loro lavoro, il livello più basso registrato negli ultimi vent'anni [1]. Ciononostante, l'organizzazione internazionale registra un marcato aumento delle aggressioni fisiche ai danni dei reporter durante la copertura di manifestazioni pubbliche, con la Francia in testa per numero di episodi segnalati [2].",
+      "published_window": "Ultime 24h (09/12/2026)",
+      "location": {
+        "name": "Parigi",
+        "country": "Francia",
+        "lat": 48.8566,
+        "lng": 2.3522
+      },
+      "context_box": {
+        "place_context": "Parigi ospita il quartier generale di Reporter Senza Frontiere, ONG di riferimento per il monitoraggio della libertà d'informazione.",
+        "key_figures": [
+          {
+            "name": "Thibaut Bruttin",
+            "role": "Direttore Generale di Reporter Senza Frontiere",
+            "brief_bio": "Rappresentante dell'organizzazione attiva nella tutela della sicurezza dei giornalisti."
+          }
+        ],
+        "politics_and_bias": "Il rapporto analizza in modo fattuale le condizioni dell'esercizio della libera stampa nei diversi contesti istituzionali mondiali.",
+        "acronyms": [
+          {
+            "term": "RSF",
+            "meaning": "Reporters Sans Frontières, organizzazione non governativa internazionale dedita alla libertà d'informazione."
+          }
+        ],
+        "background": "Negli ultimi anni l'aumento delle manifestazioni di piazza e la polarizzazione sociale hanno esposto gli operatori dei media a cresciuti rischi sul campo."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Reuters",
+          "title": "Deadly attacks on journalists fall worldwide in 2026, RSF reports",
+          "url": "https://www.reuters.com",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Internazionale",
+          "title": "Reporter Senza Frontiere: in calo i giornalisti uccisi ma aumentano le violenze nei cortei",
+          "url": "https://www.internazionale.it",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "finlandia-sequestro-microchip-russia-sanzioni",
+      "category": "sotto_riportata",
+      "title": "Finlandia, maxi sequestro doganale di 8.000 microchip diretti in Russia",
+      "summary": "Le autorità doganali finlandesi hanno intercettato un carico illegale composto da circa 8.000 microchip ad alta tecnologia destinati alla Federazione Russa [1]. Il sequestro si inquadra nell'applicazione delle sanzioni internazionali e delle nuove direttive statunitensi sull'export control dei semiconduttori avanzati [2].",
+      "published_window": "Ultime 24h (09/12/2026)",
+      "location": {
+        "name": "Helsinki",
+        "country": "Finlandia",
+        "lat": 60.1699,
+        "lng": 24.9384
+      },
+      "context_box": {
+        "place_context": "Helsinki rappresenta lo snodo amministrativo per le operazioni di controllo della frontiera nord-orientale dell'Unione Europea.",
+        "key_figures": [
+          {
+            "name": "Sami Rakshit",
+            "role": "Direttore Generale delle Dogane Finlandesi",
+            "brief_bio": "Dirigente responsabile delle verifiche doganali e dell'applicazione dei regolamenti comunitari sui confini esteri."
+          }
+        ],
+        "politics_and_bias": "Le dogane scandinave applicano rigorosamente le disposizioni sanzionatorie approvate dall'UE e dagli Alleati occidentali.",
+        "acronyms": [
+          {
+            "term": "BIS",
+            "meaning": "Bureau of Industry and Security, agenzia del Dipartimento del Commercio degli Stati Uniti responsabile dei controlli sulle esportazioni di tecnologia."
+          }
+        ],
+        "background": "Dall'introduzione dei pacchetti di sanzioni contro Mosca, il contrasto alle reti di triangolazione commerciale per la componentistica elettronica a doppio uso è divenuto prioritario per le autorità dell'Unione Europea."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Elettronica News",
+          "title": "Semiconduttori: sequestro di 8.000 microchip in Finlandia diretti in Russia",
+          "url": "https://www.elettronicanews.it",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Reuters",
+          "title": "Finnish authorities intercept shipment of microchips bound for Russia",
+          "url": "https://www.reuters.com",
+          "language": "en"
+        }
+      ]
+    }
+  ]
+}
