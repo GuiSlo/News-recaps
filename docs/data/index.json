@@ -1,8 +1,14 @@
 {
-  "updated_at": "2026-12-09T06:21:19+01:00",
-  "latest_daily": "2026-12-09",
+  "updated_at": "2026-12-10T06:21:18+01:00",
+  "latest_daily": "2026-12-10",
   "latest_weekly": "2026-12-06",
   "daily": [
+    {
+      "date": "2026-12-10",
+      "path": "data/daily/2026-12-10.json",
+      "summary": "La giornata del 10 dicembre 2026 è segnata da svolte geopolitiche ed economiche rilevanti: in Israele si vota la fiducia al governo guidato da Gadi Eisenkot ponendo fine alla leadership di Netanyahu, mentre negli Stati Uniti la Federal Reserve alza i tassi sfidando apertamente la Casa Bianca. In Italia emergono tensioni di maggioranza sulle norme del condono edilizio e il Tesoro completa l'asta di fine anno dei titoli a breve termine.",
+      "count": 6
+    },
     {
       "date": "2026-12-09",
       "path": "data/daily/2026-12-09.json",

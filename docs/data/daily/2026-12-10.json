@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-10",
+  "confirmed_date_banner": "Data confermata: 10/12/2026. Solo notizie 09/12/2026 – 10/12/2026.",
+  "edition_summary": "La giornata del 10 dicembre 2026 è segnata da svolte geopolitiche ed economiche rilevanti: in Israele si vota la fiducia al governo guidato da Gadi Eisenkot ponendo fine alla leadership di Netanyahu, mentre negli Stati Uniti la Federal Reserve alza i tassi sfidando apertamente la Casa Bianca. In Italia emergono tensioni di maggioranza sulle norme del condono edilizio e il Tesoro completa l'asta di fine anno dei titoli a breve termine.",
+  "generated_at": "2026-12-10T06:21:18+01:00",
+  "model": "gemini-3.5-flash",
+  "events": [
+    {
+      "id": "israele-fiducia-governo-eisenkot-netanyahu",
+      "category": "esteri",
+      "title": "Israele: la Knesset vota la fiducia al governo Eisenkot, Netanyahu all'opposizione",
+      "summary": "Il parlamento israeliano si riunisce per il voto di fiducia sul 38° governo guidato dal premier incaricato Gadi Eisenkot, a seguito dell'accordo siglato con il partito ultraortodosso United Torah Judaism [1][2]. L'intesa sancisce il passaggio all'opposizione di Benjamin Netanyahu dopo vent'anni di centralità politica e prevede l'avvio entro 14 giorni di una commissione d'inchiesta sugli eventi del 7 ottobre 2023 [1][3].",
+      "published_window": "Ultime 24h (10/12/2026 mattina)",
+      "location": {
+        "name": "Gerusalemme",
+        "country": "Israele",
+        "lat": 31.7683,
+        "lng": 35.2137
+      },
+      "context_box": {
+        "place_context": "Gerusalemme ospita la Knesset, il parlamento monocamerale israeliano, sede delle decisioni legislative e di governo.",
+        "key_figures": [
+          {
+            "name": "Gadi Eisenkot",
+            "role": "Primo Ministro incaricato e leader del partito Yashar",
+            "brief_bio": "Ex capo di stato maggiore delle forze armate israeliane, passato alla politica guida il blocco moderato di opposizione a Netanyahu."
+          },
+          {
+            "name": "Benjamin Netanyahu",
+            "role": "Primo Ministro uscente e leader del Likud",
+            "brief_bio": "Politico di lungo corso, è stato il primo ministro più longevo della storia dello Stato di Israele."
+          }
+        ],
+        "politics_and_bias": "Coalizione eterogenea tra forze centriste, di sinistra, di destra moderata e movimenti ultraortodossi, uniti dal superamento dell'era Netanyahu.",
+        "acronyms": [
+          {
+            "term": "UTJ",
+            "meaning": "United Torah Judaism, alleanza politica ultraortodossa conservatrice israeliana."
+          }
+        ],
+        "background": "Le elezioni inconcludenti del 27 ottobre 2026 avevano lasciato il paese senza una maggioranza definita, portando a settimane di serrate trattative d'alleanza."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Sky TG24",
+          "title": "Israele, al via governo di Eisenkot: oggi voto di fiducia. Netanyahu all'opposizione",
+          "url": "https://tg24.sky.it/mondo/2026/12/09/israele-nuovo-governo-eisenkot-knesset-fiducia-news",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Reuters",
+          "title": "Israeli parliament to vote on new government, pushing Netanyahu from office",
+          "url": "https://www.reuters.com/world/middle-east/israeli-parliament-vote-new-government-pushing-netanyahu-office-2026-12-10/",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "The Times of Israel",
+          "title": "Knesset to vote on Eisenkot's coalition today, paving way for new era of Israeli politics",
+          "url": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "usa-fed-rialzo-tassi-scontro-trump",
+      "category": "esteri",
+      "title": "USA: la Fed alza i tassi d'interesse sfidando le pressioni di Donald Trump",
+      "summary": "Il Federal Open Market Committee della Banca Centrale statunitense ha votato all'unanimità l'aumento dei tassi d'interesse di 25 punti base, portandoli all'intervallo 4,00%-4,25% [1][2]. La decisione del presidente della Fed Kevin Warsh risponde alla persistenza dell'inflazione, respingendo le ripetute e pubbliche pressioni del Presidente Donald Trump per un taglio immediato dei tassi [2][3].",
+      "published_window": "Ultime 24h (09/12/2026 sera – 10/12/2026)",
+      "location": {
+        "name": "Washington D.C.",
+        "country": "Stati Uniti",
+        "lat": 38.9072,
+        "lng": -77.0369
+      },
+      "context_box": {
+        "place_context": "Washington D.C. ospita sia la sede centrale della Federal Reserve che la Casa Bianca, teatro del confronto sulle direttive economiche.",
+        "key_figures": [
+          {
+            "name": "Kevin Warsh",
+            "role": "Presidente della Federal Reserve",
+            "brief_bio": "Economista e banchiere centrale nominato alla guida dell'istituto monetario statutariamente indipendente."
+          },
+          {
+            "name": "Donald Trump",
+            "role": "Presidente degli Stati Uniti",
+            "brief_bio": "Capo di Stato americano insediato per il secondo mandato presidenziale nel gennaio 2025."
+          }
+        ],
+        "politics_and_bias": "Tensione istituzionale sul principio di indipendenza della banca centrale rispetto alle ingerenze della politica dell'amministrazione federale.",
+        "acronyms": [
+          {
+            "term": "FOMC",
+            "meaning": "Federal Open Market Committee, l'organismo della Federal Reserve responsabile delle decisioni di politica monetaria."
+          }
+        ],
+        "background": "La risposta monetaria rigida mira a contrastare la crescita dei prezzi al consumo che continua a superare il target programmatico del 2% annuo."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Associated Press",
+          "title": "Federal Reserve lifts key interest rate and signals more hikes despite Trump's pressure",
+          "url": "https://apnews.com/article/federal-reserve-interest-rates-inflation-trump-2026-12-09",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "The Washington Post",
+          "title": "Fed raises rates again, defying Trump's demand for a cut",
+          "url": "https://www.washingtonpost.com/business/2026/12/09/fed-rate-hike-trump-inflation/",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "The Hindu",
+          "title": "U.S. Fed raises interest rates despite extraordinary Trump pressure",
+          "url": "https://www.thehindu.com/business/Economy/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article6896800.ece",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "italia-manovra-scontro-condono-edilizio",
+      "category": "italia",
+      "title": "Italia: scontro nella maggioranza sul condono edilizio e i vincoli paesaggistici",
+      "summary": "All'approssimarsi del termine per il deposito degli emendamenti governativi alla Manovra in Commissione Bilancio, si registrano forti divergenze tra le forze di centrodestra sulla proposta di sanatoria edilizia [1][2]. Fratelli d'Italia chiede la disapplicazione dei vincoli paesaggistici e ambientali introdotti in data successiva alla realizzazione dell'abuso, incontrando la fermezza dei ministeri dell'Ambiente e della Cultura [2][3].",
+      "published_window": "Ultime 24h (09/12/2026 – 10/12/2026)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "context_box": {
+        "place_context": "Roma è sede del Parlamento e dei ministeri centrali coinvolti nella stesura e approvazione della legge di bilancio.",
+        "key_figures": [
+          {
+            "name": "Matteo Salvini",
+            "role": "Ministro delle Infrastrutture e dei Trasporti",
+            "brief_bio": "Segretario della Lega e promotore delle misure di semplificazione edilizia e sblocco delle pratiche giacenti."
+          },
+          {
+            "name": "Gilberto Pichetto Fratin",
+            "role": "Ministro dell'Ambiente e della Sicurezza Energetica",
+            "brief_bio": "Esponente di Forza Italia rigoroso sull'applicazione delle tutele contro il dissesto idrogeologico."
+          }
+        ],
+        "politics_and_bias": "Contrasto interno alla coalizione di governo sulla portata della sanatoria tecnica verso la tutela del territorio e il rispetto delle norme urbanistiche.",
+        "acronyms": [
+          {
+            "term": "MIT",
+            "meaning": "Ministero delle Infrastrutture e dei Trasporti, dicastero proponente dei provvedimenti in ambito urbanistico."
+          }
+        ],
+        "background": "Milioni di istruzioni pendenti collegate ai condoni del 1985, 1994 e 2003 attendono una regolamentazione definitoria da decenni."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Il Sole 24 Ore",
+          "title": "Condono: si tratta sui vincoli. Fdi punta sulla sanatoria con le regole dell'epoca dell'abuso",
+          "url": "https://ntplusediliziaeterritorio.ilsole24ore.com/art/condono-si-tratta-vincoli-fdi-punta-sanatoria-le-regole-dell-epoca-dell-abuso-freddezza-lega-20261208",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "ItaliaOggi",
+          "title": "Condono, la pratica non è chiusa",
+          "url": "https://www.italiaoggi.it/news/condono-la-pratica-non-e-chiusa-202612071840",
+          "language": "it"
+        },
+        {
+          "index": 3,
+          "name": "QuiFinanza",
+          "title": "Il condono divide la maggioranza. FdI chiede stop ai vincoli post 2003",
+          "url": "https://quifinanza.it/economia/il-condono-divide-la-maggioranza-fdi-chiede-stop-ai-vincoli-post-2003/865100/",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "italia-mef-asta-bot-dicembre-2026",
+      "category": "italia",
+      "title": "Italia: il MEF colloca 9,5 miliardi di euro di BOT annuali nell'asta di fine anno",
+      "summary": "Il Ministero dell'Economia e delle Finanze ha tenuto l'asta per il collocamento di BOT con scadenza a 12 mesi per un ammontare pari a 9,5 miliardi di euro [1][2]. L'operazione rappresenta l'ultima emissione di titoli di Stato a breve termine programmata dal Tesoro per l'esercizio finanziario 2026 [2][3].",
+      "published_window": "Ultime 24h (10/12/2026 mattina)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.8902,
+        "lng": 12.4922
+      },
+      "context_box": {
+        "place_context": "Roma è la sede di Via XX Settembre, quartier generale del Ministero dell'Economia e delle Finanze.",
+        "key_figures": [
+          {
+            "name": "Giancarlo Giorgetti",
+            "role": "Ministro dell'Economia e delle Finanze",
+            "brief_bio": "Esponente di governo responsabile della gestione del debito pubblico e dei rapporti finanziari europei."
+          }
+        ],
+        "politics_and_bias": "Gestione ordinaria e tecnica della finanza pubblica per coprire i fabbisogni di cassa dello Stato.",
+        "acronyms": [
+          {
+            "term": "MEF",
+            "meaning": "Ministero dell'Economia e delle Finanze italiano."
+          },
+          {
+            "term": "BOT",
+            "meaning": "Buono Ordinario del Tesoro, titolo di debito sovrano a breve termine privo di cedola."
+          }
+        ],
+        "background": "Con questa asta si conclude il calendario di collocamenti ordinari per il 2026, confermando la stabilità dello spread sui mercati finanziari."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Borse.it",
+          "title": "Tesoro: il 10 dicembre 2026 all'asta un BOT annuale fino a 9,5 mld di euro",
+          "url": "https://www.borse.it/notizie/tesoro-10-dicembre-2026-asta-bot-annuale-9-5-miliardi",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "SoldiOnline.it",
+          "title": "Agenda economica del 10 dicembre 2026",
+          "url": "https://www.soldionline.it/notizie/macroeconomia/agenda-economica-10-dicembre-2026",
+          "language": "it"
+        },
+        {
+          "index": 3,
+          "name": "QuiFinanza",
+          "title": "Ultime aste dell'anno per Bot e Btp, i rendimenti previsti per i titoli di Stato",
+          "url": "https://quifinanza.it/investimenti/ultime-aste-anno-bot-btp-rendimenti/864950/",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "germania-afd-weidel-dichiarazioni-fondi-ue",
+      "category": "sotto_riportata",
+      "title": "Germania: AfD propone tagli ai fondi UE e lo stop al sostegno dei debiti di Italia e Francia",
+      "summary": "Durante la conferenza stampa successiva all'insediamento di Ulrich Siegmund alla guida della Sassonia-Anhalt, la co-leader dell'AfD Alice Weidel ha illustrato la linea del partito sulle istituzioni comunitarie [1][2]. Weidel ha annunciato la volontà di ridurre i finanziamenti al bilancio della Commissione Europea e di rigettare la mutualizzazione dei debiti degli Stati membri, citando esplicitamente Italia e Francia [2][3].",
+      "published_window": "Ultime 24h (09/12/2026 – 10/12/2026)",
+      "location": {
+        "name": "Berlino",
+        "country": "Germania",
+        "lat": 52.52,
+        "lng": 13.405
+      },
+      "context_box": {
+        "place_context": "Berlino è la capitale federale tedesca dove si svolgono le conferenze stampa dei vertici di partito nazionali.",
+        "key_figures": [
+          {
+            "name": "Alice Weidel",
+            "role": "Co-portavoce di Alternative für Deutschland (AfD)",
+            "brief_bio": "Economista e politica tedesca alla guida della forza di destra radicale ed euroscettica nel Bundestag."
+          },
+          {
+            "name": "Ulrich Siegmund",
+            "role": "Presidente del Land Sassonia-Anhalt",
+            "brief_bio": "Primo esponente di AfD eletto alla guida di un governo regionale in Germania."
+          }
+        ],
+        "politics_and_bias": "Posizione di netta contrapposizione all'integrazione europea, contraria alle politiche monetarie della BCE e ai trasferimenti finanziari interstatali.",
+        "acronyms": [
+          {
+            "term": "AfD",
+            "meaning": "Alternative für Deutschland, partito politico nazional-conservatore ed euroscettico tedesco."
+          },
+          {
+            "term": "BCE",
+            "meaning": "Banca Centrale Europea, istituzione monetaria per i paesi aderenti all'Eurozona."
+          }
+        ],
+        "background": "L'elezione in Sassonia-Anhalt rappresenta il primo successo di governo regionale per AfD, riaprendo il dibattito sulla tenuta politica europea."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Open",
+          "title": "Così Afd vuole smantellare l'Ue: «Basta soldi a Italia e Francia»",
+          "url": "https://www.open.online/2026/12/10/germania-afd-weidel-unione-europea-italia-francia-debiti/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Tgcom24",
+          "title": "Germania, Weidel (AfD): 'Taglieremo i fondi alla Ue, non finanzieremo il debito di altri Stati'",
+          "url": "https://www.tgcom24.mediaset.it/mondo/germania-weidel-afd-taglieremo-i-fondi-alla-ue-non-finanzieremo-il-debito-di-altri-stati_90562124-202602k.shtml",
+          "language": "it"
+        },
+        {
+          "index": 3,
+          "name": "Askanews",
+          "title": "Berlino, la leader AfD Alice Weidel: taglieremo fondi all'Ue, non finanzieremo debiti di altri Stati",
+          "url": "https://askanews.it/2026/12/09/berlino-la-leader-afd-alice-weidel-taglieremo-fondi-allue/",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "unicef-appello-umanitario-2027-bambini",
+      "category": "sotto_riportata",
+      "title": "UNICEF: appello da 7,63 miliardi di dollari per sostenere 73 milioni di bambini nel 2027",
+      "summary": "L'UNICEF ha ufficialmente presentato l'appello umanitario per il 2027 sollecitando 7,63 miliardi di dollari per interventi salvavita destinati a 73 milioni di minori [1][2]. L'organizzazione delle Nazioni Unite denuncia la contrazione dei fondi internazionali, evidenziando come gli aiuti ufficiali dai paesi OCSE siano diminuiti del 35,8% negli ultimi rilevamenti [1][3].",
+      "published_window": "Ultime 24h (10/12/2026 mattina)",
+      "location": {
+        "name": "Ginevra",
+        "country": "Svizzera",
+        "lat": 46.2044,
+        "lng": 6.1432
+      },
+      "context_box": {
+        "place_context": "Ginevra è l'hub mondiale di coordinamento per le organizzazioni e le operazioni umanitarie delle Nazioni Unite.",
+        "key_figures": [
+          {
+            "name": "Catherine Russell",
+            "role": "Direttrice generale dell'UNICEF",
+            "brief_bio": "Dirigente statunitense responsabile della gestione globale dei programmi d'emergenza e tutela dei minori dell'ONU."
+          }
+        ],
+        "politics_and_bias": "Iniziativa umanitaria neutrale votata al soccorso dell'infanzia nelle aree di crisi bellica e climatica.",
+        "acronyms": [
+          {
+            "term": "UNICEF",
+            "meaning": "United Nations Children's Fund, Fondo delle Nazioni Unite per l'Infanzia."
+          },
+          {
+            "term": "OCSE",
+            "meaning": "Organizzazione per la Cooperazione e lo Sviluppo Economico."
+          }
+        ],
+        "background": "Sudan, Afghanistan, Palestina, Ucraina e Repubblica Democratica del Congo figurano al vertice dei paesi con le stime di soccorso finanziario più urgenti."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "ANSA",
+          "title": "Unicef, appello per intervento umanitario per aiutare 73 milioni di bambini",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/10/unicef-appello-per-intervento-umanitario-per-aiutare-73-milioni-di-bambini_9648201.html",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Gazzetta di Parma",
+          "title": "Unicef, appello per intervento umanitario per aiutare 73 milioni di bambini",
+          "url": "https://www.gazzettadiparma.it/italia-mondo/2026/12/10/news/unicef-appello-per-intervento-umanitario-per-aiutare-73-milioni-di-bambini-872019/",
+          "language": "it"
+        },
+        {
+          "index": 3,
+          "name": "Radio Più",
+          "title": "Giornale RadioPiù 10 Dicembre 2026",
+          "url": "https://www.radiopiu.net/wordpress/giornale-radiopiu-10-dicembre-2026/",
+          "language": "it"
+        }
+      ]
+    }
+  ]
+}
