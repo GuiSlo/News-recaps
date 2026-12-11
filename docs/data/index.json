@@ -1,8 +1,14 @@
 {
-  "updated_at": "2026-12-10T06:21:18+01:00",
-  "latest_daily": "2026-12-10",
+  "updated_at": "2026-12-11T06:21:14+01:00",
+  "latest_daily": "2026-12-11",
   "latest_weekly": "2026-12-06",
   "daily": [
+    {
+      "date": "2026-12-11",
+      "path": "data/daily/2026-12-11.json",
+      "summary": "La rassegna stampa dell'11 dicembre 2026 registra svolte storiche in Medio Oriente con il cambio di governo in Israele, forti tensioni istituzionali a Roma sulle risorse UE per l'Italia e attacchi missilistici in Ucraina. Sul fronte internazionale poco visibile spiccano l'aggravarsi del conflitto nell'est del Congo e un focolaio di virus Nipah in India.",
+      "count": 6
+    },
     {
       "date": "2026-12-10",
       "path": "data/daily/2026-12-10.json",

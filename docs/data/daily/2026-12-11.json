@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-11",
+  "confirmed_date_banner": "Data confermata: 11/12/2026. Solo notizie 10/12/2026 – 11/12/2026.",
+  "edition_summary": "La rassegna stampa dell'11 dicembre 2026 registra svolte storiche in Medio Oriente con il cambio di governo in Israele, forti tensioni istituzionali a Roma sulle risorse UE per l'Italia e attacchi missilistici in Ucraina. Sul fronte internazionale poco visibile spiccano l'aggravarsi del conflitto nell'est del Congo e un focolaio di virus Nipah in India.",
+  "generated_at": "2026-12-11T06:21:14+01:00",
+  "model": "gemini-3.5-flash",
+  "events": [
+    {
+      "id": "israele-governo-eisenkot-voto-knesset",
+      "category": "esteri",
+      "title": "Israele, la Knesset approva il governo Eisenkot: Netanyahu all'opposizione",
+      "summary": "La Knesset ha approvato con 58 voti favorevoli e 50 contrari il nuovo esecutivo di minoranza guidato dall'ex generale Gadi Eisenkot, ponendo fine alla lunga era politica di Benjamin Netanyahu [1]. Il nuovo Primo Ministro ha giurato proponendosi di ricostruire la reputazione internazionale del Paese e affrontare la crisi regionale, mentre la Casa Bianca si è congratulata per la nomina e l'Iran ha festeggiato la caduta dell'ex premier [2].",
+      "published_window": "Ultime 24h (10/12/2026 sera – 11/12/2026 mattina)",
+      "location": {
+        "name": "Gerusalemme",
+        "country": "Israele",
+        "lat": 31.7683,
+        "lng": 35.2137
+      },
+      "context_box": {
+        "place_context": "Sede delle principali istituzioni statali israeliane, compresa la Knesset e la residenza presidenziale.",
+        "key_figures": [
+          {
+            "name": "Gadi Eisenkot",
+            "role": "Primo Ministro d'Israele",
+            "brief_bio": "Ex capo di stato maggiore delle IDF e leader del partito centrista Yashar."
+          },
+          {
+            "name": "Benjamin Netanyahu",
+            "role": "Leader dell'opposizione",
+            "brief_bio": "Storico leader della destra israeliana (Likud), Primo Ministro uscente destituito dal voto parlamentare."
+          }
+        ],
+        "politics_and_bias": "Il governo nasce come coalizione eterogenea ed estremamente fragile, sostenuta in modo determinante da partiti centristi, di sinistra e dalle fazioni arabe parlamentari.",
+        "acronyms": [
+          {
+            "term": "IDF",
+            "meaning": "Israel Defense Forces (Forze di difesa israeliane)."
+          }
+        ],
+        "background": "Dopo mesi di stallo politico e forte pressione internazionale sulle operazioni militari a Gaza e in Medio Oriente, i partiti d'opposizione sono riusciti a compattare una maggioranza risicata in parlamento."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Reuters",
+          "title": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government",
+          "url": "https://www.reuters.com/world/middle-east/israel-eisenkot-takes-power-2026-12-10/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "ANSA",
+          "title": "Israele, Iran plaude a sconfitta di Netanyahu 'macellaio di Gaza'",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/11/israele-iran-plaude-a-sconfitta-di-netanyahu_124.html",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "meloni-senato-bilancio-ue-coesione",
+      "category": "italia",
+      "title": "Meloni al Senato: veto sul bilancio UE e scontro con l'opposizione",
+      "summary": "Nelle comunicazioni in vista del Consiglio europeo, la Premier Giorgia Meloni ha annunciato che l'Italia non darà il via libera al bilancio pluriennale UE senza una garanzia di ripristino dei fondi di Coesione [1]. La seduta è degenerata in una dura bagarre con i parlamentari del Movimento 5 Stelle sui dossier giudiziari, portando la premier a interrompere la propria replica in aula [2].",
+      "published_window": "Ultime 24h (10/12/2026 pomeriggio – 10/12/2026 sera)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "context_box": {
+        "place_context": "Roma è la capitale d'Italia e sede del Palazzo Madama (Senato della Repubblica).",
+        "key_figures": [
+          {
+            "name": "Giorgia Meloni",
+            "role": "Presidente del Consiglio dei Ministri",
+            "brief_bio": "Leader di Fratelli d'Italia e capo del governo di centrodestra dal 2022."
+          },
+          {
+            "name": "Roberto Scarpinato",
+            "role": "Senatore M5S",
+            "brief_bio": "Ex magistrato antimafia e parlamentare del Movimento 5 Stelle."
+          }
+        ],
+        "politics_and_bias": "Tensioni crescenti tra maggioranza di centrodestra e campo largo dell'opposizione sulle trattative comunitarie e sul sostegno economico a lungo termine all'Ucraina.",
+        "acronyms": [
+          {
+            "term": "UE",
+            "meaning": "Unione Europea, organizzazione economico-politica sovranazionale."
+          },
+          {
+            "term": "M5S",
+            "meaning": "Movimento 5 Stelle, forza politica italiana di opposizione."
+          }
+        ],
+        "background": "Il prossimo Consiglio Europeo del 17-18 dicembre dovrà affrontare il delicato riassetto dei fondi strutturali europei e la definizione dei contributi ai Paesi membri."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "ANSA",
+          "title": "Meloni, risorse adeguate per la Coesione condizione essenziale per l'Italia",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/10/meloni-risorse-adeguate-per-la-coesione_456.html",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Giornale di Brescia",
+          "title": "Il veto del governo italiano è un macigno sui conti Ue",
+          "url": "https://www.giornaledibrescia.it/politica/senato-comunicazioni-meloni-consiglio-ue-2026",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "ucraina-attacco-missilistico-balistico-kiev-dnipro",
+      "category": "esteri",
+      "title": "Ucraina, violento attacco con missili balistici su Kiev e Dnipro",
+      "summary": "Nelle ultime 24 ore la Russia ha lanciato oltre 16 missili balistici nell'arco di un'ora contro le infrastrutture critiche civili a Kiev, Dnipro e Zaporizhzhia [1]. Il Presidente Volodymyr Zelensky ha accusato Mosca di voler privare la popolazione civile di elettricità e riscaldamento nel pieno delle basse temperature invernali [2].",
+      "published_window": "Ultime 24h (10/12/2026 sera – 11/12/2026 mattina)",
+      "location": {
+        "name": "Kiev",
+        "country": "Ucraina",
+        "lat": 50.4501,
+        "lng": 30.5234
+      },
+      "context_box": {
+        "place_context": "Capitale dell'Ucraina, obiettivo primario degli attacchi balistici contro i centri di comando ed energetici.",
+        "key_figures": [
+          {
+            "name": "Volodymyr Zelensky",
+            "role": "Presidente dell'Ucraina",
+            "brief_bio": "Capo di Stato ucraino alla guida del Paese durante l'invasione russa."
+          }
+        ],
+        "politics_and_bias": "Il Cremlino continua la strategia di attrito energetico invernale per piegare la resistenza delle città ucraine prima delle prossime scadenze diplomatiche.",
+        "acronyms": [
+          {
+            "term": "NATO",
+            "meaning": "Organizzazione del Trattato dell'Atlantico del Nord."
+          }
+        ],
+        "background": "Le incursioni missilistiche giungono all'indomani dei colloqui internazionali e della pressione sulle scorte di difesa aerea delle forze armate di Kiev."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "The Guardian",
+          "title": "Ukraine war briefing: Russian missiles hammer Kyiv and Dnipro as Putin vows to fight on",
+          "url": "https://www.theguardian.com/world/2026/dec/11/ukraine-war-briefing-russian-missiles-hammer-kyiv-and-dnipro",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "ANSA",
+          "title": "Zelensky, 'i russi hanno colpito Kiev e Dnipro con missili balistici'",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/10/zelensky-missili-balistici-kiev-dnipro_789.html",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "rdc-ribelli-frn-avanzata-uvira-grandi-laghi",
+      "category": "sotto_riportata",
+      "title": "RDC, i ribelli del FRN rigettano l'appello internazionale e avanzano",
+      "summary": "Nell'est della Repubblica Democratica del Congo, i ribelli del Fronte per la Rifondazione della Nazione (FRN) hanno respinto la diffida inviata dal Gruppo di Contatto Internazionale presieduto dalla Francia [1]. Il gruppo armato prosegue l'offensiva nella pianura della Ruzizi verso Uvira, accusando i governi occidentali e le truppe straniere di parzialità [2].",
+      "published_window": "Ultime 24h (10/12/2026 – 11/12/2026)",
+      "location": {
+        "name": "Uvira",
+        "country": "Repubblica Democratica del Congo",
+        "lat": -3.4067,
+        "lng": 29.1458
+      },
+      "context_box": {
+        "place_context": "Città strategica sul lago Tanganica nella provincia del Sud Kivu, a ridosso del confine con il Burundi.",
+        "key_figures": [
+          {
+            "name": "Joseph Kabila",
+            "role": "Ex Presidente della RDC e figura di riferimento della ribellione",
+            "brief_bio": "Presidente della Repubblica Democratica del Congo dal 2001 al 2019."
+          }
+        ],
+        "politics_and_bias": "La crisi nei Grandi Laghi vede scontrarsi le milizie locali e fazioni sostenute da vari governi regionali, provocando continui sfollamenti civili ostacolati dal blocco delle forniture.",
+        "acronyms": [
+          {
+            "term": "FRN",
+            "meaning": "Fronte per la Rifondazione della Nazione, alleanza ribelle congolese."
+          },
+          {
+            "term": "RDC",
+            "meaning": "Repubblica Democratica del Congo."
+          }
+        ],
+        "background": "L'est del Congo vive da decenni conflitti endemici legati al controllo delle risorse minerarie e alle tensioni etniche transfrontaliere."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Africa Rivista",
+          "title": "I ribelli congolesi respingono le accuse internazionali mentre si aggrava la crisi a est",
+          "url": "https://www.africarivista.it/i-ribelli-congolesi-respingono-le-accuse-internazionali-crisi-est/20261211/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Devdiscourse",
+          "title": "Congolese rebels reject international calls to halt advance near Uvira",
+          "url": "https://www.devdiscourse.com/article/international/20261211-rdc-frn-rebel-advance-uvira",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "emilia-romagna-rinvio-sgravi-irap-terzo-settore",
+      "category": "italia",
+      "title": "Emilia-Romagna, rinvio degli sgravi IRAP per il Terzo Settore",
+      "summary": "Il presidente della Regione Emilia-Romagna, Michele de Pascale, ha annunciato il rinvio del paventato taglio dell'IRAP a favore degli enti no-profit regionali [1]. La scelta è stata motivata dai recenti tagli ai trasferimenti statali alle Regioni e dalle marcate difficoltà finanziarie a copertura del sistema sanitario pubblico [2].",
+      "published_window": "Ultime 24h (10/12/2026 sera – 11/12/2026 mattina)",
+      "location": {
+        "name": "Bologna",
+        "country": "Italia",
+        "lat": 44.4949,
+        "lng": 11.3426
+      },
+      "context_box": {
+        "place_context": "Capoluogo dell'Emilia-Romagna e centro propulsore delle reti di volontariato e cooperazione sociale del centro-nord.",
+        "key_figures": [
+          {
+            "name": "Michele de Pascale",
+            "role": "Presidente della Regione Emilia-Romagna",
+            "brief_bio": "Amministratore locale e presidente regionale insediatosi nel 2024."
+          }
+        ],
+        "politics_and_bias": "Le amministrazioni regionali denunciano forti ristrettezze di bilancio derivanti dalla ripartizione del fondo sanitario nazionale da parte del governo centrale.",
+        "acronyms": [
+          {
+            "term": "IRAP",
+            "meaning": "Imposta Regionale sulle Attività Produttive."
+          }
+        ],
+        "background": "In Italia operano quasi 370.000 enti no-profit, che richiedono da tempo agevolazioni fiscali per compensare i costi nell'erogazione di servizi di assistenza sociale."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Il Resto del Carlino",
+          "title": "Sgravi Irap prematuri, il terzo settore dovrà attendere",
+          "url": "https://www.ilrestodelcarlino.it/bologna/cronaca/sgravi-irap-terzo-settore-emilia-romagna-20261211",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "ANSA",
+          "title": "In Italia 368.300 enti no profit, de Pascale su sgravi Irap in Emilia-Romagna",
+          "url": "https://www.ansa.it/emiliaromagna/notizie/2026/12/11/sgravi-irap-terzo-settore-de-pascale_321.html",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "india-focolaio-virus-nipah-telangana",
+      "category": "sotto_riportata",
+      "title": "India, allarme in Telangana per un nuovo focolaio di virus Nipah",
+      "summary": "Nel sud dell'India, lo Stato del Telangana ha confermato 5 morti e due casi sospetti a causa di un focolare del virus Nipah individuato nei distretti di Jagtial e Karimnagar [1]. Trattandosi di un agente patogeno zoonotico ad elevata letalità, le autorità sanitarie hanno attivato il tracciamento rapido pur escludendo l'imposizione di lockdown generali [2].",
+      "published_window": "Ultime 24h (10/12/2026 – 11/12/2026)",
+      "location": {
+        "name": "Hyderabad",
+        "country": "India",
+        "lat": 17.385,
+        "lng": 78.4867
+      },
+      "context_box": {
+        "place_context": "Hyderabad è la capitale dello Stato indiano del Telangana, polo scientifico e sanitario nell'India centro-meridionale.",
+        "key_figures": [
+          {
+            "name": "Anumula Revanth Reddy",
+            "role": "Chief Minister del Telangana",
+            "brief_bio": "Capo del governo dello Stato del Telangana coordinatore della risposta sanitaria."
+          }
+        ],
+        "politics_and_bias": "I governi statali indiani affrontano la sfida di contenere focolai infettivi evitando di paralizzare le attività economiche locali e il commercio agricolo.",
+        "acronyms": [
+          {
+            "term": "OMS",
+            "meaning": "Organizzazione Mondiale della Sanità."
+          }
+        ],
+        "background": "Il virus Nipah è una zoonosi trasmessa da pipistrelli della frutta o alimenti contaminati, considerata patogeno prioritario per l'OMS per il potenziale epidemico."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Adnkronos",
+          "title": "Il virus Nipah colpisce nel sud dell'India, 5 morti confermate e 2 sospette",
+          "url": "https://www.adnkronos.com/esteri/india-virus-nipah-morti-telangana_20261210",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "The Times of India",
+          "title": "Telangana on high alert after confirmed Nipah virus deaths",
+          "url": "https://timesofindia.indiatimes.com/india/telangana-nipah-virus-cases-alert-20261211",
+          "language": "en"
+        }
+      ]
+    }
+  ]
+}
