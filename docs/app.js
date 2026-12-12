@@ -39,6 +39,7 @@ const el = {
   globeActivePlace: document.getElementById("globe-active-place"),
   globeLegend: document.getElementById("globe-legend"),
   confirmedBanner: document.getElementById("confirmed-banner"),
+  confirmedWeekday: document.getElementById("confirmed-weekday"),
   editionSummary: document.getElementById("edition-summary"),
   cardsContainer: document.getElementById("cards-container"),
   auditContainer: document.getElementById("audit-container"),
@@ -144,6 +145,7 @@ async function loadEdition(mode, dateStr) {
 function renderEmpty(mode) {
   el.confirmedBanner.textContent =
     mode === "daily" ? "Nessuna edizione quotidiana" : "Nessuna edizione domenicale";
+  if (el.confirmedWeekday) el.confirmedWeekday.textContent = "";
   el.editionSummary.textContent =
     "Appena il workflow o lo script locale genererà l'edizione, apparirà qui automaticamente.";
   el.cardsContainer.innerHTML = `<div class="empty-state">Nessun contenuto disponibile per questa sezione.</div>`;
@@ -162,9 +164,10 @@ function renderEdition() {
     ? `Quotidiana · ${formatDateShort(ed.date)}`
     : `Settimanale · ${formatDateShort(ed.date)}`;
 
-  el.confirmedBanner.textContent = isDaily
-    ? ed.confirmed_date_banner
-    : ed.confirmed_period_banner;
+  el.confirmedBanner.textContent = formatDateHero(ed.date);
+  if (el.confirmedWeekday) {
+    el.confirmedWeekday.textContent = formatWeekdayHero(ed.date, isDaily, ed.week_start);
+  }
   el.editionSummary.textContent = ed.edition_summary || "";
 
   el.globeLegend.innerHTML = isDaily
@@ -743,6 +746,27 @@ function formatDateShort(iso) {
   if (!iso) return "";
   const [y, m, d] = iso.split("-");
   return `${d}/${m}/${y}`;
+}
+
+function formatDateHero(iso) {
+  if (!iso) return "";
+  const dt = new Date(`${iso}T12:00:00`);
+  const day = dt.getDate();
+  const monthRaw = dt.toLocaleDateString("it-IT", { month: "long" });
+  const month = monthRaw.charAt(0).toUpperCase() + monthRaw.slice(1);
+  return `${day} ${month} ${dt.getFullYear()}`;
+}
+
+function formatWeekdayHero(iso, isDaily, weekStart) {
+  if (!iso) return "";
+  const dt = new Date(`${iso}T12:00:00`);
+  const weekdayRaw = dt.toLocaleDateString("it-IT", { weekday: "long" });
+  const weekday = weekdayRaw.charAt(0).toUpperCase() + weekdayRaw.slice(1);
+  if (isDaily) return weekday;
+  if (weekStart) {
+    return `${weekday} · Settimana ${formatDateShort(weekStart)} – ${formatDateShort(iso)}`;
+  }
+  return `${weekday} · Edizione Settimanale`;
 }
 
 function formatDateLong(iso) {

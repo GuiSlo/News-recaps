@@ -371,24 +371,59 @@ html[data-theme="dark"] .globe-canvas {
 }
 
 .banner-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-left: 4px solid var(--accent);
+  background: #e8eef6;
+  border: 1px solid #cbd5e1;
   border-radius: var(--radius);
-  padding: 14px 18px;
+  padding: 20px 20px 18px;
   box-shadow: var(--shadow);
 }
 
-.banner-status {
-  font-size: 0.84rem;
+html[data-theme="dark"] .banner-card {
+  background: #16233a;
+  border-color: #2a3d61;
+}
+
+.banner-date-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 14px;
+}
+
+.banner-date-main {
+  font-family: "New York", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  font-size: clamp(1.7rem, 4.2vw, 2.25rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.banner-weekday {
+  font-size: 0.86rem;
   font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
   color: var(--accent);
-  margin-bottom: 4px;
+}
+
+.banner-intro-box {
+  background: #dce6f4;
+  border-left: 3.5px solid var(--accent);
+  border-radius: 11px;
+  padding: 12px 15px;
+}
+
+html[data-theme="dark"] .banner-intro-box {
+  background: #1d2f4e;
 }
 
 .banner-summary {
   margin: 0;
-  font-size: 0.94rem;
+  font-family: "New York", "Iowan Old Style", Georgia, serif;
+  font-style: italic;
+  font-size: 0.98rem;
+  line-height: 1.58;
   color: var(--text);
 }
 
@@ -871,7 +906,11 @@ html[data-theme="dark"] .globe-canvas {
     pointer-events: none;
   }
 
-  .banner-card,
+  .banner-card {
+    pointer-events: auto;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.22);
+  }
+
   .news-card,
   .audit-card,
   .empty-state {
