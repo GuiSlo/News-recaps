@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-12",
+  "confirmed_date_banner": "Data confermata: 12/12/2026. Solo notizie 11/12/2026 – 12/12/2026.",
+  "edition_summary": "Le ultime 24 ore vedono in primo piano l'approvazione del piano di finanziamento federale negli Stati Uniti per evitare lo shutdown, lo stallo europeo sui target ETS e l'approvazione della riforma fiscale in Brasile, affiancati in Italia dall'aggiornamento dell'infrastruttura anagrafica nazionale.",
+  "generated_at": "2026-12-12T06:21:27+01:00",
+  "model": "gemini-3.5-flash",
+  "events": [
+    {
+      "id": "stop-nazionale-anpr-italia",
+      "category": "italia",
+      "title": "Italia: blocco nazionale dell'Anagrafe ANPR per interventi tecnici",
+      "summary": "Dalle ore 8:00 alle 17:00 di sabato 12 dicembre è prevista la sospensione nazionale dell'Anagrafe Nazionale della Popolazione Residente (ANPR) e dell'archivio dello stato civile ANSC [1]. L'intervento manutentivo straordinario di Ministero dell'Interno e Sogei impedisce il rilascio di carte d'identità elettroniche e certificati negli uffici comunali di tutta Italia [2].",
+      "published_window": "Ultime 24h (11/12/2026 sera – 12/12/2026)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "context_box": {
+        "place_context": "Roma ospita le sedi istituzionali del Ministero dell'Interno e di Sogei, responsabili del coordinamento digitale della Pubblica Amministrazione.",
+        "key_figures": [
+          {
+            "name": "Matteo Piantedosi",
+            "role": "Ministro dell'Interno",
+            "brief_bio": "Politico e prefetto italiano alla guida del Ministero dell'Interno dal 2022."
+          }
+        ],
+        "politics_and_bias": "La modernizzazione dell'ANPR e dei servizi anagrafici digitali rientra tra gli obiettivi del PNRR monitorati dal Governo per garantire la continuità dei servizi ai cittadini.",
+        "acronyms": [
+          {
+            "term": "ANPR",
+            "meaning": "Anagrafe Nazionale della Popolazione Residente, banca dati unica dei comuni italiani."
+          },
+          {
+            "term": "ANSC",
+            "meaning": "Archivio Nazionale Informatizzato dei Registri dello Stato Civile."
+          }
+        ],
+        "background": "L'ANPR centralizza i dati anagrafici di oltre 7.900 comuni italiani in un'infrastruttura unica gestita dal Viminale. Gli interventi pianificati di manutenzione straordinaria servono ad aggiornare l'infrastruttura di sicurezza e a integrare nuove funzionalità."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "QuiFinanza",
+          "title": "Anagrafe, stop a certificati e carte d'identità in tutta Italia il 12 dicembre",
+          "url": "https://quifinanza.it/economia/anagrafe-stop-certificati-carte-identita-12-dicembre/860124/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Virgilio Notizie",
+          "title": "Uffici anagrafe 'bloccati' in tutta Italia sabato 12 dicembre",
+          "url": "https://notizie.virgilio.it/uffici-anagrafe-bloccati-in-tutta-italia-sabato-12-dicembre-1649234",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "usa-senato-approva-funding-bill-stop-shutdown",
+      "category": "esteri",
+      "title": "USA: il Senato approva la legge finanziaria ed evita lo shutdown federale",
+      "summary": "Il Senato degli Stati Uniti ha approvato con 82 voti a favore e 14 contrari una Continuing Resolution che garantisce la copertura finanziaria alle agenzie federali fino al 19 marzo 2027 [1]. Il provvedimento è stato inviato al presidente Donald Trump per la firma a poche ore dalla scadenza della mezzanotte [2].",
+      "published_window": "Ultime 24h (11/12/2026 notte – 12/12/2026)",
+      "location": {
+        "name": "Washington D.C.",
+        "country": "Stati Uniti",
+        "lat": 38.9072,
+        "lng": -77.0369
+      },
+      "context_box": {
+        "place_context": "Sede del Congresso degli Stati Uniti d'America, dove si negoziano i provvedimenti di spesa pubblica e bilancio federale.",
+        "key_figures": [
+          {
+            "name": "John Thune",
+            "role": "Leader della maggioranza al Senato USA",
+            "brief_bio": "Senatore repubblicano del South Dakota e capogruppo di maggioranza in Senato."
+          },
+          {
+            "name": "Donald Trump",
+            "role": "Presidente degli Stati Uniti",
+            "brief_bio": "47° Presidente degli Stati Uniti d'America."
+          }
+        ],
+        "politics_and_bias": "La proroga di bilancio nasce da un accordo bipartisan tra repubblicani e democratici per evitare la paralisi delle attività governative nel periodo natalizio.",
+        "acronyms": [
+          {
+            "term": "CR",
+            "meaning": "Continuing Resolution, legge ponte che proroga la spesa pubblica a livelli prestabiliti."
+          }
+        ],
+        "background": "Il mancato rinnovo dei fondi entro la mezzanotte di venerdì avrebbe causato la chiusura dei servizi federali e il congedo forzato per centinaia di migliaia di dipendenti pubblici. La legge approvata garantisce l stabilità di spesa fino alla prossima primavera."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "ANSA",
+          "title": "Congresso Usa approva i finanziamenti contro lo shutdown del governo",
+          "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/11/congresso-usa-approva-i-finanziamenti-contro-lo-shutdown_2c12177c-5ede-0dc6-910d-dddb3b3718e7.html",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "The Times of Israel",
+          "title": "US Congress approves funding bill to avert government shutdown",
+          "url": "https://www.timesofisrael.com/liveblog_entry/us-congress-approves-funding-bill-to-avert-government-shutdown/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "ucraina-russia-raid-droni-proposta-tregua",
+      "category": "esteri",
+      "title": "Guerra Ucraina-Russia: attacchi ucraini a impianti russi e dialoghi per tregua festiva",
+      "summary": "Nella notte le forze armate ucraine hanno condotto raid con droni contro impianti chimici, elettrici e di semiconduttori nelle regioni russe di Tula, Vladimir e Oryol [1]. Parallelamente si registrano aperture diplomatiche mediate dagli USA per concordare brevi pause nei combattimenti in vista del Natale [2].",
+      "published_window": "Ultime 24h (12/12/2026)",
+      "location": {
+        "name": "Novomoskovsk",
+        "country": "Russia",
+        "lat": 54.0104,
+        "lng": 38.2917
+      },
+      "context_box": {
+        "place_context": "Città industriale della regione di Tula in cui sorge lo stabilimento chimico Azot, raggiunto dalle incursioni aeree.",
+        "key_figures": [
+          {
+            "name": "Volodymyr Zelensky",
+            "role": "Presidente dell'Ucraina",
+            "brief_bio": "Capo di Stato ucraino alla guida del Paese dall'inizio del conflitto nel 2022."
+          },
+          {
+            "name": "Jared Kushner",
+            "role": "Inviato speciale USA per le trattative",
+            "brief_bio": "Diplomatico ed emissario statunitense incaricato di facilitare le opzioni di negoziazione."
+          }
+        ],
+        "politics_and_bias": "Le autorità di Kiev mirano a depotenziare la produzione militare russa, valutando al contempo con l'amministrazione americana la fattibilità di una tregua umanitaria festiva.",
+        "acronyms": [
+          {
+            "term": "NATO",
+            "meaning": "Organizzazione del Trattato dell'Atlantico del Nord."
+          }
+        ],
+        "background": "A seguito di intensi bombardamenti russi sulle infrastrutture civili di Zaporizhzhia, l'esercito ucraino ha risposto mirando alle catene industriali e produttive in territorio russo. Nel frattempo la diplomazia internazionale esplora una sospensione temporanea delle ostilità durante il periodo di festività."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Gazzetta di Parma / ANSA",
+          "title": "Ucraina lancia attacco in Russia su impianti chimici, elettrici e di semiconduttori",
+          "url": "https://www.gazzettadiparma.it/italia-mondo/2026/12/12/news/ucraina-lancia-attacco-in-russia-su-impianti-chimici-elettrici-e-di-semiconduttori-869188/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Il Fatto Quotidiano",
+          "title": "Guerra Ucraina-Russia: tregue per le feste, che cosa resta da definire",
+          "url": "https://www.ilfattoquotidiano.it/2026/12/12/guerra-ucraina-russia-le-notizie-in-diretta-tregue-per-le-feste-che-cosa-resta-da-definire/869190/",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "ue-fumata-nera-revisione-ets-emissioni",
+      "category": "esteri",
+      "title": "Unione Europea: fumata nera al Consiglio Ambiente sulla revisione dell'ETS",
+      "summary": "Dopo oltre dieci ore di trattative a Bruxelles, i ministri dell'Ambiente dei Paesi UE non sono riusciti a raggiungere la maggioranza qualificata necessaria per la revisione del sistema ETS [1]. La presidenza irlandese ha rinviato il dossier negoziale al prossimo semestre [2].",
+      "published_window": "Ultime 24h (12/12/2026 notte)",
+      "location": {
+        "name": "Bruxelles",
+        "country": "Belgio",
+        "lat": 50.8503,
+        "lng": 4.3517
+      },
+      "context_box": {
+        "place_context": "Sede del Consiglio dell'Unione Europea e centro decisionale per la politica climatica comunitaria.",
+        "key_figures": [
+          {
+            "name": "Eamon Ryan",
+            "role": "Ministro dell'Ambiente e del Clima dell'Irlanda",
+            "brief_bio": "Rappresentante della presidenza di turno UE che ha diretto le sessioni negoziali."
+          }
+        ],
+        "politics_and_bias": "Il confronto riflette lo scontro tra i Paesi dell'Europa settentrionale e orientale sulle tempistiche del mercato delle emissioni e sui costi da sostenere per le industrie manifatturiere.",
+        "acronyms": [
+          {
+            "term": "ETS",
+            "meaning": "Emissions Trading System, il mercato dell'Unione Europea per il contrasto alle emissioni industriali di anidride carbonica."
+          }
+        ],
+        "background": "La revisione dell'ETS mira a ridurre ulteriormente le quote gratuite di emissione e a estendere il meccanismo a nuovi settori. Tuttavia le riserve espresse da diversi governi circa l'impatto economico sui mercati interni hanno impedito la chiusura dell'accordo."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "La Gazzetta del Mezzogiorno / ANSA",
+          "title": "Fonti, fumata nera sulla revisione Ets e i Paesi Ue rinviano l'intesa",
+          "url": "https://www.lagazzettadelmezzogiorno.it/news/home/1649250/fonti-fumata-nera-sulla-revisione-ets-e-i-paesi-ue-rinviano-lintesa.html",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Quotidiano Nazionale",
+          "title": "Fonti, fumata nera sulla revisione Ets e i Paesi Ue rinviano l'intesa",
+          "url": "https://www.quotidiano.net/esteri/fonti-fumata-nera-sulla-revisione-ets-e-i-paesi-ue-rinviano-lintesa-zgd3fe2c",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "brasile-promulgata-riforma-fiscale-lula",
+      "category": "sotto_riportata",
+      "title": "Brasile: il Parlamento promulga la maxi riforma fiscale del governo Lula",
+      "summary": "Il Congresso brasiliano ha promulgato la modifica costituzionale sul contenimento della spesa pubblica sostenuta dal presidente Luiz Inácio Lula da Silva [1]. L'esecutivo stima risparmi fino a 70 miliardi di reais (circa 11,3 miliardi di euro) tramite la riduzione delle spese amministrative e tetti agli stipendi pubblici [2].",
+      "published_window": "Ultime 24h (11/12/2026 sera – 12/12/2026)",
+      "location": {
+        "name": "Brasilia",
+        "country": "Brasile",
+        "lat": -15.7975,
+        "lng": -47.8919
+      },
+      "context_box": {
+        "place_context": "Sede del Congresso Nazionale della Repubblica Federativa del Brasile a Brasilia.",
+        "key_figures": [
+          {
+            "name": "Luiz Inácio Lula da Silva",
+            "role": "Presidente del Brasile",
+            "brief_bio": "Capo di Stato brasiliano promotore del pacchetto di riequilibrio fiscale ed economico."
+          },
+          {
+            "name": "Davi Alcolumbre",
+            "role": "Presidente del Senato brasiliano",
+            "brief_bio": "Presidente del Senato e del Congresso Nazionale che ha presieduto la cerimonia di promulgazione."
+          }
+        ],
+        "politics_and_bias": "Il piano punta a rassicurare i mercati internazionali e a stabilizzare il deficit pubblico, dovendo bilanciare gli impegni di spesa sociale con il vincolo di bilancio.",
+        "acronyms": [
+          {
+            "term": "BRL",
+            "meaning": "Real brasiliano, valuta ufficiale della Repubblica Federativa del Brasile."
+          }
+        ],
+        "background": "La riforma contiene tagli del 30% alle spese gestionali, riduzione dei fondi elettorali e l'introduzione di tetti di spesa legati all'inflazione per il personale statale. Rappresenta una svolta strutturale nella gestione delle finanze pubbliche del Paese sudamericano."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Corriere delle Alpi / ANSA",
+          "title": "Il Brasile vara la riforma fiscale del governo Lula",
+          "url": "https://corrierealpi.gelocal.it/italia-mondo/2026/12/12/news/il_brasile_vara_la_riforma_fiscale_del_governo_lula-14925501/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Quotidiano Nazionale",
+          "title": "Il Brasile vara la riforma fiscale del governo Lula",
+          "url": "https://www.quotidiano.net/esteri/il-brasile-vara-la-riforma-fiscale-del-governo-lula-1vpkehog",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "giappone-tariffe-trasporto-due-velocita-overtourism",
+      "category": "sotto_riportata",
+      "title": "Giappone: Hakodate segue Kyoto nelle tariffe dei bus a due velocità per i turisti",
+      "summary": "La città di Hakodate, nell'isola di Hokkaido, ha annunciato la valutazione di tariffe differenziate per il trasporto pubblico locale, offrendo prezzi agevolati ai residenti rispetto ai turisti [1]. La decisione riprende la misura adottata da Kyoto per arginare l'overtourism e finanziare le infrastrutture locali [2].",
+      "published_window": "Ultime 24h (12/12/2026)",
+      "location": {
+        "name": "Hakodate",
+        "country": "Giappone",
+        "lat": 41.7687,
+        "lng": 140.7288
+      },
+      "context_box": {
+        "place_context": "Città costiera della prefettura di Hokkaido celebre per l'elevato flusso turistico e la rete dei tram comunali.",
+        "key_figures": [
+          {
+            "name": "Shirou Ooshima",
+            "role": "Sindaco di Hakodate",
+            "brief_bio": "Amministratore cittadino impegnato nelle riforme della mobilità urbana per i residenti."
+          }
+        ],
+        "politics_and_bias": "Le municipalità turistiche giapponesi cercano soluzioni per contenere l'impatto dei grandi flussi turistici senza penalizzare l'economia locale, tutelando i servizi per la cittadinanza residenziale.",
+        "acronyms": [
+          {
+            "term": "JPY",
+            "meaning": "Yen giapponese, moneta nazionale del Giappone."
+          }
+        ],
+        "background": "Il Giappone sta registrando un afflusso record di turisti stranieri che mette sotto pressione le reti di trasporto cittadine. L'introduzione delle tariffe a due velocità consente di differenziare il costo del biglietto per sostenere l'erogazione dei servizi urbani."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Quotidiano Nazionale",
+          "title": "Overtourism, il Giappone sperimenta le tariffe a due velocità",
+          "url": "https://www.quotidiano.net/esteri/overtourism-il-giappone-sperimenta-le-tariffe-a-due-velocita-auziyq",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "La Gazzetta del Mezzogiorno",
+          "title": "Overtourism, il Giappone sperimenta le tariffe a due velocità",
+          "url": "https://www.lagazzettadelmezzogiorno.it/news/home/1649258/overtourism-il-giappone-sperimenta-le-tariffe-a-due-velocita.html",
+          "language": "it"
+        }
+      ]
+    }
+  ]
+}

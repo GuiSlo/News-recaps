@@ -1,8 +1,14 @@
 {
-  "updated_at": "2026-12-11T06:21:14+01:00",
-  "latest_daily": "2026-12-11",
+  "updated_at": "2026-12-12T06:21:27+01:00",
+  "latest_daily": "2026-12-12",
   "latest_weekly": "2026-12-06",
   "daily": [
+    {
+      "date": "2026-12-12",
+      "path": "data/daily/2026-12-12.json",
+      "summary": "Le ultime 24 ore vedono in primo piano l'approvazione del piano di finanziamento federale negli Stati Uniti per evitare lo shutdown, lo stallo europeo sui target ETS e l'approvazione della riforma fiscale in Brasile, affiancati in Italia dall'aggiornamento dell'infrastruttura anagrafica nazionale.",
+      "count": 6
+    },
     {
       "date": "2026-12-11",
       "path": "data/daily/2026-12-11.json",
