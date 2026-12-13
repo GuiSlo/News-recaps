@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-13",
+  "confirmed_date_banner": "Data confermata: 13/12/2026. Solo notizie 12/12/2026 – 13/12/2026.",
+  "edition_summary": "La giornata è segnata dallo stallo negoziale a Bruxelles della riforma ETS sulla decarbonizzazione e dal ritorno di Carles Puigdemont in Spagna dopo nove anni di esilio. Sul fronte della sicurezza globale destano preoccupazione una tragica esplosione industriale in Serbia e attacchi cibernetici e d'odio negli Stati Uniti e in Africa.",
+  "generated_at": "2026-12-13T06:21:10+01:00",
+  "model": "gemini-3.5-flash",
+  "events": [
+    {
+      "id": "italia-freno-ue-decarbonizzazione-ets",
+      "category": "italia",
+      "title": "L'Italia blocca il negoziato UE sulla riforma del mercato del carbonio ETS",
+      "summary": "Nelle trattative a Bruxelles, la minoranza guidata dall'Italia ha impedito il raggiungimento dell'accordo sulla revisione dell'Emission Trading System [1][2]. Il blocco posticipa le decisioni sulla decarbonizzazione ai primi mesi del 2027, incontrando il favore delle associazioni industriali e le critiche delle organizzazioni ambientaliste [1].",
+      "published_window": "Ultime 24h (12/12/2026 notte - 12/12/2026 pomeriggio)",
+      "location": {
+        "name": "Bruxelles",
+        "country": "Belgio",
+        "lat": 50.8503,
+        "lng": 4.3517
+      },
+      "context_box": {
+        "place_context": "Sede delle principali istituzioni dell'Unione Europea e teatro dei negoziati ministeriali sul clima e l'energia.",
+        "key_figures": [
+          {
+            "name": "Darragh O'Brien",
+            "role": "Ministro dell'Ambiente dell'Irlanda e Presidente di turno del Consiglio UE",
+            "brief_bio": "Ha espresso forte delusione per il mancato accordo sulla riforma dell'ETS al termine del semestre di presidenza irlandese."
+          }
+        ],
+        "politics_and_bias": "Confronto tra i Paesi favorevoli a target stringenti di decarbonizzazione e gli Stati attenti alla competitività industriale delle imprese energivore.",
+        "acronyms": [
+          {
+            "term": "ETS",
+            "meaning": "Emission Trading System: sistema dell'Unione Europea per lo scambio di quote di emissione di gas a effetto serra."
+          }
+        ],
+        "background": "L'ETS è il principale strumento normativo dell'UE per ridurre le emissioni industriali del 90% entro il 2040 tramite l'assegnazione di un prezzo alla CO2."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Avvenire",
+          "title": "L'Italia frena l'Europa sulla decarbonizzazione: come è saltata l'intesa sull'Ets",
+          "url": "https://www.avvenire.it/economia/pagine/decarbonizzazione-ets-accordo-sfumato-ue",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "ANSA",
+          "title": "UE, stallo sulla riforma del mercato del carbonio ETS",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/12/ue-stallo-riforma-ets.html",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "italia-fase-conclusiva-atreju-2026-roma",
+      "category": "italia",
+      "title": "A Roma si avvia a conclusione Atreju 2026 con i dibattiti politici nazionali",
+      "summary": "Al Circo Massimo di Roma volge al termine la kermesse politica promossa da Fratelli d'Italia [1][2]. Le ultime battute hanno visto il confronto con esponenti delle opposizioni e la riunione dell'Assemblea Nazionale del partito prima della partenza della premier per impegni internazionali [1][2].",
+      "published_window": "Ultime 24h (12/12/2026 pomeriggio - 13/12/2026 mattina)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "context_box": {
+        "place_context": "Il Circo Massimo ospita la manifestazione politica e il villaggio natalizio associato.",
+        "key_figures": [
+          {
+            "name": "Giorgia Meloni",
+            "role": "Presidente del Consiglio dei Ministri dell'Italia",
+            "brief_bio": "Leader di Fratelli d'Italia e figura centrale della kermesse politica di maggioranza."
+          }
+        ],
+        "politics_and_bias": "Manifestazione dell'area di centrodestra aperta al confronto con i leader dei partiti dell'opposizione.",
+        "acronyms": [
+          {
+            "term": "FdI",
+            "meaning": "Fratelli d'Italia: partito di maggioranza relativa del Governo italiano."
+          }
+        ],
+        "background": "Atreju è una manifestazione politica annuale nata nel 1998, trasformata negli anni in una kermesse di rilevanza nazionale."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Il Post",
+          "title": "Una festa di partito che fa di tutto per non sembrarlo",
+          "url": "https://www.ilpost.it/2026/12/12/atreju-2026-fratelli-d-italia-roma/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Sky TG24",
+          "title": "Atreju 2026, gli ospiti e il programma della kermesse di Fratelli d'Italia",
+          "url": "https://tg24.sky.it/politica/2026/12/12/atreju-2026-programma",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "esteri-rientro-puigdemont-spagna-catalogna",
+      "category": "esteri",
+      "title": "Carles Puigdemont rientra in Spagna dopo nove anni di esilio",
+      "summary": "L'ex presidente della Generalitat catalana Carles Puigdemont è atterrato a Barcellona ed è intervenuto davanti al Parlamento regionale [1][2]. Il suo ritorno è stato reso possibile dall'archiviazione delle pendenze giudiziarie da parte della Corte Suprema a seguito dell'applicazione della legge di amnistia [1][2].",
+      "published_window": "Ultime 24h (12/12/2026 mattina - 12/12/2026 sera)",
+      "location": {
+        "name": "Barcellona",
+        "country": "Spagna",
+        "lat": 41.3879,
+        "lng": 2.1699
+      },
+      "context_box": {
+        "place_context": "Capoluogo della comunità autonoma della Catalogna, centro istituzionale del movimento indipendentista.",
+        "key_figures": [
+          {
+            "name": "Carles Puigdemont",
+            "role": "Deputato del Parlamento catalano ed ex Presidente della Generalitat",
+            "brief_bio": "Leader del partito separatista Junts per Catalunya, rifugiatosi in Belgio dopo il referendum del 2017."
+          }
+        ],
+        "politics_and_bias": "L'amnistia ha generato accesi dibattiti tra il governo socialista centrale e i partiti di opposizione nazionali.",
+        "acronyms": [
+          {
+            "term": "Junts",
+            "meaning": "Junts per Catalunya: partito politico indipendentista catalano di centrodestra."
+          }
+        ],
+        "background": "Nel 2017 il governo catalano organizzò un referendum d'indipendenza dichiarato illegale dallo Stato spagnolo, provocando una crisi costituzionale."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "ANSA",
+          "title": "Il leader catalano Puigdemont, 'il Paese deve garantire il proprio futuro'",
+          "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/12/puigdemont-rientra-in-spagna_ansa.html",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Il Post",
+          "title": "Carles Puigdemont è tornato in Spagna",
+          "url": "https://www.ilpost.it/2026/12/12/carles-puigdemont-tornato-spagna/",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "esteri-esplosione-fabbrica-esplosivi-baric-serbia",
+      "category": "esteri",
+      "title": "Tragica esplosione in un impianto di munizioni a Barič in Serbia",
+      "summary": "Una serie di violente esplosioni in un complesso industriale a Barič ha causato la morte di almeno 11 persone e il ferimento di oltre 1.700 residenti [1][2]. Le autorità locali hanno disposto l'evacuazione preventiva della zona per il rischio di nubi tossiche [1][2].",
+      "published_window": "Ultime 24h (12/12/2026 notte - 12/12/2026 pomeriggio)",
+      "location": {
+        "name": "Barič",
+        "country": "Serbia",
+        "lat": 44.6542,
+        "lng": 20.2606
+      },
+      "context_box": {
+        "place_context": "Cittadina industriale a meno di 50 km a sud-ovest della capitale Belgrado.",
+        "key_figures": [
+          {
+            "name": "Marko Đurić",
+            "role": "Ministro degli Esteri ad interim della Serbia",
+            "brief_bio": "Ha coordinato le comunicazioni d'emergenza e i ringraziamenti per la solidarietà e gli aiuti internazionali inviati dai Paesi europei."
+          }
+        ],
+        "politics_and_bias": "Le autorità serbe hanno aperto un'indagine per accertare le cause del disastro senza escludere alcuna ipotesi di lavoro.",
+        "acronyms": [
+          {
+            "term": "MUP",
+            "meaning": "Ministarstvo Unutrašnjih Poslova: Ministero dell'Interno della Repubblica di Serbia."
+          }
+        ],
+        "background": "L'industria della difesa in Serbia è un settore chiave dell'esportazione nazionale di materiali per la sicurezza."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "CNN",
+          "title": "Serbian factory explosions kill at least 11 people, injure over 1,700",
+          "url": "https://www.cnn.com/2026/12/12/europe/serbia-baric-factory-explosion-intl/index.html",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Corriere della Sera",
+          "title": "Esplosione in una fabbrica in Serbia: 11 morti e almeno 1.700 feriti, evacuata Baric",
+          "url": "https://www.corriere.it/esteri/2026/12/12/esplosione-fabbrica-serbia-baric-morti-feriti.shtml",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "sotto-riportata-fuga-dati-passaporti-immigrazione",
+      "category": "sotto_riportata",
+      "title": "Falla nei sistemi d'immigrazione espone i dati di milioni di passaporti in sei Paesi",
+      "summary": "Un ricercatore di sicurezza informatica ha dimostrato l'accesso non autorizzato a dati di controllo di frontiera e scansioni di passaporti di sei nazioni [1]. Il governo della Nigeria ha confermato l'avvenuta violazione informatica ai propri database migratori [1].",
+      "published_window": "Ultime 24h (12/12/2026 pomeriggio - 13/12/2026 mattina)",
+      "location": {
+        "name": "Abuja",
+        "country": "Nigeria",
+        "lat": 9.0765,
+        "lng": 7.3986
+      },
+      "context_box": {
+        "place_context": "Sede del governo federale della Nigeria e dei sistemi informatici centrali del servizio d'immigrazione.",
+        "key_figures": [
+          {
+            "name": "Eaton Zveare",
+            "role": "Ricercatore indipendente di sicurezza informatica",
+            "brief_bio": "Ha individuato le vulnerabilità nei portali di visto ed emissione dei passaporti e presentato il report alla conferenza Black Hat Europe."
+          }
+        ],
+        "politics_and_bias": "Il caso evidenzia le fragilità infrastrutturali nella protezione dei dati personali nelle piattaforme digitali governative.",
+        "acronyms": [
+          {
+            "term": "NIS",
+            "meaning": "Nigeria Immigration Service: l'ente governativo preposto al controllo delle frontiere e al rilascio dei documenti di viaggio in Nigeria."
+          }
+        ],
+        "background": "Negli ultimi anni diverse amministrazioni pubbliche hanno digitalizzato i processi per visti e passaporti senza sempre adeguare i protocolli di sicurezza."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Al Jazeera",
+          "title": "Harry, Meghan, Altman: What we know about the global passport data exposure",
+          "url": "https://www.aljazeera.com/news/2026/12/12/global-passport-data-exposure-what-we-know",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Reuters",
+          "title": "Cybersecurity flaw exposes passport records in multi-country breach",
+          "url": "https://www.reuters.com/technology/cybersecurity/global-passport-data-leak-exposed-2026-12-12/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "sotto-riportata-attacco-moschea-milwaukee",
+      "category": "sotto_riportata",
+      "title": "Attacco armato all'esterno di un centro islamico a Milwaukee",
+      "summary": "Un uomo armato che indossava Simboli d'odio ha aperto il fuoco all'esterno dell'Islamic Dawah Center di Milwaukee, uccidendo la guardia di sicurezza David Alston prima che un passante armato intervenisse bloccando l'assalitore [1][2]. Le forze dell'ordine locali hanno definito l'aggressione un attacco mirato [1][2].",
+      "published_window": "Ultime 24h (12/12/2026 sera - 13/12/2026 mattina)",
+      "location": {
+        "name": "Milwaukee",
+        "country": "Stati Uniti",
+        "lat": 43.0389,
+        "lng": -87.9065
+      },
+      "context_box": {
+        "place_context": "La città principale dello Stato del Wisconsin, sede del centro culturale e di preghiera islamico oggetto dell'attacco.",
+        "key_figures": [
+          {
+            "name": "Jeffrey Norman",
+            "role": "Capo della Polizia di Milwaukee",
+            "brief_bio": "Dirige le indagini sul profilo e le motivazioni dell'attentatore e sulla sicurezza della comunità locale."
+          }
+        ],
+        "politics_and_bias": "L'episodio ha riaperto le discussioni nazionali sui reati d'odio e sulle normative in materia di porto d'armi.",
+        "acronyms": [
+          {
+            "term": "MPD",
+            "meaning": "Milwaukee Police Department: il dipartimento di polizia cittadino responsabile della sicurezza e dell'ordine pubblico."
+          }
+        ],
+        "background": "L'Islamic Dawah Center costituisce un punto di riferimento religioso e comunitario importante per i residenti di fede musulmana della zona."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Reuters",
+          "title": "Gunman Kills Milwaukee Mosque Guard David Alston, Injures Another Before Civilian Shoots Him",
+          "url": "https://www.reuters.com/world/us/milwaukee-mosque-shooting-guard-killed-2026-12-12/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "The Guardian",
+          "title": "Brother of security guard killed at Milwaukee mosque: 'That was my baby'",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-shooting-victim-brother",
+          "language": "en"
+        }
+      ]
+    }
+  ]
+}

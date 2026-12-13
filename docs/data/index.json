@@ -1,8 +1,14 @@
 {
-  "updated_at": "2026-12-12T06:21:27+01:00",
-  "latest_daily": "2026-12-12",
+  "updated_at": "2026-12-13T06:21:10+01:00",
+  "latest_daily": "2026-12-13",
   "latest_weekly": "2026-12-06",
   "daily": [
+    {
+      "date": "2026-12-13",
+      "path": "data/daily/2026-12-13.json",
+      "summary": "La giornata è segnata dallo stallo negoziale a Bruxelles della riforma ETS sulla decarbonizzazione e dal ritorno di Carles Puigdemont in Spagna dopo nove anni di esilio. Sul fronte della sicurezza globale destano preoccupazione una tragica esplosione industriale in Serbia e attacchi cibernetici e d'odio negli Stati Uniti e in Africa.",
+      "count": 6
+    },
     {
       "date": "2026-12-12",
       "path": "data/daily/2026-12-12.json",
