@@ -1,0 +1,286 @@
+{
+  "date": "2026-12-13",
+  "week_start": "2026-12-07",
+  "confirmed_period_banner": "Settimana confermata: 07/12/2026 – 13/12/2026.",
+  "edition_summary": "La settimana dal 7 al 13 dicembre 2026 è stata caratterizzata dal prosieguo delle operazioni militari statunitensi nell'ambito di Epic Fury in Medio Oriente, dalle frizioni aeree di confine tra India e Bangladesh, dall'intenso dibattito sul controllo dei semiconduttori ad alta tecnologia negli USA in vista del G20 e dalle consultazioni strategiche sulle architetture di sicurezza in Eurasia ed Europa.",
+  "generated_at": "2026-12-13T07:56:35+01:00",
+  "model": "gemini-3.5-flash",
+  "dossiers": [
+    {
+      "id": "escalation-us-iran-epic-fury",
+      "region": "Medio Oriente",
+      "title": "Escalation in Medio Oriente: l'Operazione Epic Fury tra raid, tensioni nel Golfo e aiuti a Washington",
+      "executive_summary": "Nella settimana dal 7 al 13 dicembre 2026, la crisi mediorientale ha visto una nuova fase di stallo dinamico e scontro ad alta intensità. Il presidente degli Stati Uniti Donald Trump ha difeso l'intervento militare durante il Reagan National Defense Forum, sostenendo che le incursioni contro infrastrutture strategiche iraniane sono un passaggio necessario per la stabilità globale [1]. Parallelamente, le milizie Houthi hanno rivendicato un attacco con droni contro la torre Faisaliah a Riad [1], mentre il comando US CENTCOM ha confermato la caduta di un caccia F-16 nei pressi dello Stretto di Hormuz causata da fuoco amico [1]. Il presidente iraniano Masoud Pezeshkian ha riaffermato la disponibilità di Teheran al dialogo negoziale, rivendicando tuttavia il diritto inalienabile all'autodifesa [1]. A Washington, la Camera prosegue il dibattito su uno stanziamento d'emergenza da 87,6 miliardi di dollari richiesto dalla Casa Bianca per sostenere i costi dell'operazione [1].",
+      "location": {
+        "name": "Teheran",
+        "country": "Iran",
+        "lat": 35.6892,
+        "lng": 51.389
+      },
+      "context_box": {
+        "historical_background": "L'Operazione Epic Fury rappresenta l'apice del confronto diretto tra Washington, Israele e la Repubblica Islamica dell'Iran scaturito dalle prolungate ritorsioni regionali del 2026 e dall'incertezza politica a Teheran. Le azioni militari della coalizione e il blocco navale nello Stretto di Hormuz hanno provocato gravi ripercussioni sulle rotte petrolifere internazionali e sui mercati energetici.",
+        "political_alignments": "La Casa Bianca persegue una linea di pressione militare diretta ad azzerare la minaccia missilistica e nucleare iraniana. Teheran, in cui i Guardiani della Rivoluzione (IRGC) detengono un peso determinante nella gestione della sicurezza, cerca di mantenere aperta la porta diplomatica mantenendo al contempo ritorsioni asimmetriche nel Golfo. A Capitol Hill, la richiesta di extra-fondi incontra l'opposizione dei Democratici che chiedono una exit-strategy.",
+        "key_figures": [
+          {
+            "name": "Donald Trump",
+            "role": "Presidente degli Stati Uniti d'America",
+            "profile": "Promotore dell'Operazione Epic Fury, sostiene la linea del contrasto diretto all'influenza iraniana nel contesto mediorientale."
+          },
+          {
+            "name": "Masoud Pezeshkian",
+            "role": "Presidente della Repubblica Islamica dell'Iran",
+            "profile": "Rappresentante dell'ala moderata della politica iraniana, tenta di coniugare la fermezza difensiva con l'apertura a canali negoziali con gli Stati Uniti."
+          }
+        ],
+        "acronyms": [
+          {
+            "term": "CENTCOM",
+            "meaning": "United States Central Command, comando militare USA responsabile per le operazioni in Medio Oriente."
+          },
+          {
+            "term": "IRGC",
+            "meaning": "Islamic Revolutionary Guard Corps (Guardiani della Rivoluzione Islamica)."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Just Security",
+          "title": "Early Edition: December 7, 2026 - US-Iran War and Middle East Developments",
+          "url": "https://www.justsecurity.org/2026-12-07-early-edition/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Reuters",
+          "title": "Houthi drone strikes hit Riyadh tower amid wider regional conflict",
+          "url": "https://www.reuters.com/world/middle-east/2026-12-07-houthi-attacks-riyadh/",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "Deutsche Asset Management",
+          "title": "Frank Kelly's Geopolitical Week Ahead: Washington Battle Over Defense Funding",
+          "url": "https://www.dws.com/insights/geopolitical-week-ahead-december-7-2026/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "tensioni-confini-india-bangladesh",
+      "region": "Indo-Pacifico",
+      "title": "Tensioni nell'Asia meridionale: scontro aereo al confine India-Bangladesh e vertice strategico a Ottawa",
+      "executive_summary": "I rapporti tra Bangladesh e India hanno registrato un deciso inasprimento della tensione militare e diplomatica tra il 7 e il 13 dicembre 2026. Il 7 dicembre, Dhaka ha convocato il rappresentante diplomatico indiano denunciando l'incursione di 9 droni militari nello spazio aereo del Paese. Nuova Delhi ha respinto formalmente le accuse spiegando che i rilievi radar erano riconducibili a stormi di uccelli migratori in alta quota. Tuttavia, l'11 dicembre l'aeronautica militare del Bangladesh ha abbattuto un oggetto non identificato a 22.000 piedi di quota lungo la frontiera di 4.096 chilometri, aumentando lo stato di allerta. Parallelamente, l'India ha continuato la sua proiezione globale con la visita di Stato del premier Narendra Modi in Canada dall'11 al 12 dicembre, conclusasi con la firma dell'accordo di partnership CEPA e di un intesa strategica sulla sicurezza della difesa.",
+      "location": {
+        "name": "Dhaka",
+        "country": "Bangladesh",
+        "lat": 23.8103,
+        "lng": 90.4125
+      },
+      "context_box": {
+        "historical_background": "Dalla caduta dell'esecutivo Sheikh Hasina nel 2024 e la successiva installazione del governo provvisorio a Dhaka, la relazione storica tra India e Bangladesh è entrata in una fase di forte sospetto reciproco. La militarizzazione del lungo confine terrestre e la mancanza di protocolli chiari di comunicazione aerea aumentano il rischio di incidenti difensivi sgraditi.",
+        "political_alignments": "Il governo del Bangladesh difende con fermezza l'integrità territoriale nazionale paventando ingerenze e operazioni d'intelligence indiane. L'India intende mantenere la sicurezza lungo i suoi confini orientali mentre rafforza le alleanze economiche e tecnologiche con l'Occidente, come evidenziato dal riavvicinamento al Canada del premier Mark Carney.",
+        "key_figures": [
+          {
+            "name": "Narendra Modi",
+            "role": "Primo Ministro dell'India",
+            "profile": "Leader indiano impegnato nel consolidamento delle relazioni economiche transatlantiche pur affrontando le complesse frizioni geopolitiche nel vicinato asiatico."
+          },
+          {
+            "name": "Mark Carney",
+            "role": "Primo Ministro del Canada",
+            "profile": "Capo del governo canadese che ha rilanciato la partnership strategica con l'India dopo anni di freddezza diplomatica."
+          }
+        ],
+        "acronyms": [
+          {
+            "term": "CEPA",
+            "meaning": "Comprehensive Economic Partnership Agreement (Accordo di Partnership Economica Globale)."
+          },
+          {
+            "term": "BAF",
+            "meaning": "Bangladesh Air Force (Aeronautica Militare del Bangladesh)."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Asia Times",
+          "title": "Birds or drones? Dangerous politics on the India-Bangladesh border",
+          "url": "https://asiatimes.com/2026/12/india-bangladesh-border-drone-tensions/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Prime Minister of Canada Office",
+          "title": "Joint statement by Prime Minister Carney and Prime Minister Modi: Transforming Canada-India relations",
+          "url": "https://pm.gc.ca/en/news/news-releases/2026/12/13/joint-statement-canada-india-relations/",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "Global Affairs Canada",
+          "title": "Minister Anand meets with India's Minister of External Affairs Jaishankar",
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-anand-meets-with-indias-minister-of-external-affairs.html",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "scandalo-nvidia-g20-miami",
+      "region": "Americhe",
+      "title": "Sicurezza Tecnologica: audizioni parlamentari sul caso Nvidia e trattative commerciali verso il G20",
+      "executive_summary": "Nel corso della settimana, il Congresso degli Stati Uniti ha reso pubbliche le trascrizioni delle deposizioni del CEO di Nvidia, Jensen Huang, rilasciate sotto giuramento davanti alle commissioni per gli Affari Esteri e la Competizione con il Partito Comunista Cinese. I parlamentari hanno espresso forte preoccupazione per la vulnerabilità delle catene commerciali rispetto al contrabbando di chip per l'intelligenza artificiale verso la Cina e ai rischi di spionaggio industriale. La vicenda si colloca alla vigilia del Vertice dei Leader del G20 di Miami (14-15 dicembre), durante il quale il Segretario al Tesoro USA Scott Bessent e il Vice Premier cinese He Lifeng terranno colloqui bilaterali per prorogare la tregua tariffaria prevista dall'Accordo di Busan.",
+      "location": {
+        "name": "Washington D.C.",
+        "country": "Stati Uniti",
+        "lat": 38.9072,
+        "lng": -77.0369
+      },
+      "context_box": {
+        "historical_background": "La contesa sul controllo dell'export tecnologico ad alte prestazioni è divenuta il fulcro della rivalità strategica tra Washington e Pechino. Nonostante le intese di massima concordate nel 2025 per frenare le tariffe punitive (Accordo di Busan), la penetrazione non autorizzata di componenti avanzati nei centri di calcolo cinesi ha riacceso il pressing politico del Congresso.",
+        "political_alignments": "Negli Stati Uniti sussiste una solida convergenza bipartisan a favore di riforme legislative più severe per bloccare il trasferimento di tecnologie critiche a rivali geopolitici. La Cina contesta le restrizioni unilaterali americane definendole una violazione delle regole del libero commercio, chiedendo garanzie in vista dei colloqui del G20.",
+        "key_figures": [
+          {
+            "name": "Jensen Huang",
+            "role": "CEO di Nvidia",
+            "profile": "Imprenditore di riferimento nel settore dei semiconduttori, sottoposto al vaglio delle commissioni di controllo di Washington riguardo all'applicazione dei limiti d'esportazione dei chip AI."
+          },
+          {
+            "name": "Brian Mast",
+            "role": "Presidente della Commissione Affari Esteri della Camera USA",
+            "profile": "Deputato repubblicano capofila delle indagini parlamentari per il rafforzamento della sicurezza nazionale in ambito tecnologico."
+          }
+        ],
+        "acronyms": [
+          {
+            "term": "G20",
+            "meaning": "Group of Twenty (Gruppo dei 20 economie principali)."
+          },
+          {
+            "term": "CCP",
+            "meaning": "Chinese Communist Party (Partito Comunista Cinese)."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "U.S. House Foreign Affairs Committee",
+          "title": "Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Interview",
+          "url": "https://foreignaffairs.house.gov/press-release/chairmen-mast-moolenaar-jensen-huang-transcript/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "The Nation",
+          "title": "The Messy Geopolitics of the Jensen Huang Scandal",
+          "url": "https://www.thenation.com/article/world/jensen-huang-nvidia-china-geopolitics/",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "Steptoe Geopolitical Brief",
+          "title": "Analysts' Brief: G20 Summit in Miami and Tech Restrictions Negotiations",
+          "url": "https://www.steptoe.com/en/news-publications/g20-summit-miami-analysts-brief-2026.html",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "consultazioni-sicurezza-cina-russia-ue-gcc",
+      "region": "Europa",
+      "title": "Equilibri Eurasiatici: consultazioni Cina-Russia e il 30° Consiglio Ministeriale UE-GCC a Bruxelles",
+      "executive_summary": "La diplomazia euro-asiatica è stata segnata da importanti incontri istituzionali tra l'8 e il 13 dicembre 2026. Il 8 dicembre, Wang Yi e Sergei Shoigu hanno copresieduto a Pechino il 21° turno delle Consultazioni Strategiche di Sicurezza Cina-Russia, riaffermando il coordinamento militare e il sostegno al multipolarismo globale. A seguire, il 10 e 11 dicembre, inviati del Dipartimento della Guerra USA si sono incontrati con ufficiali dell'Esercito Popolare di Liberazione a Pechino per mantenere attivi i canali di gestione del rischio militare. Infine, il 13 dicembre si è svolto a Bruxelles il 30° Consiglio Ministeriale tra Unione Europea e Consiglio di Cooperazione del Golfo (GCC), presieduto dall'Alto Rappresentante UE Kaja Kallas per concordare strategie comuni sulla sicurezza marittima e la stabilità regionale.",
+      "location": {
+        "name": "Bruxelles",
+        "country": "Belgio",
+        "lat": 50.8503,
+        "lng": 4.3517
+      },
+      "context_box": {
+        "historical_background": "Le consultazioni di sicurezza Pechino-Mosca poggiano sul Trattato di Buon Vicinato del 2001 e costituiscono la colonna portante dell'asse eurasiatico per bilanciare l'influenza della NATO. Sul fronte europeo, l'Unione Europea ha progressivamente accresciuto la cooperazione con i Paesi del Golfo per fronteggiare le criticità lungo le rotte commerciali marittime del Mar Rosso e dell'Oceano Indiano.",
+        "political_alignments": "Mosca e Pechino perseguono la formalizzazione di un blocco strategico multipolare, pur mantenendo interlocuzioni tattiche di de-escalation con gli Stati Uniti. L'Unione Europea intende affermare la propria autonomia strategica e garantire la sicurezza delle forniture energetiche attraverso un partenariato strutturato con gli Stati del Golfo.",
+        "key_figures": [
+          {
+            "name": "Wang Yi",
+            "role": "Direttore dell'Ufficio della Commissione Centrale Esteri della Cina",
+            "profile": "Vertice della diplomazia di Pechino, architetto delle relazioni di sicurezza bilaterali con Mosca e negoziatore primario nei dossier internazionali."
+          },
+          {
+            "name": "Kaja Kallas",
+            "role": "Alto Rappresentante dell'UE per gli Affari Esteri e la Politica di Sicurezza",
+            "profile": "Guida della diplomazia europea impegnata nel rafforzare il ruolo strategico dell'Unione nelle crisi mediorientali ed eurasiatiche."
+          }
+        ],
+        "acronyms": [
+          {
+            "term": "GCC",
+            "meaning": "Gulf Cooperation Council (Consiglio di Cooperazione del Golfo)."
+          },
+          {
+            "term": "UE",
+            "meaning": "Unione Europea."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Ministry of Foreign Affairs of China",
+          "title": "China and Russia Hold 21st Strategic Security Consultation in Beijing",
+          "url": "https://www.fmprc.gov.cn/mfa_eng/zxxx_662805/202612/t20261208_11489012.html",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "U.S. Department of War",
+          "title": "Readout of December 2026 U.S.-China Defense Policy Coordination Talks",
+          "url": "https://www.war.gov/News/Releases/Release/Article/3998120/readout-us-china-defense-talks/",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "European Council / Consilium",
+          "title": "30th EU-Gulf Cooperation Council joint council and ministerial meeting",
+          "url": "https://www.consilium.europa.eu/en/meetings/international-ministerial-meetings/2026/12/13/",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "sources_audit": {
+    "summary": "Il riassunto settimanale (07/12/2026 – 13/12/2026) raccoglie ed esamina fonti primarie governative e diplomatiche (Ministero degli Esteri Cinese, Dipartimento della Guerra USA, Ufficio del Primo Ministro Canadese, Consiglio dell'UE, Congresso USA) e quotidiani o pubblicazioni d'analisi internazionali (Reuters, Asia Times, Just Security, The Nation). La convergenza dei dati garantisce imparzialità, completezza e la puntuale tracciabilità dei fatti narrati.",
+    "score": 9,
+    "score_rationale": "Il punteggio di 9/10 è motivato dall'elevata presenza di comunicati governativi trasparenti, atti d'archivio ufficiali e deposizioni registrate sotto giuramento, combinati con la verifica incrociata effettuata da agenzie di stampa indipendenti di primo piano. Il bilanciamento delle fonti copre sia la prospettiva occidentale sia quelle asiatica e mediorientale.",
+    "source_breakdown": [
+      {
+        "name": "U.S. House Foreign Affairs Committee",
+        "type": "Fonte istituzionale",
+        "reliability_note": "Trascrizioni ufficiali di audizioni parlamentari e deposizioni congressuali sotto giuramento."
+      },
+      {
+        "name": "Ministry of Foreign Affairs of China",
+        "type": "Fonte istituzionale",
+        "reliability_note": "Canale governativo ufficiale; riflette le posizioni e le dichiarazioni dello Stato cinese."
+      },
+      {
+        "name": "Asia Times",
+        "type": "Quotidiano internazionale",
+        "reliability_note": "Testata giornalistica indipendente specializzata nelle dinamiche difensive ed economiche dell'Asia."
+      },
+      {
+        "name": "Reuters / Just Security",
+        "type": "Agenzia di stampa / Portale di analisi giuridico-militare",
+        "reliability_note": "Massimi standard di rigore fattuale e indipendenza editoriale."
+      },
+      {
+        "name": "Consilium Europa",
+        "type": "Fonte istituzionale",
+        "reliability_note": "Documentazione ed esiti dei vertici ministeriali dell'Unione Europea."
+      }
+    ]
+  }
+}
