@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-14",
+  "confirmed_date_banner": "Data confermata: 14/12/2026. Solo notizie 13/12/2026 – 14/12/2026.",
+  "edition_summary": "La giornata del 14 dicembre 2026 vede al centro dell'attenzione globale l'apertura del 21° Vertice del G20 a Miami con delicati colloqui diplomatici e tecnologici, mentre dall'Asia giungono notizie di drammatiche emergenze civili e industriali in Cina e India.",
+  "generated_at": "2026-12-14T06:21:25+01:00",
+  "model": "gemini-3.5-flash",
+  "events": [
+    {
+      "id": "meloni-giorgetti-g20-miami",
+      "category": "italia",
+      "title": "Meloni e Giorgetti giungono a Miami per l'avvio del 21° Vertice del G20",
+      "summary": "La presidente del Consiglio Giorgia Meloni e il ministro dell'Economia Giancarlo Giorgetti sono giunti a Miami per prendere parte al vertice dei Capi di Stato e di Governo del G20 [1]. La delegazione italiana punta a promuovere il dialogo economico globale e a consolidare incontri bilaterali strategici con i partner internazionali [2].",
+      "published_window": "Ultime 24h (14/12/2026 mattina)",
+      "location": {
+        "name": "Miami",
+        "country": "Stati Uniti",
+        "lat": 25.7617,
+        "lng": -80.1918
+      },
+      "context_box": {
+        "place_context": "La metropoli della Florida ospita i leader globali del G20 per discutere di stabilità economica e transizione energetica.",
+        "key_figures": [
+          {
+            "name": "Giorgia Meloni",
+            "role": "Presidente del Consiglio dei Ministri della Repubblica Italiana",
+            "brief_bio": "Capo del governo italiano in carica da ottobre 2022, guida la delegazione nazionale ai vertici internazionali."
+          },
+          {
+            "name": "Giancarlo Giorgetti",
+            "role": "Ministro dell'Economia e delle Finanze",
+            "brief_bio": "Esponente di spicco della Lega, supervisiona le politiche di bilancio e finanziarie dell'Italia."
+          }
+        ],
+        "politics_and_bias": "La partecipazione italiana mira a mantenere una posizione di equilibrio nella cooperazione economica euro-atlantica e globale.",
+        "acronyms": [
+          {
+            "term": "G20",
+            "meaning": "Gruppo dei Venti, forum internazionale che riunisce le principali economie sviluppate ed emergenti."
+          }
+        ],
+        "background": "Il summit si tiene annualmente per coordinare le politiche macroeconomiche globali ed affrontare sfide finanziarie e geopolitiche comuni."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "La Gazzetta del Mezzogiorno / ANSA",
+          "title": "Meloni arrivata a Miami con Giorgetti per il G20",
+          "url": "https://www.lagazzettadelmezzogiorno.it/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Adnkronos",
+          "title": "G20, Trump padrone di casa al vertice di Miami: arriva Meloni, oggi al via i lavori",
+          "url": "https://www.adnkronos.com/",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "sciopero-aerei-italia-14-dicembre",
+      "category": "italia",
+      "title": "Sciopero del trasporto aereo in Italia: disagi nei principali scali",
+      "summary": "Nella giornata del 14 dicembre 2026 è in corso uno sciopero nazionale di 24 ore che coinvolge l'assistenza a terra e i servizi di sicurezza aeroportuali [1]. L'astensione dal lavoro sta provocando ritardi e cancellazioni di voli nei principali aeroporti italiani a ridosso dei viaggi natalizi [2].",
+      "published_window": "Ultime 24h (14/12/2026)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "context_box": {
+        "place_context": "La capitale italiana e gli hub nazionali di Fiumicino e Milano registrano forti disagi operativi a causa delle proteste dei lavoratori del settore.",
+        "key_figures": [
+          {
+            "name": "Rappresentanze Sindacali",
+            "role": "Organizzazioni di categoria del trasporto aereo",
+            "brief_bio": "Sindacati promotori dell'astensione dal lavoro per la tutela dei diritti contrattuali e salariali dei lavoratori comparto terra."
+          }
+        ],
+        "politics_and_bias": "Vertenza contrattuale tra organizzazioni sindacali e società di gestione dei servizi di terra aeroportuali.",
+        "acronyms": [
+          {
+            "term": "ENAV",
+            "meaning": "Società nazionale per l'assistenza al volo in Italia."
+          }
+        ],
+        "background": "Le agitazioni sindacali nel settore aereo aumentano di frequenza nei periodi pre-festivi per evidenziare le criticità del rinnovo dei contratti collettivi."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "QuiFinanza",
+          "title": "Sciopero aerei 14 dicembre 2026, confermato stop di 24 ore: gli aeroporti coinvolti",
+          "url": "https://quifinanza.it/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Radio Più / ANSA",
+          "title": "Giornale Radio 14 Dicembre 2026 - Notizie in breve",
+          "url": "https://www.radiopiu.net/",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "g20-miami-apertura-bilaterali-ue-cina",
+      "category": "esteri",
+      "title": "Al via il G20 a Miami: vertici UE incontrano Xi Jinping sulla pace",
+      "summary": "Si aprono ufficialmente i lavori del 21° Vertice del G20 a Miami guidato dagli Stati Uniti [1]. A margine dell'apertura, i presidenti europei António Costa e Ursula von der Leyen hanno avuto un colloquio bilaterale con il presidente cinese Xi Jinping per sollecitare il sostegno a un percorso di pace credibile in Ucraina [2].",
+      "published_window": "Ultime 24h (14/12/2026 mattina)",
+      "location": {
+        "name": "Doral",
+        "country": "Stati Uniti",
+        "lat": 25.8143,
+        "lng": -80.3628
+      },
+      "context_box": {
+        "place_context": "La località di Doral nella contea di Miami-Dade accoglie i leader mondiali per i lavori del summit a rilevanza economico-diplomatica.",
+        "key_figures": [
+          {
+            "name": "António Costa",
+            "role": "Presidente del Consiglio Europeo",
+            "brief_bio": "Politico portoghese ed ex primo ministro, incaricato di rappresentare l'Unione Europea ai vertici internazionali."
+          },
+          {
+            "name": "Xi Jinping",
+            "role": "Presidente della Repubblica Popolare Cinese",
+            "brief_bio": "Leader supremo della Cina dal 2013, figura centrale nelle dinamiche geopolitiche ed economiche mondiali."
+          }
+        ],
+        "politics_and_bias": "L'UE cerca un ruolo attivo nella diplomazia per il conflitto russo-ucraino dialogando direttamente con Pechino.",
+        "acronyms": [
+          {
+            "term": "UE",
+            "meaning": "Unione Europea, organizzazione sovranazionale di 27 Stati membri."
+          }
+        ],
+        "background": "Il vertice G20 raccoglie i paesi che rappresentano l'80% del PIL mondiale per concordare risposte alle grandi crisi economiche e geopolitiche."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Diario del Web / ANSA",
+          "title": "Guerra Ucraina-Russia, le notizie in diretta | Al G20 si discute senza Zelensky",
+          "url": "https://www.diariodelweb.it/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Consilium Europa",
+          "title": "Joint read-out from President António Costa and President Ursula von der Leyen following their meeting with President Xi Jinping",
+          "url": "https://www.consilium.europa.eu/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "terremoto-gansu-cina-vittime",
+      "category": "esteri",
+      "title": "Violento terremoto nel nord-ovest della Cina: almeno 39 vittime accertate",
+      "summary": "Nelle prime ore del 14 dicembre 2026 un sisma di magnitudo 5.8 ha devastato la provincia cinese del Gansu e la regione limitrofa del Ningxia [1]. I soccorritori lavorano in condizioni estreme con temperature sotto zero per estrarre circa 40 dispersi rimasti sepolti dai crolli degli edifici [2].",
+      "published_window": "Ultime 24h (14/12/2026 mattina)",
+      "location": {
+        "name": "Huining",
+        "country": "Cina",
+        "lat": 35.6875,
+        "lng": 105.0506
+      },
+      "context_box": {
+        "place_context": "La contea rurale di Huining nella prefettura di Baiyin si trova in una zona montuosa vulnerabile ad attività sismiche.",
+        "key_figures": [
+          {
+            "name": "Xi Jinping",
+            "role": "Presidente della Cina",
+            "brief_bio": "Ha disposto la mobilitazione immediata delle risorse nazionali di soccorso per assistere le popolazioni colpite dal terremoto."
+          }
+        ],
+        "politics_and_bias": "Le autorità statali cinesi stanno coordinando la risposta di emergenza e i soccorsi militari senza ostacoli politici interni.",
+        "acronyms": [
+          {
+            "term": "USGS",
+            "meaning": "United States Geological Survey, l'istituto geologico degli Stati Uniti che monitora i terremoti a livello globale."
+          }
+        ],
+        "background": "Il nord-ovest della Cina è storicamente esposto a terremoti dovuti alla compressione della placca indiana contro quella euroasiatica."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Il Post / ANSA",
+          "title": "Un terremoto nel nord-ovest della Cina ha causato più di 30 morti",
+          "url": "https://www.ilpost.it/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Al Jazeera / Reuters",
+          "title": "Earthquake in northwest China kills at least 39",
+          "url": "https://www.aljazeera.com/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "esplosione-miniera-carbone-india-chinakuri",
+      "category": "sotto_riportata",
+      "title": "Esplosione in una miniera di carbone in India: 2 morti e 48 minatori intrappolati",
+      "summary": "Un'improvvisa deflagrazione causata da un accumulo di gas metano si è verificata nella miniera di carbone di Chinakuri, nello stato del Bengala Occidentale [1]. Almeno due lavoratori hanno perso la vita e quarantotto minatori risultano intrappolati nel sottosuolo a causa del danneggiamento dei condotti di ventilazione [2].",
+      "published_window": "Ultime 24h (14/12/2026 mattina)",
+      "location": {
+        "name": "Asansol",
+        "country": "India",
+        "lat": 23.6833,
+        "lng": 86.9833
+      },
+      "context_box": {
+        "place_context": "La zona industriale di Asansol è una delle principali aree di estrazione del carbone nell'India orientale.",
+        "key_figures": [
+          {
+            "name": "Ajay Poddar",
+            "role": "Ministro statale del Bengala Occidentale",
+            "brief_bio": "Rappresentante governativo locale presente sul luogo del disastro per supervisionare le operazioni di soccorso."
+          }
+        ],
+        "politics_and_bias": "L'incidente riaccende il dibattito sugli standard di sicurezza nelle strutture minerarie pubbliche indiane.",
+        "acronyms": [
+          {
+            "term": "ECL",
+            "meaning": "Eastern Coalfields Limited, azienda statale indiana proprietaria e operatrice della miniera."
+          }
+        ],
+        "background": "Le estrazioni sotterranee di carbone comportano elevati rischi per la sicurezza legati alle fughe accidentali di metano e ai crolli delle strutture."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Gazzetta di Parma / ANSA",
+          "title": "Esplosione in una miniera di carbone in India, due morti",
+          "url": "https://www.gazzettadiparma.it/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "The Hindu",
+          "title": "Two dead, several trapped after explosion in a coal mine at Asansol",
+          "url": "https://www.thehindu.com/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "albanese-g20-cyberattacchi-intelligenza-artificiale",
+      "category": "sotto_riportata",
+      "title": "Allarme cyberattacchi in Australia: Albanese sollecita le Big Tech al G20",
+      "summary": "A margine del vertice G20 a Miami, il Primo Ministro australiano Anthony Albanese ha tenuto incontri con i CEO di OpenAI, Anthropic e Google [1]. Albanese ha invocato la supervisione umana e un'azione congiunta per contenere la grave ondata di cyberattacchi automatizzati che sta colpendo aziende e istituzioni australiane [2].",
+      "published_window": "Ultime 24h (14/12/2026)",
+      "location": {
+        "name": "Canberra",
+        "country": "Australia",
+        "lat": -35.2809,
+        "lng": 149.13
+      },
+      "context_box": {
+        "place_context": "La capitale amministrativa australiana ha registrato intrusioni informatiche a catena verso dipartimenti pubblici e banche nazionali.",
+        "key_figures": [
+          {
+            "name": "Anthony Albanese",
+            "role": "Primo Ministro dell'Australia",
+            "brief_bio": "Leader del Partito Laborista e capo del governo australiano dal maggio 2022."
+          },
+          {
+            "name": "Dario Amodei",
+            "role": "CEO di Anthropic",
+            "brief_bio": "Dirigente d'azienda e co-fondatore di una delle principali società sviluppatrici di modelli di intelligenza artificiale."
+          }
+        ],
+        "politics_and_bias": "Il governo australiano intende introdurre norme di sicurezza sull'IA nel 2027 spingendo le aziende tech a collaborare attivamente.",
+        "acronyms": [
+          {
+            "term": "IA / AI",
+            "meaning": "Intelligenza Artificiale, tecnologie per l'automazione ed elaborazione complessa dei dati."
+          }
+        ],
+        "background": "Negli ultimi giorni numerose aziende retail, banche e agenzie di governo in Australia hanno subito attacchi informatici su vasta scala guidati da sistemi automatizzati."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Al Jazeera / Reuters",
+          "title": "Australia's Albanese calls for human oversight as AI cyberattacks escalate",
+          "url": "https://www.aljazeera.com/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "The Tech News / The Guardian",
+          "title": "Albanese Presses AI CEOs at Miami G20 Over Escalating Cyberattacks",
+          "url": "https://thetechnews.com/",
+          "language": "en"
+        }
+      ]
+    }
+  ]
+}
