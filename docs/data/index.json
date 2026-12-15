@@ -1,8 +1,14 @@
 {
-  "updated_at": "2026-12-14T06:21:25+01:00",
-  "latest_daily": "2026-12-14",
+  "updated_at": "2026-12-15T06:22:04+01:00",
+  "latest_daily": "2026-12-15",
   "latest_weekly": "2026-12-13",
   "daily": [
+    {
+      "date": "2026-12-15",
+      "path": "data/daily/2026-12-15.json",
+      "summary": "La rassegna del 15 dicembre 2026 è caratterizzata dalle accese tensioni diplomatiche e dai grandi accordi commerciali del vertice G20 in Florida, da rilevanti passaggi istituzionali e diplomatici in Italia e da una drammatica emergenza industriale nell'Asia meridionale.",
+      "count": 6
+    },
     {
       "date": "2026-12-14",
       "path": "data/daily/2026-12-14.json",

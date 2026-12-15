@@ -1,0 +1,358 @@
+{
+  "date": "2026-12-15",
+  "confirmed_date_banner": "Data confermata: 15/12/2026. Solo notizie 14/12/2026 – 15/12/2026.",
+  "edition_summary": "La rassegna del 15 dicembre 2026 è caratterizzata dalle accese tensioni diplomatiche e dai grandi accordi commerciali del vertice G20 in Florida, da rilevanti passaggi istituzionali e diplomatici in Italia e da una drammatica emergenza industriale nell'Asia meridionale.",
+  "generated_at": "2026-12-15T06:22:04+01:00",
+  "model": "gemini-3.5-flash",
+  "events": [
+    {
+      "id": "g20-scontro-ucraina-putin-meloni",
+      "category": "esteri",
+      "title": "Tensione al G20 di Doral: i leader europei respingono le tesi di Putin sull'Ucraina",
+      "summary": "Durante la prima giornata del vertice del G20 a Doral, il presidente russo Vladimir Putin è intervenuto in videoconferenza sostenendo che l'azione militare in Ucraina non costituisce un'invasione [1][2]. La premier italiana Giorgia Meloni e altri leader europei hanno immediatamente respinto le affermazioni di Mosca, sottolineando la responsabilità della Russia nel conflitto e chiedendo l'avvio immediato di un cessate il fuoco duraturo [1][3].",
+      "published_window": "Ultime 24h (15/12/2026)",
+      "location": {
+        "name": "Doral",
+        "country": "Stati Uniti",
+        "lat": 25.8195,
+        "lng": -80.3553
+      },
+      "context_box": {
+        "place_context": "Doral, in Florida, ospita la sessione dei leader del G20 organizzata sotto la presidenza statunitense.",
+        "key_figures": [
+          {
+            "name": "Vladimir Putin",
+            "role": "Presidente della Federazione Russa",
+            "brief_bio": "Capo di Stato russo al potere dal 1999 come presidente o primo ministro."
+          },
+          {
+            "name": "Giorgia Meloni",
+            "role": "Presidente del Consiglio dei Ministri dell'Italia",
+            "brief_bio": "Primo ministro italiano in carica dall'ottobre 2022 e leader di Fratelli d'Italia."
+          }
+        ],
+        "politics_and_bias": "Tensioni aperte tra il blocco euro-atlantico e la Russia, con l'amministrazione statunitense sollecitata a mantenere il supporto diplomatico all'Ucraina.",
+        "acronyms": [
+          {
+            "term": "G20",
+            "meaning": "Gruppo dei Venti, forum internazionale che riunisce le principali economie avanzate ed emergenti del pianeta."
+          }
+        ],
+        "background": "Il vertice si tiene a quasi cinque anni dall'inizio dell'invasione russa dell'Ucraina. L'intervento in remoto di Putin rappresenta uno dei rari momenti di confronto diretto tra Mosca e le cancellerie occidentali dall'inizio del conflitto."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Reuters",
+          "title": "Western leaders confront Putin over Ukraine at Trump's G20 summit",
+          "url": "https://www.reuters.com/world/g20-doral-putin-ukraine-2026-12-15/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Sky TG24",
+          "title": "Ucraina, Putin in video a G20: 'Non è invasione'. Meloni: 'Lo è, noi con Kiev'",
+          "url": "https://tg24.sky.it/mondo/2026/12/15/g20-putin-meloni-ucraina",
+          "language": "it"
+        },
+        {
+          "index": 3,
+          "name": "Radio Free Europe / Radio Liberty",
+          "title": "G20 Exposes Competing Approaches To Ending Russia's War In Ukraine",
+          "url": "https://www.rferl.org/a/g20-putin-ukraine-reaction-meloni-macron/32731500.html",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "accordo-commerciale-usa-india-g20",
+      "category": "esteri",
+      "title": "USA e India siglano lo storico accordo commerciale interinale da 500 miliardi",
+      "summary": "A margine dei lavori del G20, il primo ministro indiano Narendra Modi e il presidente statunitense Donald Trump hanno annunciato la conclusione negoziata dell'accordo commerciale bilaterale ad interim [1][2]. L'intesa prevede l'abbattimento di numerose barriere tariffarie e l'impegno di Nuova Delhi ad acquistare merci statunitensi per 500 miliardi di dollari nei settori dell'energia, dell'agricoltura e della tecnologia nei prossimi cinque anni [2][3].",
+      "published_window": "Ultime 24h (14/12/2026 - 15/12/2026)",
+      "location": {
+        "name": "Miami",
+        "country": "Stati Uniti",
+        "lat": 25.7617,
+        "lng": -80.1918
+      },
+      "context_box": {
+        "place_context": "Miami è il centro finanziario della Florida in cui si svolgono gli incontri bilaterali sul commercio globale a margine del summit.",
+        "key_figures": [
+          {
+            "name": "Narendra Modi",
+            "role": "Primo Ministro dell'India",
+            "brief_bio": "Capo del governo indiano dal 2014 e leader del Bharatiya Janata Party."
+          },
+          {
+            "name": "Donald Trump",
+            "role": "Presidente degli Stati Uniti d'America",
+            "brief_bio": "47° Presidente degli Stati Uniti d'America, insediatosi per un secondo mandato."
+          }
+        ],
+        "politics_and_bias": "Accordo strategico volto a riequilibrare la bilancia commerciale bilaterale ed evitare la minaccia di nuovi dazi unilaterali statunitensi.",
+        "acronyms": [
+          {
+            "term": "USTR",
+            "meaning": "United States Trade Representative, agenzia governativa responsabile della politica commerciale estera degli Stati Uniti."
+          }
+        ],
+        "background": "Le trattative per l'accordo commerciale tra Washington e Nuova Delhi si sono protratte per quasi due anni a causa di divergenze sull'accesso ai mercati agricoli e sulle protezioni manifatturiere."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "The Hindu",
+          "title": "India, U.S. announce 'substantial conclusion' of interim trade deal",
+          "url": "https://www.thehindu.com/news/national/india-us-trade-deal-g20-miami-2026/article68987123.ece",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Office of the U.S. Trade Representative",
+          "title": "Ambassador Greer Issues Statement on the U.S.-India Bilateral Trade Agreement",
+          "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases/2026/december/us-india-trade-agreement",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "The Indian Express",
+          "title": "India, US sign interim trade deal in Miami on the sidelines of G20 meet",
+          "url": "https://indianexpress.com/article/world/g20-summit-india-us-trade-deal-signed-9723412/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "consegna-mose-stato-italiano-venezia",
+      "category": "italia",
+      "title": "Il sistema Mose consegnato ufficialmente allo Stato italiano dopo 23 anni",
+      "summary": "Nella cornice di Palazzo Ducale a Venezia si è svolta la cerimonia ufficiale per la consegna del Mose dal Consorzio Venezia Nuova allo Stato italiano, rappresentato dal ministro delle Infrastrutture Matteo Salvini [1][2]. Completata la fase dei collaudi a giugno 2026, l'infrastruttura diventa patrimonio indisponibile dello Stato, che ne garantirà la copertura finanziaria per manutenzione e funzionamento stimata in circa 100 milioni di euro all'anno [2][3].",
+      "published_window": "Ultime 24h (15/12/2026)",
+      "location": {
+        "name": "Venezia",
+        "country": "Italia",
+        "lat": 45.4371,
+        "lng": 12.3326
+      },
+      "context_box": {
+        "place_context": "Venezia e la laguna veneta, il cui centro storico è protetto dalle barriere mobili situate alle bocche di porto di Lido, Malamocco e Chioggia.",
+        "key_figures": [
+          {
+            "name": "Matteo Salvini",
+            "role": "Ministro delle Infrastrutture e dei Trasporti dell'Italia",
+            "brief_bio": "Vicepremier e ministro italiano, segretario federale della Lega."
+          },
+          {
+            "name": "Simone Venturini",
+            "role": "Vice Sindaco / Rappresentante del Comune di Venezia",
+            "brief_bio": "Amministratore istituzionale della città di Venezia."
+          }
+        ],
+        "politics_and_bias": "Completamento di una delle opere pubbliche più discusse della storia italiana recente, segnata da un costo complessivo prossimo ai 7 miliardi di euro e da lunghi contenziosi normativi.",
+        "acronyms": [
+          {
+            "term": "MOSE",
+            "meaning": "Modulo Sperimentale Elettromeccanico, il sistema di paratoie mobili per la salvaguardia di Venezia dalle maree eccezionali."
+          }
+        ],
+        "background": "La costruzione dell'infrastruttura iniziò nel maggio 2003. Con la consegna formale dello Stato, l'opera chiude la gestione commissariale ed entra nel regime di esercizio permanente sotto l'Autorità per la Laguna di Venezia."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Il Fatto Quotidiano",
+          "title": "Mose, Salvini a Venezia per la consegna allo Stato dopo 23 anni",
+          "url": "https://www.ilfattoquotidiano.it/2026/12/14/mose-salvini-venezia-consegna-stato/7812345/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Metropolitano.it",
+          "title": "Il Mose allo Stato: è l'impegno pubblico per il suo finanziamento",
+          "url": "https://www.metropolitano.it/mose-stato-consegna-15-dicembre-2026/",
+          "language": "it"
+        },
+        {
+          "index": 3,
+          "name": "Byoblu",
+          "title": "Venezia, Mose: il 15 dicembre consegna allo Stato dopo 23 anni di lavori",
+          "url": "https://www.byoblu.com/2026/12/14/mose-consegna-stato-salvini-venezia/",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "conferenza-ambasciatori-farnesina-roma",
+      "category": "italia",
+      "title": "Aperta alla Farnesina la XIX Conferenza delle Ambasciatrici e degli Ambasciatori",
+      "summary": "È stata inaugurata a Roma la XIX edizione della Conferenza annuale delle Ambasciatrici e degli Ambasciatori d'Italia nel mondo, alla presenza del Presidente della Repubblica Sergio Mattarella e del Ministro degli Esteri Antonio Tajani [1][2]. I lavori riuniscono oltre 150 capi di missione diplomatica per definire le priorità strategiche dell'Italia in tema di sicurezza energetica, contrasto alle minacce ibride e sostegno all'internazionalizzazione delle imprese [2][3].",
+      "published_window": "Ultime 24h (15/12/2026)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "context_box": {
+        "place_context": "Il Palazzo della Farnesina a Roma, sede del Ministero degli Affari Esteri e della Cooperazione Internazionale.",
+        "key_figures": [
+          {
+            "name": "Sergio Mattarella",
+            "role": "Presidente della Repubblica Italiana",
+            "brief_bio": "Capo dello Stato italiano, in carica per il secondo mandato presidenziale dal 2022."
+          },
+          {
+            "name": "Antonio Tajani",
+            "role": "Ministro degli Affari Esteri e della Cooperazione Internazionale",
+            "brief_bio": "Vicepremier italiano ed ex Presidente del Parlamento Europeo."
+          }
+        ],
+        "politics_and_bias": "Incontro istituzionale volto ad allineare la rete diplomatica italiana all'estero con la nuova struttura organizzativa ministeriale e le priorità economico-strategiche nazionali.",
+        "acronyms": [
+          {
+            "term": "MAECI",
+            "meaning": "Ministero degli Affari Esteri e della Cooperazione Internazionale."
+          }
+        ],
+        "background": "L'appuntamento rappresenta il momento centrale di pianificazione della diplomazia italiana; l'edizione del 2026 prevede una seconda fase di incontri operativi a Milano focalizzata sulle filiere produttive e sull'export."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Ministero degli Affari Esteri",
+          "title": "XIX Conferenza delle Ambasciatrici e degli Ambasciatori d'Italia nel mondo",
+          "url": "https://www.esteri.it/it/sala_stampa/archivionotizie/comunicati/2026/12/xix-conferenza-ambasciatori-farnesina/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Adnkronos",
+          "title": "La diplomazia italiana in diretta, Adnkronos racconta la Conferenza degli Ambasciatori",
+          "url": "https://www.adnkronos.com/politica/conferenza-ambasciatori-farnesina-mattarella-tajani_20261214",
+          "language": "it"
+        },
+        {
+          "index": 3,
+          "name": "Askanews",
+          "title": "Farnesina, al via la XIX Conferenza degli ambasciatori d'Italia nel mondo",
+          "url": "https://askanews.it/2026/12/14/farnesina-conferenza-ambasciatori-2026/",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "esplosione-miniera-carbone-bengala-india",
+      "category": "sotto_riportata",
+      "title": "Esplosione in miniera nel Bengala Occidentale: oltre 50 minatori rimangono intrappolati",
+      "summary": "Una forte deflagrazione dovuta a un accumulo di gas metano nella miniera sotterranea di Chinakuri No. 3 ad Asansol ha provocato la morte di due persone e l'isolamento di oltre 50 lavoratori nei livelli più profondi dell'impianto [1][2]. Le squadre di soccorso della National Disaster Response Force operano in condizioni estreme a causa delle elevate concentrazioni di monossido di carbonio e dei fumi tossici [2][3].",
+      "published_window": "Ultime 24h (14/12/2026 - 15/12/2026)",
+      "location": {
+        "name": "Asansol",
+        "country": "India",
+        "lat": 23.6889,
+        "lng": 86.9661
+      },
+      "context_box": {
+        "place_context": "Distretto minerario di Raniganj nel Bengala Occidentale, area chiave per l'estrazione del carbone nell'India orientale.",
+        "key_figures": [
+          {
+            "name": "G. Kishan Reddy",
+            "role": "Ministro del Carbone e delle Miniere dell'India",
+            "brief_bio": "Esponente del governo indiano responsabile delle risorse estrattive nate dalla convergenza pubblico-privata."
+          },
+          {
+            "name": "Satish Jha",
+            "role": "Presidente e Amministratore Delegato di Eastern Coalfields Ltd.",
+            "brief_bio": "Dirigente dell'azienda statale di gestione dei giacimenti minerari della regione."
+          }
+        ],
+        "politics_and_bias": "Il disastro ha sollevato dure critiche da parte dei sindacati e delle autorità locali sugli standard di sicurezza e sulla manutenzione degli impianti di ventilazione nelle miniere in concessione.",
+        "acronyms": [
+          {
+            "term": "NDRF",
+            "meaning": "National Disaster Response Force, la forza speciale indiana per i soccorsi in calamità e incidenti industriali."
+          }
+        ],
+        "background": "L'esplosione è avvenuta a oltre 1.100 metri dalla superficie durante il secondo turno di estrazione. Il sito minerario di Chinakuri fu teatro nel 1958 di una delle più gravi tragedie della storia industriale indiana."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Reuters",
+          "title": "At least 50 remain trapped in Indian coal mine after Sunday explosion",
+          "url": "https://www.reuters.com/world/india/at-least-50-trapped-indian-coal-mine-explosion-2026-12-15/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Associated Press",
+          "title": "India coal mine explosion kills 2 people and leaves at least 53 workers trapped",
+          "url": "https://apnews.com/article/india-mine-explosion-west-bengal-asansol-2026-12-14",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "The Straits Times",
+          "title": "At least 50 remain trapped in Indian coal mine after Sunday explosion",
+          "url": "https://www.straitstimes.com/asia/south-asia/at-least-50-remain-trapped-in-indian-coal-mine-explosion-2026-12-15",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "lula-g20-riforma-istituzioni-sudafrica",
+      "category": "sotto_riportata",
+      "title": "Al G20 il Brasile critica l'esclusione del Sudafrica e chiede riforme globali",
+      "summary": "Durante le sessioni di lavoro del G20 a Miami, il presidente brasiliano Luiz Inácio Lula da Silva ha contestato pubblicamente la mancata partecipazione del Sudafrica, definendo l'assenza dell'unico membro africano una grave ferita alla rappresentatività del forum [1][2]. Lula ha sollecitato riforme strutturali dell'ONU, della Banca Mondiale e del FMI a favore delle economie emergenti del Sud globale [1][3].",
+      "published_window": "Ultime 24h (15/12/2026)",
+      "location": {
+        "name": "Brasilia",
+        "country": "Brasile",
+        "lat": -15.7975,
+        "lng": -47.8919
+      },
+      "context_box": {
+        "place_context": "Brasilia è la capitale federale del Brasile, promotore delle istanze dei Paesi in via di sviluppo nei vertici internazionali.",
+        "key_figures": [
+          {
+            "name": "Luiz Inácio Lula da Silva",
+            "role": "Presidente della Repubblica Federativa del Brasile",
+            "brief_bio": "Capo di Stato brasiliano al suo terzo mandato presidenziale."
+          }
+        ],
+        "politics_and_bias": "Contrasto politico tra i leader del Sud Globale e l'impostazione organizzativa delle potenze occidentali in materia di rappresentanza istituzionale e politiche tariffarie.",
+        "acronyms": [
+          {
+            "term": "FMI",
+            "meaning": "Fondo Monetario Internazionale, organizzazione finanziaria multilaterale coordinatrice delle politiche monetarie globali."
+          }
+        ],
+        "background": "La decisione della presidenza di turno di escludere il governo sudafricano ha generato accese riserve tra i Paesi dell'America Latina e dell'Asia, riaprendo il dibattito sulla governance dei principali organismi multilaterali."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "ANI News",
+          "title": "Brazilian President Lula slams Trump over South Africa's exclusion from G20",
+          "url": "https://www.aninews.in/news/world/us/brazilian-president-lula-slams-trump-over-south-africas-exclusion-from-g20-calls-for-global-reforms20261215002900/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "The Diplomatic Insight",
+          "title": "Brazilian President Lula calls for global institutional reforms at G20",
+          "url": "https://thediplomaticinsight.com/brazilian-president-lula-g20-speech-december-2026/",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "Eurasia Review",
+          "title": "G20 Exposes Competing Approaches To Global Governance",
+          "url": "https://www.eurasiareview.com/15122026-g20-exposes-competing-approaches-to-ending-russias-war-in-ukraine/",
+          "language": "en"
+        }
+      ]
+    }
+  ]
+}
