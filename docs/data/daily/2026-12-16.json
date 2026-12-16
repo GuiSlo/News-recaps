@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-16",
+  "confirmed_date_banner": "Data confermata: 16/12/2026. Solo notizie 15/12/2026 – 16/12/2026.",
+  "edition_summary": "La giornata è segnata dalla conclusione del G20 di Miami centrato sulle dinamiche diplomatiche e la deregulation energetica, dallo svolgimento del maxiscambio di prigionieri Russia-Ucraina e da decisioni strategiche per l'autonomia spaziale europea e la regolamentazione finanziaria dell'IA in Italia.",
+  "generated_at": "2026-12-16T06:21:22+01:00",
+  "model": "gemini-3.5-flash",
+  "events": [
+    {
+      "id": "g20-miami-doral-declaration-2026",
+      "category": "esteri",
+      "title": "Si conclude il G20 di Miami: approvata la Dichiarazione di Doral senza il clima",
+      "summary": "Il vertice dei leader del G20 a Doral (Miami) si è concluso con l'adozione della 'Doral Declaration', incentrata su deregulation economica, sicurezza energetica e sviluppo dell'intelligenza artificiale, ma priva di impegni sul cambiamento climatico [1]. Il summit ha registrato profonde spaccature sulla guerra in Ucraina tra la presidenza statunitense e i paesi europei [2].",
+      "published_window": "Ultime 24h (15/12/2026 sera – 16/12/2026 mattina)",
+      "location": {
+        "name": "Doral (Miami)",
+        "country": "Stati Uniti",
+        "lat": 25.8195,
+        "lng": -80.3553
+      },
+      "context_box": {
+        "place_context": "La cittadina di Doral, nell'area metropolitana di Miami, ha ospitato il summit presso il Trump National Doral Resort.",
+        "key_figures": [
+          {
+            "name": "Donald Trump",
+            "role": "Presidente degli Stati Uniti",
+            "brief_bio": "Ha presieduto il vertice imponendo un'agenda focalizzata su deregulation, sovranità energetica e accordi bilaterali."
+          },
+          {
+            "name": "Giorgia Meloni",
+            "role": "Presidente del Consiglio italiano",
+            "brief_bio": "Presente al vertice, ha ribadito il fermo sostegno alle ragioni dell'Ucraina e alla stabilità della NATO."
+          }
+        ],
+        "politics_and_bias": "La posizione dell'amministrazione statunitense per una deregolamentazione energetica ha incontrato l'opposizione di paesi come il Brasile, che si è rifiutato di firmare il testo finale.",
+        "acronyms": [
+          {
+            "term": "G20",
+            "meaning": "Gruppo dei venti. Forum internazionale che riunisce le principali economie avanzate ed emergenti."
+          }
+        ],
+        "background": "La presidenza USA del G20 2026 si conclude con il passaggio di consegne al Regno Unito per l'edizione 2027 a Manchester."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "E3G",
+          "title": "G20 Summit concludes in Miami",
+          "url": "https://www.e3g.org/news/g20-summit-concludes-in-miami/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Radio Free Europe / Radio Liberty",
+          "title": "Trump Says Putin Wants Ukraine Deal More Than Zelenskyy As G20 Summit Ends In Division",
+          "url": "https://www.rferl.org/a/g20-summit-trump-putin-zelenskyy-ukraine/33241512.html",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "russia-ukraine-prisoner-swap-belarus-2026",
+      "category": "esteri",
+      "title": "Avviato in Bielorussia il maxi-scambio di prigionieri tra Russia e Ucraina",
+      "summary": "Una delegazione statunitense ha presenziato in Bielorussia all'avvio delle operazioni per il più imponente scambio di prigionieri della guerra tra Russia e Ucraina [1]. L'operazione prevede il rilascio simultaneo di oltre 2.000 combattenti nelle 48 ore tra il 15 e il 16 dicembre, quale primo passo di un accordo più ampio per la liberazione di oltre 3.400 prigionieri [2].",
+      "published_window": "Ultime 24h (15/12/2026 sera – 16/12/2026 mattina)",
+      "location": {
+        "name": "Minsk",
+        "country": "Bielorussia",
+        "lat": 53.9006,
+        "lng": 27.559
+      },
+      "context_box": {
+        "place_context": "La Bielorussia funge da territorio neutrale di transito diplomatico per la logistica dello scambio.",
+        "key_figures": [
+          {
+            "name": "Steve Witkoff",
+            "role": "Inviato speciale statunitense",
+            "brief_bio": "Diplomatico designato dagli Stati Uniti per facilitare le negoziazioni umane e i canali diretti di scambio."
+          }
+        ],
+        "politics_and_bias": "Lo scambio rappresenta una misura di rafforzamento della fiducia diplomatica nell'ambito dei tentativi di negoziato promossi a livello internazionale.",
+        "acronyms": [
+          {
+            "term": "AFP",
+            "meaning": "Agence France-Presse. Agenzia di stampa internazionale con sede a Parigi."
+          }
+        ],
+        "background": "Dall'inizio del conflitto nel 2022 si sono verificati diversi scambi circumscritti, ma questo rappresenta la più vasta intesa umanitaria concordata finora tra le parti."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "The Hindu / AFP",
+          "title": "Trump envoys to travel to Belarus on December 16 for Russia-Ukraine prisoner swap",
+          "url": "https://www.thehindu.com/news/international/russia-ukraine-prisoner-swap-belarus-december-16-2026/article68989123.ece",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Medium Strategic Brief",
+          "title": "Global and U.S. Strategic News Brief: Russia and Ukraine prepare their largest wartime prisoner exchange",
+          "url": "https://medium.com/@jaws/global-strategic-brief-dec-15-2026",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "esa-imm26-roma-autonomia-spaziale-2026",
+      "category": "sotto_riportata",
+      "title": "Svolta dell'ESA a Roma: approvata la risoluzione per il volo umano autonomo",
+      "summary": "I 23 Paesi membri dell'Agenzia Spaziale Europea riuniti al vertice IMM26 di Roma hanno approvato una decisione storica per sviluppare capacità autonome di trasporto degli astronauti nello spazio [1]. La risoluzione mira a ridurre la dipendenza strategica da Stati Uniti e Russia per l'accesso all'orbita bassa, alla Luna e a Marte [2].",
+      "published_window": "Ultime 24h (15/12/2026 – 16/12/2026)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "context_box": {
+        "place_context": "Il Centro Congressi 'La Nuvola' di Roma ha ospitato la ministeriale straordinaria presieduta dal governo italiano.",
+        "key_figures": [
+          {
+            "name": "Josef Aschbacher",
+            "role": "Direttore Generale dell'ESA",
+            "brief_bio": "Dirigente austriaco alla guida dell'agenzia spaziale europea dal 2021, promotore dell'autonomia strategica di volo umano."
+          },
+          {
+            "name": "Adolfo Urso",
+            "role": "Ministro delle Imprese e del Made in Italy",
+            "brief_bio": "Presidente della sessione ministeriale IMM26 di Roma su delega degli Stati membri dell'Unione Europea."
+          }
+        ],
+        "politics_and_bias": "La decisione riflette la volontà politica delle nazioni europee di non rimanere escluse dalla futura economia orbitale e lunare dopo la riorganizzazione del programma NASA Artemis.",
+        "acronyms": [
+          {
+            "term": "ESA",
+            "meaning": "European Space Agency. Agenzia spaziale intergovernativa europea dedicata all'esplorazione dello spazio."
+          },
+          {
+            "term": "IMM26",
+            "meaning": "Intermediate Ministerial Meeting 2026. Riunione ministeriale intermedia dell'ESA tenutasi a Roma."
+          }
+        ],
+        "background": "L'interruzione delle partnership scientifiche con la Russia e i cambi di rotta dei programmi statunitensi hanno spinto l'Europa verso la scelta di un proprio veicolo abitato."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "ESA Portal",
+          "title": "ESA Member States make historic decision for Europe's future in space exploration",
+          "url": "https://www.esa.int/Newsroom/Press_Releases/ESA_Member_States_make_historic_decision_for_Europe_s_future_in_space_exploration",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "SpacePolicyOnline",
+          "title": "ESA Makes 'Historic Decision' For Future Spaceflight",
+          "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "consob-allarme-intelligenza-artificiale-mercati-2026",
+      "category": "italia",
+      "title": "La Consob lancia l'allarme sull'IA: rischio instabilità per i mercati finanziari",
+      "summary": "Il presidente della Consob, Guido Stazi, ha lanciato un allarme sui rischi sistemici legati all'impiego massiccio dell'intelligenza artificiale nei mercati dei capitali [1]. La Commissione ha evidenziato come l'elevata concentrazione degli investimenti tech e la tendenza dei risparmiatori a consultare l'IA come consulente finanziario non tutelato possano generare volatilità e truffe [2].",
+      "published_window": "Ultime 24h (15/12/2026 – 16/12/2026)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "context_box": {
+        "place_context": "La sede romana della Consob ha ospitato le presentazioni sui comportamenti di risparmio e le comunicazioni della presidenza.",
+        "key_figures": [
+          {
+            "name": "Guido Stazi",
+            "role": "Presidente della Consob",
+            "brief_bio": "Economista e giurista alla guida dell'autorità di vigilanza sui mercati finanziari italiani."
+          }
+        ],
+        "politics_and_bias": "L'intervento sollecita un quadro regolatorio globale coordinato a livello europeo ed internazionale per evitare bolle finanziarie legate alle Big Tech.",
+        "acronyms": [
+          {
+            "term": "CONSOB",
+            "meaning": "Commissione Nazionale per le Società e la Borsa. Organo di vigilanza del mercato finanziario italiano."
+          }
+        ],
+        "background": "L'allarme giunge a seguito delle recenti oscillazioni di borsa registrate sui titoli dei produttori di chip per IA e dalla diffusione di contenuti deepfake a scopo di truffa finanziaria."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Milano Finanza",
+          "title": "AI, l'allarme di Stazi (Consob): il rischio di instabilità finanziaria è già presente",
+          "url": "https://www.milanofinanza.it/news/ai-l-allarme-di-stazi-consob-il-rischio-di-instabilita-finanziaria-e-gia-presente-202612150720",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Dire.it",
+          "title": "Consob: 'L'intelligenza artificiale non è un consulente per gli affari, fate attenzione'",
+          "url": "https://www.dire.it/15-12-2026/consob-intelligenza-artificiale-non-consulente-finanziario/",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "manovra-bilancio-quota-64-emendamenti-2026",
+      "category": "italia",
+      "title": "Manovra di Bilancio: intesa sugli emendamenti per Quota 64 e prelievo banche",
+      "summary": "Il governo italiano ha depositato in commissione Bilancio alla Camera i maxi-emendamenti alla Manovra 2027 che introducono in via sperimentale l'anticipo pensionistico 'Quota 64' [1]. Il pacchetto modifica inoltre il regime di tassazione per il comparto bancario e assicurativo, sostituendo l'aumento Ires con la revisione delle deduzioni fiscali [2].",
+      "published_window": "Ultime 24h (15/12/2026 sera – 16/12/2026 mattina)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "context_box": {
+        "place_context": "Palazzo Montecitorio, sede della Camera dei Deputati dove si stanno svolgendo i lavori della Commissione Bilancio.",
+        "key_figures": [
+          {
+            "name": "Matteo Salvini",
+            "role": "Vicepresidente del Consiglio e Ministro dei Trasporti",
+            "brief_bio": "Leader della Lega, principale sostenitore dell'introduzione della flessibilità in uscita tramite Quota 64."
+          },
+          {
+            "name": "Giancarlo Giorgetti",
+            "role": "Ministro dell'Economia e delle Finanze",
+            "brief_bio": "Titolare del Mef responsabile della tenuta dei conti pubblici e delle trattative sul prelievo agli istituti creditizi."
+          }
+        ],
+        "politics_and_bias": "Il pacchetto di modifiche riflette una complessa mediazione interna alla maggioranza tra le istanze della Lega sulle pensioni e il rigore sui conti auspicato da MEF e FdI.",
+        "acronyms": [
+          {
+            "term": "IRES",
+            "meaning": "Imposta sul Reddito delle Società. Imposta proporzionale che grava sui redditi delle imprese in Italia."
+          }
+        ],
+        "background": "Il testo della legge di bilancio deve completare l'esame in commissione prima dell'approdo in Aula alla Camera previsto per il fine settimana."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Sky TG24",
+          "title": "Quota 64, c'è l'accordo: in Manovra con emendamento del governo. Come funziona",
+          "url": "https://tg24.sky.it/economia/2026/12/15/manovra-emendamenti-pensioni-quota-64",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Il Giornale",
+          "title": "Pensioni, bonus anziani e scuola: da Quota 64 alla card da 300 euro, tutte le novità della manovra",
+          "url": "https://www.ilgiornale.it/news/politica-economica/pensioni-bonus-anziani-e-scuola-quota-64-card-300-euro-2412301.html",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "corea-nord-kim-sinuiju-inaugurazioni-2026",
+      "category": "sotto_riportata",
+      "title": "Kim Jong-un inaugura il nuovo polo produttivo di Sinuiju al confine cinese",
+      "summary": "Il leader nordcoreano Kim Jong-un ha presenziato all'inaugurazione del polo agroalimentare e del complesso commerciale di Sinuiju, città di confine devastata dalle alluvioni di due anni fa [1]. La visita si inserisce in una serie di ispezioni locali volte a mostrare risultati economici interni alla vigilia del plenum del Partito dei Lavoratori di fine anno [2].",
+      "published_window": "Ultime 24h (15/12/2026 sera – 16/12/2026 mattina)",
+      "location": {
+        "name": "Sinuiju",
+        "country": "Corea del Nord",
+        "lat": 40.1006,
+        "lng": 124.3981
+      },
+      "context_box": {
+        "place_context": "Sinuiju è la principale città di confine con la Cina, situata lungo il fiume Yalu di fronte alla città cinese di Dandong.",
+        "key_figures": [
+          {
+            "name": "Kim Jong-un",
+            "role": "Presidente degli Affari di Stato della RPDC",
+            "brief_bio": "Guida della Corea del Nord impegnato a rivendicare sia lo sviluppo nucleare che la ripresa economica delle province industriali."
+          }
+        ],
+        "politics_and_bias": "I media statali nordcoreani enfatizzano i successi della ricostruzione locale per rafforzare la coesione interna prima di annunciare le linee guida strategiche per il 2027.",
+        "acronyms": [
+          {
+            "term": "KCNA",
+            "meaning": "Korean Central News Agency. Agenzia di stampa statale ufficiale della Corea del Nord."
+          }
+        ],
+        "background": "L'area di Sinuiju era stata colpita da gravi inondazioni nell'estate del 2024 ed è stata al centro di un programma triennale di ricostruzione edilizia e agricola."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Internazionale / Reuters",
+          "title": "North Korea's Kim opens factory and shopping mall near Chinese border",
+          "url": "https://www.internazionale.it/ultima-ora/2026/12/16/north-koreas-kim-opens-factory-and-shopping-mall-near-chinese-border",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Yonhap News Agency",
+          "title": "N. Korea's Kim visits new vegetable plant, leisure complex in Sinuiju greenhouse complex",
+          "url": "https://en.yna.co.kr/view/AEN20261216001500315",
+          "language": "en"
+        }
+      ]
+    }
+  ]
+}
