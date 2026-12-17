@@ -1,0 +1,314 @@
+{
+  "date": "2026-12-17",
+  "confirmed_date_banner": "Data confermata: 17/12/2026. Solo notizie 16/12/2026 – 17/12/2026.",
+  "edition_summary": "La giornata del 17 dicembre 2026 è dominata dalla fase finale della Manovra economica in Italia e dalle importanti trattative internazionali a margine del G20 di Miami e del Consiglio Europeo di Bruxelles, affiancate da accordi commerciali e allarmi sulla sicurezza marittima.",
+  "generated_at": "2026-12-17T06:21:46+01:00",
+  "model": "gemini-3.5-flash",
+  "events": [
+    {
+      "id": "manovra-2027-camera-sanita",
+      "category": "italia",
+      "title": "Manovra 2027: intesa sui condoni e scontro sui fondi per la Sanità",
+      "summary": "La Commissione Bilancio della Camera ha ultimato i lavori sui maxi-emendamenti alla legge di bilancio in vista dell'approdo in Aula e del voto di fiducia previsto nei prossimi giorni. Mentre la maggioranza ha raggiunto accordi sulle sanatorie edilizie e la revisione degli incentivi sulle assunzioni, oltre 60 sigle del settore sanitario si sono appellate al Capo dello Stato denunciando l'insufficienza delle risorse destinate al Servizio Sanitario Nazionale.",
+      "published_window": "Ultime 24h (17/12/2026 mattina)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "context_box": {
+        "place_context": "Palazzo Montecitorio a Roma è la sede della Camera dei Deputati dove si svolgono i lavori decisivi per la legge di Bilancio.",
+        "key_figures": [
+          {
+            "name": "Luca Ciriani",
+            "role": "Ministro per i Rapporti con il Parlamento",
+            "brief_bio": "Esponente di Fratelli d'Italia incaricato di coordinare i tempi del calendario parlamentare sulla manovra."
+          },
+          {
+            "name": "Sergio Mattarella",
+            "role": "Presidente della Repubblica Italiana",
+            "brief_bio": "Capo dello Stato a cui le sigle mediche e sindacali si sono rivolte per tutelare il diritto costituzionale alla salute."
+          }
+        ],
+        "politics_and_bias": "La coalizione di centrodestra punta a rispettare i vincoli di bilancio e a chiudere l'iter prima di Natale, mentre l'opposizione e le categorie mediche accusano il governo di tagli sostanziali alla spesa pubblica.",
+        "acronyms": [
+          {
+            "term": "SSN",
+            "meaning": "Servizio Sanitario Nazionale, l'insieme delle funzioni e dei servizi sanitari pubblici italiani."
+          },
+          {
+            "term": "RSA",
+            "meaning": "Residenza Sanitaria Assistenziale, strutture dedicate all'assistenza degli anziani e persone non autosufficienti."
+          }
+        ],
+        "background": "L'approvazione della legge di bilancio entro il 31 dicembre è indispensabile per evitare l'esercizio provvisorio. Il capitolo sanitario è da settimane al centro di accesi confronti tra governo e rappresentanze di categoria."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Sky TG24",
+          "title": "Sondaggio, condono edilizio e calendario della Manovra alla Camera",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHH-AL9ZmO2ZfUv3a6tnH1NZ6-LoXYB4mAE8Hx9MTZamWLOIqNMkoF_9wDKoK6kwSVbwoDPqx1UN1OA0pTEWJ1cKkU9LRbTRPR-7X5hiNTPLROoulJCCjtTsHAPsud-bpre1oVrTJitRS8ZCcAq6IVvPwItQPj5UQADlVgRncUIMGqykVgY1Rf-KVbDZcRLw==",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Quotidiano Nazionale",
+          "title": "Sanità, lettera a Mattarella. Torna il condono in Campania",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZnu-72mG8MbjrtMw6s50xjR6tyj4zNzSvbDCZTT_sCZqGNlZdpVRSTW6vEKJ32bKvYoQ6efb6y2Duf2vWlBVKqPwKvk4maxNiohWgiVWj_M48oMEt1NuTWcK8m_QkjTknrgf3miSKoJSF50o1Qmiq12azXzph2j0vRiec_SzNMOHd5RV0-ucPAf0gOchYwybHvvTr7WHNpNp8fg==",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "conferenza-ambasciatori-milano-roma",
+      "category": "italia",
+      "title": "Al via la XIX Conferenza degli Ambasciatori d'Italia tra Milano e Roma",
+      "summary": "Il Ministero degli Esteri ha aperto i lavori della XIX Conferenza delle Ambasciatrici e degli Ambasciatori d'Italia nel mondo. Le sessioni operative a Fiera Milano Rho si concentrano sul rafforzamento della presenza commerciale e della competitività delle imprese italiane sui mercati internazionali.",
+      "published_window": "Ultime 24h (17/12/2026 mattina)",
+      "location": {
+        "name": "Milano",
+        "country": "Italia",
+        "lat": 45.4642,
+        "lng": 9.19
+      },
+      "context_box": {
+        "place_context": "Fiera Milano Rho ospita la sessione incentrata su export, innovazione e strategie per la competitività economica.",
+        "key_figures": [
+          {
+            "name": "Antonio Tajani",
+            "role": "Vicepresidente del Consiglio e Ministro degli Esteri",
+            "brief_bio": "Leader di Forza Italia a capo della diplomazia italiana e promotore della diplomazia della crescita."
+          }
+        ],
+        "politics_and_bias": "L'evento esprime l'orientamento istituzionale volto a legare le rappresentanze diplomatiche allo sviluppo delle esportazioni e alla tutela dell'industria nazionale.",
+        "acronyms": [
+          {
+            "term": "MAECI",
+            "meaning": "Ministero degli Affari Esteri e della Cooperazione Internazionale."
+          }
+        ],
+        "background": "La Conferenza degli Ambasciatori rappresenta il momento annuale di sintesi della rete diplomatica italiana per tracciare le priorità di politica estera e internazionalizzazione."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "ANSA / MAECI",
+          "title": "XIX Conferenza delle Ambasciatrici e degli Ambasciatori d'Italia nel mondo",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0qCTd-HWCwlXc5n1tVHABjUxrv6KDFbDshl9C14TlTrOqsPTYypfE8029DEvJM-txRfVmrj-chLGWCUI8mb9ujAdcSTqMceuiXm33c0lup4q06ePAj-IW4rQT-ydhKauwqv-TD6TqoBpyfMyshDdFHcFThqaSj-A5XqvXV4GAwrNyOd0qaw6vqHWmOF_7XTUDBDlCxo2yzmCb7C_5bI-AKLXVSQgxgQXWDp21ChB4hbNGh68JZ1OX0H-ipuLRO_VOUFYNAQFbLVQMFp1lD53FzzL7eQvXsYnL3mLE4tDZIt52q9zWTzrISrCG",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Il Sannio Quotidiano",
+          "title": "Conferenza degli Ambasciatori, il ruolo della diplomazia economica",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHd-L_Wz1DUaCVW06Gly87hXKUQxhwAeECIrdCB1FUymx9ZeBC8d0jziPG46hKhVkfJtAlv2OrLO0b2l7ad3BchD8USWl_2Qt0UcSd7xJDYfoCo5y48aUIjXzra2b3r_S_AZZNqnCEjn8gj2NlBKKzgGtOhuvq8WG4ZAtgltJ1xEezfrht7BIg50I8rVXSSIBIfsf77COi2HTenMF9m4wUnbljx30NQT2o6jeUqb0uiH6ng018qGNH_O9S6FokWbQ==",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "g20-miami-bilaterale-trump-xi",
+      "category": "esteri",
+      "title": "Summit G20 a Miami: chiusura dei lavori e vertice bilaterale tra Trump e Xi",
+      "summary": "Si è concluso a Miami il vertice del G20 incentrato su stabilità economica, intelligenza artificiale ed energia. A margine delle sessioni ufficiali, il presidente statunitense Donald Trump e il leader cinese Xi Jinping hanno tenuto un bilaterale di quasi tre ore discutendo di semiconduttori, barriere commerciali e stabilità nello stretto di Taiwan.",
+      "published_window": "Ultime 24h (16/12/2026 sera)",
+      "location": {
+        "name": "Miami",
+        "country": "Stati Uniti",
+        "lat": 25.7617,
+        "lng": -80.1918
+      },
+      "context_box": {
+        "place_context": "Il Trump National Doral di Miami ha ospitato i capi di Stato per il 21° summit dei leader del G20.",
+        "key_figures": [
+          {
+            "name": "Donald Trump",
+            "role": "Presidente degli Stati Uniti",
+            "brief_bio": "Capo di Stato americano ospitante del summit, orientato a trattative bilaterali dirette sui dazi."
+          },
+          {
+            "name": "Xi Jinping",
+            "role": "Presidente della Repubblica Popolare Cinese",
+            "brief_bio": "Leader della seconda economia mondiale focalizzato sulla tutela delle catene industriali e del settore tecnologico."
+          }
+        ],
+        "politics_and_bias": "Washington sottolinea la difesa delle tecnologie avanzate e della sicurezza nazionale, mentre Pechino chiede la cessazione del protezionismo per favorire la crescita globale.",
+        "acronyms": [
+          {
+            "term": "G20",
+            "meaning": "Gruppo dei 20, il forum di cooperazione che riunisce le principali economie mondiali."
+          },
+          {
+            "term": "AI",
+            "meaning": "Artificial Intelligence (Intelligenza Artificiale)."
+          }
+        ],
+        "background": "I rapporti tra USA e Cina rimangono caratterizzati dalla competizione tecnologica sui microchip avanzati e dalla scadenza delle tregue tariffarie concordate in precedenza."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Reuters",
+          "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGk6ky9QeV8I_luOCTWK3H-cEhKYAT5UuK-OUb9AvK6hZ25AU3tCHvYr_QGe33IgOnQLeRjKC8hxNzQIo9OXrVOQWVhzXM_slFnFjt6m0l-aGqyeKT_XDlmj0nAltaSnzJ6cJbD6ooYIERJJeu_34uMOsFoL39mEi2v_EJWtWEJQZURQAa5TbOcexJrgqLCn7CY7tjUMu0_H_vqkHJGtZTRRgmHtX37Ozd4_7lg2WHApP-2M7dsavMdcUb7aupI",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Il Fatto Quotidiano",
+          "title": "G20, Trump e Xi Jinping: chip, Taiwan e cena al Doral",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlmWtot6p9TueRLPpNTBg8HEzV3CxBNKh2AN1GSgfPGY4llogVgSYgBNoVBUhmm7RO9bHbf2ZejjnZYwhLT-4cN_CnwtYsiOdri7vNzO8hWBT4WxwZ9TfMHjmuBhiLu0O0enH9vsKVdh180uiHL7lI3KAr_-eY34IFNNOUXrwZ_-1YhG97rRQxA8vuwIeAl9-U1UY=",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "consiglio-europeo-bruxelles-ucraina",
+      "category": "esteri",
+      "title": "Consiglio Europeo a Bruxelles: vertice sul sostegno a Kiev e saluto a Sánchez",
+      "summary": "I vertici delle istituzioni europee riuniti a Bruxelles hanno espresso forte sostegno allo scambio di prigionieri e alla tregua natalizia in Ucraina. Durante la prima giornata di vertice, il Consiglio Europeo ha inoltre festeggiato il premier spagnolo uscente Pedro Sánchez al suo ultimo incontro dopo otto anni di permanenza.",
+      "published_window": "Ultime 24h (17/12/2026 mattina)",
+      "location": {
+        "name": "Bruxelles",
+        "country": "Belgio",
+        "lat": 50.8503,
+        "lng": 4.3517
+      },
+      "context_box": {
+        "place_context": "La sede del Consiglio Europeo a Bruxelles accoglie i capi di Stato e di governo dei 27 Paesi UE.",
+        "key_figures": [
+          {
+            "name": "Ursula von der Leyen",
+            "role": "Presidente della Commissione Europea",
+            "brief_bio": "Vertice dell'esecutivo europeo impegnata nella definizione delle garanzie di sicurezza e aiuti all'Ucraina."
+          },
+          {
+            "name": "Pedro Sánchez",
+            "role": "Presidente del Governo Spagnolo uscente",
+            "brief_bio": "Leader del PSOE che ha concluso il proprio mandato al Consiglio Europeo dopo più di otto anni."
+          }
+        ],
+        "politics_and_bias": "Le nazioni europee cercano di mantenere una posizione coesa sul piano di finanziamenti a Kiev per il 2027, superando i dubbi di alcuni Paesi membri sui dettagli di copertura.",
+        "acronyms": [
+          {
+            "term": "UE",
+            "meaning": "Unione Europea."
+          }
+        ],
+        "background": "L'Unione Europea valuta nuovi pacchetti finanziari e l'estensione del supporto macroeconomico a Kiev nel quadro delle trattative diplomatiche internazionali."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "ANSA",
+          "title": "Von der Leyen, tregua natalizia a Kiev sia l'inizio di pace duratura",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXB4_O73c5ovOZyZsBcobGS915T2ksQeoC3lmwfhNcCvq7RpbYUM6AfSd1azEk42aYAYehtqR3-R7RtZ_7126THsJDPDVb01J8qrZzHhzcyyry2H8_rha4nW-dhFJbGSH7TUJ9WWKfbXUODy6hBodaSz5SW27SBqTEGvUNXQa74IG6gNP4O89ZvgWRNBC7mEGRypa5o9oTzc1I0RDLUW8c",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "EspansioneTV / ANSA",
+          "title": "L'addio di Sanchez al Consiglio europeo, applausi e foto ricordo",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPBItSm09Cj55_Sv2WllXIfvOlWn6yhhlhZ9cLjUejJhqKbChKyNOz8xcCqQqy6tEy-EEhjS76QwVgem7asjwjLagl2WFNXxepSimQ0tyD77nllCAoqFHaXy5kuzAu0850xa-gjV7sd1w1PED-c11KtLV6tKfy-s9RnJ99YXq6x_selVQm8Y31o43zsSltbQZBS6KH_i4WbeMX7ysuyU7aNrG4gdE1VHDb6A==",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "accordo-commerciale-ue-india-fta",
+      "category": "sotto_riportata",
+      "title": "Unione Europea e India finalizzano il maxi accordo di libero scambio",
+      "summary": "L'Unione Europea e l'India hanno formalizzato uno storico Accordo di Libero Scambio (FTA) destinato ad abbattere i dazi su oltre il 96% dei prodotti scambiati. L'intesa mira a sbloccare un volume di scambi annuale stimato in circa 150 miliardi di euro tra i due blocchi economici.",
+      "published_window": "Ultime 24h (17/12/2026 mattina)",
+      "location": {
+        "name": "Nuova Delhi",
+        "country": "India",
+        "lat": 28.6139,
+        "lng": 77.209
+      },
+      "context_box": {
+        "place_context": "Nuova Delhi è la capitale politica dell'India e centro direzionale delle trattative di libero scambio con l'Europa.",
+        "key_figures": [
+          {
+            "name": "Narendra Modi",
+            "role": "Primo Ministro dell'India",
+            "brief_bio": "Capo del governo indiano che ha definito la firma dell'intesa un punto di svolta storico per l'economia nazionale."
+          }
+        ],
+        "politics_and_bias": "L'accordo rientra nella strategia europea di diversificazione commerciale verso la regione dell'Indo-Pacifico e nel contestuale rafforzamento industriale indiano.",
+        "acronyms": [
+          {
+            "term": "FTA",
+            "meaning": "Free Trade Agreement (Accordo di Libero Scambio)."
+          }
+        ],
+        "background": "L'intesa UE-India è il risultato di anni di negoziati complessi ripresi nel 2022 con l'obiettivo di superare le barriere tariffarie nel settore dell'automotive, del tessile e dei servizi."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "The Hindu",
+          "title": "Morning digest: PM Modi says 'historic turning point' after India-EU FTA signing",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBrXFZxEX_b6t9blxJPBVSK10VpuuTpsGGE-9OtuIspE8vyaLUULK6RFawT0Z0380XCApHadkyC0deSvhcFqqu_hlm_nzzXXGOd8WdqLx-Fr4Q4LBuzk7a6NHbT1Vu7mUo1Vi4UE5IZ4DAXwAn-_eTupusVdV-mL2MYoexMnpgigCt_wF1Rji55LO2ssXQ22Nv",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Eunews",
+          "title": "UE-India firmano la più grande intesa commerciale per entrambe",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIt4f4EJqR1X96horH2s7gd4kPlKf0gQDSq5jNIlaL3HqASVvIagN8dzmRLx1SFzOa9Am-VQyu7CkscRTvVBunpTlZW2xQLmWtkXwlAYq5MaOMX-xYAmYSDbBC",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "rapporto-maoc-n-narcotraffico-europa",
+      "category": "sotto_riportata",
+      "title": "Rapporto MAOC-N: allarme per le nuove rotte marittime del narcotraffico in Europa",
+      "summary": "Il Centro d'Analisi e Operazioni Marittime sui Narcotici (MAOC-N) ha pubblicato il report \"Cocaine Tsunami\", denunciando la forte espansione del traffico di cocaina verso l'Europa. Nonostante i sequestri record di 92 tonnellate su 34 imbarcazioni, gli analisti stimano l'ingresso di circa 700 tonnellate sfuggite ai controlli marittimi e aerei.",
+      "published_window": "Ultime 24h (16/12/2026 sera)",
+      "location": {
+        "name": "Lisbona",
+        "country": "Portogallo",
+        "lat": 38.7223,
+        "lng": -9.1393
+      },
+      "context_box": {
+        "place_context": "Lisbona ospita il quartiere generale dell'agenzia intergovernativa MAOC-N per il coordinamento delle operazioni navali nel Mediterraneo e nell'Atlantico.",
+        "key_figures": [
+          {
+            "name": "Paulo Silva",
+            "role": "Capo Analista del MAOC-N",
+            "brief_bio": "Esperto di intelligence marittima referente per l'elaborazione dei dati sul traffico transatlantico di stupefacenti."
+          }
+        ],
+        "politics_and_bias": "Il rapporto sottolinea la necessità di rafforzare gli apparati giuridici, tecnologici e navali delle nazioni europee fronteggiando l'impiego di sommergibili artigianali e navi commerciali modificate.",
+        "acronyms": [
+          {
+            "term": "MAOC-N",
+            "meaning": "Maritime Analysis and Operations Centre - Narcotics, centro di coordinamento anticrimine marittimo."
+          }
+        ],
+        "background": "L'aumento della produzione nei Paesi produttori sudamericani ha reso il mercato europeo una delle direttrici di traffico prioritari a livello globale."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Reuters / Taipei Times",
+          "title": "Report warns of cocaine tsunami hitting Europe",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIEJhgaeNNxl6iGPwy0554MBgEyLsPwYjAB0yr4BbbrGdN8dQMFrWrZCKBAln3Xn9-uwk9MWNi28_R54xRCfHc6acfilL7uz9Vf_cskxxdHRe1aA-OIHzdPINe6Wc_qHfKZHUMs7iSGAslZsTieBIwMC_7PBLX_INfyak=",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Taipei Times",
+          "title": "Report warns of “cocaine tsunami” hitting Europe - MAOC-N findings",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIEJhgaeNNxl6iGPwy0554MBgEyLsPwYjAB0yr4BbbrGdN8dQMFrWrZCKBAln3Xn9-uwk9MWNi28_R54xRCfHc6acfilL7uz9Vf_cskxxdHRe1aA-OIHzdPINe6Wc_qHfKZHUMs7iSGAslZsTieBIwMC_7PBLX_INfyak=",
+          "language": "en"
+        }
+      ]
+    }
+  ]
+}
