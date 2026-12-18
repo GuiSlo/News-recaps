@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-18",
+  "confirmed_date_banner": "Data confermata: 18/12/2026. Solo notizie 17/12/2026 – 18/12/2026.",
+  "edition_summary": "La rassegna delle ultime 24 ore vede al centro l'inconsueta tensione istituzionale negli Stati Uniti con lo scavalcamento del veto presidenziale sui file Epstein, le decisioni storiche di politica monetaria in Giappone e gli sviluppi sulla governance economica e diplomatica italiana.",
+  "generated_at": "2026-12-18T06:21:19+01:00",
+  "model": "gemini-3.5-flash",
+  "events": [
+    {
+      "id": "usa-congresso-veto-epstein-superato",
+      "category": "esteri",
+      "title": "Usa, il Congresso annulla il veto di Trump sulla legge sui file di Epstein",
+      "summary": "Il Congresso degli Stati Uniti ha votato a maggioranza schiacciante per superare il veto del presidente Donald Trump sul disegno di legge 'Epstein Files Transparency Act Part II' [1][2]. La votazione di giovedì 17 dicembre (415-5 alla Camera e 98-1 al Senato) trasforma la misura in legge, obbligando il Dipartimento di Giustizia a pubblicare ulteriori documenti secretati inerenti al caso di Jeffrey Epstein [1][2].",
+      "published_window": "Ultime 24h (17/12/2026 pomeriggio – 18/12/2026)",
+      "location": {
+        "name": "Washington D.C.",
+        "country": "Stati Uniti",
+        "lat": 38.8951,
+        "lng": -77.0364
+      },
+      "context_box": {
+        "place_context": "Capitol Hill è la sede del Congresso degli Stati Uniti, il braccio legislativo del governo federale.",
+        "key_figures": [
+          {
+            "name": "Donald Trump",
+            "role": "Presidente degli Stati Uniti",
+            "brief_bio": "47° Presidente degli USA, in carica per il suo secondo mandato presidenziale dal 2025."
+          },
+          {
+            "name": "Thomas Massie",
+            "role": "Deputato Repubblicano (Kentucky)",
+            "brief_bio": "Membro della Camera dei Rappresentanti, promotore principale del disegno di legge sulla trasparenza dei documenti."
+          }
+        ],
+        "politics_and_bias": "La votazione rappresenta uno dei rari casi di scontro aperto tra la maggioranza repubblicana al Congresso e la Casa Bianca, evidenziando una convergenza trasversale con i democratici a favore della massima trasparenza.",
+        "acronyms": [
+          {
+            "term": "EFTA II",
+            "meaning": "Epstein Files Transparency Act Part II - legge federale che impone la divulgazione completa delle indagini giudiziarie sul caso Epstein."
+          },
+          {
+            "term": "DOJ",
+            "meaning": "Department of Justice - Dipartimento della Giustizia degli Stati Uniti."
+          }
+        ],
+        "background": "Il presidente Trump aveva posto il veto sulla norma sostenendo che fosse incostituzionale e dannosa per la privacy di testimoni e vittime. Il Congresso ha risposto in meno di 24 ore riaffermando la propria prerogativa di controllo e supervisione giudiziaria."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Reuters / CBC",
+          "title": "Republican Congress quickly overrides Trump veto on new Epstein bill",
+          "url": "https://www.cbc.ca/news/world/trump-epstein-files-veto-override-vote-1.7413622",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Associated Press / PBS",
+          "title": "Epstein files bill becomes law after Senate and House swiftly override Trump's veto",
+          "url": "https://www.pbs.org/newshour/politics/epstein-files-bill-becomes-law-after-senate-and-house-swiftly-override-trumps-veto",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "usa-camera-divieto-auto-elettriche-cinesi",
+      "category": "esteri",
+      "title": "Usa, la Camera approva il divieto di vendita delle auto cinesi fino al 2042",
+      "summary": "La Camera dei Rappresentanti statunitense ha approvato a larghissima maggioranza (405 a 7) una legge bipartisan che vieta la vendita di veicoli elettrici e connessi prodotti da aziende cinesi fino al 2042 [1]. Il provvedimento, che passa ora all'esecutivo, si fonda su motivazioni di sicurezza nazionale e protezione della filiera automobilistica nordamericana [1].",
+      "published_window": "Ultime 24h (17/12/2026 sera)",
+      "location": {
+        "name": "Washington D.C.",
+        "country": "Stati Uniti",
+        "lat": 38.8951,
+        "lng": -77.0364
+      },
+      "context_box": {
+        "place_context": "Sede delle decisioni di politica commerciale e industriale degli Stati Uniti.",
+        "key_figures": [
+          {
+            "name": "Howard Lutnick",
+            "role": "Segretario al Commercio degli Stati Uniti",
+            "brief_bio": "Responsabile delle politiche commerciali e della regolamentazione dell'import-export dell'amministrazione USA."
+          }
+        ],
+        "politics_and_bias": "La misura riflette la continuazione della linea protezionistica nei confronti dell'industria tecnologica e automobilistica di Pechino, condivisa in modo sostanzialmente bipartisan nel Congresso.",
+        "acronyms": [
+          {
+            "term": "EV",
+            "meaning": "Electric Vehicle - Veicolo Elettrico."
+          },
+          {
+            "term": "BYD",
+            "meaning": "Build Your Dreams - principale costruttore cinese di veicoli elettrici ed ibridi."
+          }
+        ],
+        "background": "Il testo estende le restrizioni già in vigore, impedendo ai veicoli dotati di software e hardware di produzione cinese di circolare nelle reti statunitensi a causa di potenziali rischi di raccolta dati e cybersicurezza."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Al Jazeera / Reuters",
+          "title": "US House votes to approve Chinese car ban, sends to Trump",
+          "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Reuters",
+          "title": "US House passes broad legislation restricting Chinese electric vehicles",
+          "url": "https://www.reuters.com/business/autos-transportation/us-house-votes-chinese-vehicle-restrictions-2026-12-17/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "conferenza-ambasciatori-milano-2026",
+      "category": "italia",
+      "title": "Si conclude a Milano la XIX Conferenza degli Ambasciatori d'Italia",
+      "summary": "Con le sessioni dedicate alla diplomazia economica e all'innovazione presso Milano, si è conclusa la XIX Conferenza delle Ambasciatrici e degli Ambasciatori d'Italia nel mondo [1][2]. L'evento, aperto a Roma con il Presidente Mattarella e il Ministro Tajani, ha definito le linee guida della proiezione estera italiana e del sostegno all'export per il 2027 [1][2].",
+      "published_window": "Ultime 24h (17/12/2026 – 18/12/2026)",
+      "location": {
+        "name": "Milano",
+        "country": "Italia",
+        "lat": 45.4642,
+        "lng": 9.19
+      },
+      "context_box": {
+        "place_context": "Milano è il principale centro finanziario ed economico d'Italia, scelto per le sessioni operative su export e imprese.",
+        "key_figures": [
+          {
+            "name": "Antonio Tajani",
+            "role": "Ministro degli Affari Esteri e della Cooperazione Internazionale",
+            "brief_bio": "Vicepresidente del Consiglio dei Ministri e titolare della Farnesina."
+          },
+          {
+            "name": "Sergio Mattarella",
+            "role": "Presidente della Repubblica Italiana",
+            "brief_bio": "Capo dello Stato italiano, al suo secondo mandato presidenziale."
+          }
+        ],
+        "politics_and_bias": "Iniziativa istituzionale del Governo italiano per coordinare le 150 rappresentanze diplomatiche all'estero con i target di crescita del tessuto produttivo nazionale.",
+        "acronyms": [
+          {
+            "term": "MAECI",
+            "meaning": "Ministero degli Affari Esteri e della Cooperazione Internazionale (Farnesina)."
+          }
+        ],
+        "background": "La conferenza si tiene annualmente e riunisce tutti i diplomatici di vertice italiani per fare il punto su sicurezza nazionale, minacce ibride, diplomazia energetica e attrazione di investimenti esteri."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Ministero degli Affari Esteri (Farnesina)",
+          "title": "XIX Conferenza delle Ambasciatrici e degli Ambasciatori d'Italia nel mondo",
+          "url": "https://www.esteri.it/it/sala_stampa/archivionotizie/approfondimenti/2026/12/xix-conferenza-delle-ambasciatrici-e-degli-ambasciatori-ditalia-nel-mondo/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "ANSA / Quirinale",
+          "title": "Mattarella alla Farnesina per la XIX Conferenza delle Ambasciatrici e degli Ambasciatori d'Italia",
+          "url": "https://www.quirinale.it/elementi/410325",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "cnel-relazione-pnrr-campagna-rai",
+      "category": "italia",
+      "title": "Il CNEL approva il rapporto sul PNRR e lancia la campagna anti-dumping con la Rai",
+      "summary": "L'Assemblea del CNEL presieduta da Renato Brunetta ha approvato il rapporto annuale sullo stato d'attuazione del PNRR e sei progetti di legge in materia di trasporti e contratti [1]. Contestualmente è stato annunciato l'avvio del servizio digitale per la verifica dei contratti collettivi di lavoro con una campagna di comunicazione istituzionale sui canali Rai [1].",
+      "published_window": "Ultime 24h (17/12/2026)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "context_box": {
+        "place_context": "Villa Lubin a Roma è la sede storica del Consiglio Nazionale dell'Economia e del Lavoro.",
+        "key_figures": [
+          {
+            "name": "Renato Brunetta",
+            "role": "Presidente del CNEL",
+            "brief_bio": "Economista ed ex ministro della Pubblica Amministrazione, alla guida dell'organo di consulenza costituzionale."
+          }
+        ],
+        "politics_and_bias": "La misura mira ad aumentare la trasparenza del mercato del lavoro e a contrastare i cosiddetti 'contratti pirata', fornendo strumenti di controllo diretto ai lavoratori dipendenti.",
+        "acronyms": [
+          {
+            "term": "CNEL",
+            "meaning": "Consiglio Nazionale dell'Economia e del Lavoro - organo costituzionale di consulenza delle Camere e del Governo."
+          },
+          {
+            "term": "PNRR",
+            "meaning": "Piano Nazionale di Ripresa e Resilienza - programma di riforme e investimenti dell'Italia finanziato dal Next Generation EU."
+          }
+        ],
+        "background": "L'iniziativa del CNEL fa seguito all'introduzione del codice alfanumerico nei cedolini stipendiali per tracciare con precisione l'applicazione dei contratti nazionali sottoscritti dalle organizzazioni maggiormente rappresentative."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "CNEL Ufficio Stampa",
+          "title": "Si è svolta oggi l'Assemblea del CNEL",
+          "url": "https://www.cnel.it/Comunicati-Stampa/ArtMID/730/ArticleID/4231/SI-E-SVOLTA-OGGI-LASSEMBLEA-DEL-CNEL",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "ANSA",
+          "title": "CNEL: approvato rapporto su PNRR e contrattazione pubblica",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/17/cnel-approvato-rapporto-pnrr_cnel1217.html",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "banca-del-giappone-rialzo-tassi-1-5",
+      "category": "sotto_riportata",
+      "title": "La Banca del Giappone alza i tassi all'1,50%, ai massimi dal 1995",
+      "summary": "La Bank of Japan ha deciso con una maggioranza di 7 a 2 di alzare il tasso d'interesse di riferimento di 25 punti base, portandolo all'1,50% [1][2]. Si tratta del terzo rialzo deliberato nel corso del 2026 dall'istituto centrale nipponico per arginare la crescita dell'inflazione, un ritmo di stretta monetaria che non si registrava a Tokyo dal 1989 [1][2].",
+      "published_window": "Ultime 24h (18/12/2026 mattina)",
+      "location": {
+        "name": "Tokyo",
+        "country": "Giappone",
+        "lat": 35.6762,
+        "lng": 139.6503
+      },
+      "context_box": {
+        "place_context": "La sede centrale della Bank of Japan a Chūō, Tokyo, è l'epicentro delle decisioni monetarie della terza/quarta economia mondiale.",
+        "key_figures": [
+          {
+            "name": "Kazuo Ueda",
+            "role": "Governatore della Banca del Giappone",
+            "brief_bio": "Economista e accademico alla guida della BoJ dal 2023, fautore del graduale superamento dei tassi negativi e del controllo della curva dei rendimenti."
+          }
+        ],
+        "politics_and_bias": "La mossa ha registrato due voti contrari nel comitato di politica monetaria ma era attesa dai mercati, riflettendo la volontà di stabilizzare lo yen e rafforzare il potere d'acquisto dei salari reali.",
+        "acronyms": [
+          {
+            "term": "BoJ",
+            "meaning": "Bank of Japan - la banca centrale del Giappone."
+          },
+          {
+            "term": "CPI",
+            "meaning": "Consumer Price Index - Indice dei prezzi al consumo."
+          }
+        ],
+        "background": "Per quasi tre decenni il Giappone ha mantenuto tassi d'interesse prossimi allo zero o negativi per battere la deflazione storica. L'aumento dei costi delle materie prime e dei salari ha spinto la banca centrale verso una normalizzazione prolungata."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "The Japan Times / Reuters",
+          "title": "Bank of Japan takes rates to a 31-year high",
+          "url": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-rate-hike-december-2026/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "SoldiOnline / ANSA",
+          "title": "BoJ porta i tassi all'1,50%: perché è un livello che mancava dal 1995",
+          "url": "https://www.soldionline.it/notizie/economia-politica/boj-tassi-interesse-dicembre-2026",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "india-tragedia-miniera-bengala-asansol",
+      "category": "sotto_riportata",
+      "title": "India, sale ad almeno 36 morti il bilancio dell'esplosione nella miniera in Bengala",
+      "summary": "Nelle ultime 24 ore le squadre di soccorso hanno individuato ulteriori corpi all'interno della miniera di carbone Chinakuri ad Asansol, portando il bilancio delle vittime accertate a 36 morti [1][2]. Le operazioni sotterranee procedono a oltre 2.900 metri di profondità in condizioni estreme a causa della concentrazione di gas metano e monossido di carbonio [1][2].",
+      "published_window": "Ultime 24h (17/12/2026 – 18/12/2026)",
+      "location": {
+        "name": "Asansol",
+        "country": "India",
+        "lat": 23.6889,
+        "lng": 86.9661
+      },
+      "context_box": {
+        "place_context": "Asansol, nel distretto di Paschim Bardhaman (Bengala Occidentale), è uno dei maggiori centri di estrazione mineraria del carbone dell'India.",
+        "key_figures": [
+          {
+            "name": "Narendra Modi",
+            "role": "Primo Ministro dell'India",
+            "brief_bio": "Capo del Governo indiano, ha convocato una riunione straordinaria per coordinare i soccorsi statali e federali."
+          }
+        ],
+        "politics_and_bias": "L'incidente ha riacceso le polemiche degli organismi sindacali sui protocolli di sicurezza e sulla manutenzione dei condotti di ventilazione nelle miniere statali gestite da Eastern Coalfields Limited.",
+        "acronyms": [
+          {
+            "term": "ECL",
+            "meaning": "Eastern Coalfields Limited - sussidiaria della statale Coal India Limited."
+          },
+          {
+            "term": "NDRF",
+            "meaning": "National Disaster Response Force - forza nazionale indiana di risposta alle calamità."
+          }
+        ],
+        "background": "L'esplosione originaria si è verificata il 13 dicembre per un accumulo improprio di miscela gassosa underground. Le difficoltà di ventilazione e il pericolo di esplosioni secondarie hanno rallentato la bonifica dei cunicoli più profondi."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "The Hindu",
+          "title": "Bengal mine explosion: Search and rescue operation continues underground",
+          "url": "https://www.thehindu.com/news/national/bengal-mine-explosion-updates-december-18-2026/article69831920.ece",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "ANI News / PTI",
+          "title": "Asansol coal mine tragedy: PM Modi reviews rescue operations",
+          "url": "https://www.aninews.in/news/national/general-news/asansol-coal-mine-tragedy-death-toll-rises20261218090000/",
+          "language": "en"
+        }
+      ]
+    }
+  ]
+}

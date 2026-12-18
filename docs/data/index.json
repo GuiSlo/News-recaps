@@ -1,8 +1,14 @@
 {
-  "updated_at": "2026-12-17T06:21:46+01:00",
-  "latest_daily": "2026-12-17",
+  "updated_at": "2026-12-18T06:21:19+01:00",
+  "latest_daily": "2026-12-18",
   "latest_weekly": "2026-12-13",
   "daily": [
+    {
+      "date": "2026-12-18",
+      "path": "data/daily/2026-12-18.json",
+      "summary": "La rassegna delle ultime 24 ore vede al centro l'inconsueta tensione istituzionale negli Stati Uniti con lo scavalcamento del veto presidenziale sui file Epstein, le decisioni storiche di politica monetaria in Giappone e gli sviluppi sulla governance economica e diplomatica italiana.",
+      "count": 6
+    },
     {
       "date": "2026-12-17",
       "path": "data/daily/2026-12-17.json",
