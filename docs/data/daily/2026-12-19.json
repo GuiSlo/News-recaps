@@ -1,0 +1,308 @@
+{
+  "date": "2026-12-19",
+  "confirmed_date_banner": "Data confermata: 19/12/2026. Solo notizie 18/12/2026 – 19/12/2026.",
+  "edition_summary": "La rassegna di oggi evidenzia importanti sviluppi istituzionali in Italia con i progressi sulla Legge di Bilancio, decisioni giudiziarie di peso negli USA in materia migratoria e sfide sanitarie e giudiziarie sotto-riportate in Africa e Sud America.",
+  "generated_at": "2026-12-19T06:21:30+01:00",
+  "model": "gemini-3.5-flash",
+  "events": [
+    {
+      "id": "italia-manovra-quota-64-precari-2026",
+      "category": "italia",
+      "title": "Manovra: ok a Quota 64 e alla stabilizzazione dei precari della ricerca",
+      "summary": "La commissione Bilancio della Camera ha dato il via libera all'emendamento sul pensionamento anticipato sperimentale Quota 64 per il 2027. Approvata inoltre la misura per la stabilizzazione dei precari del CNR e degli altri enti di ricerca finanziata con i fondi parlamentari.",
+      "published_window": "Ultime 24h (19/12/2026 mattina)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.8919,
+        "lng": 12.5113
+      },
+      "context_box": {
+        "place_context": "Roma ospita la Camera dei Deputati, impegnata nella sessione di approvazione della manovra economica statale.",
+        "key_figures": [
+          {
+            "name": "Marco Grimaldi",
+            "role": "Deputato AVS",
+            "brief_bio": "Parlamentare italiano tra i sostenitori delle risorse per la stabilizzazione dei ricercatori."
+          },
+          {
+            "name": "Maurizio Leo",
+            "role": "Vice Ministro dell'Economia e delle Finanze",
+            "brief_bio": "Esponente di governo incaricato di seguire l'iter del disegno di legge di bilancio."
+          }
+        ],
+        "politics_and_bias": "Le trattative in commissione riflettono il bilanciamento tra il rigore di spesa dell'esecutivo e le aperture alle istanze delle opposizioni parlamentari.",
+        "acronyms": [
+          {
+            "term": "CNR",
+            "meaning": "Consiglio Nazionale delle Ricerche, il più grande ente pubblico di ricerca scientifica in Italia."
+          },
+          {
+            "term": "AVS",
+            "meaning": "Alleanza Verdi e Sinistra, gruppo parlamentare d'opposizione."
+          }
+        ],
+        "background": "L'approvazione del pacchetto emendamenti alla Camera rappresenta il passaggio chiave prima dell'approdo definitivo del testo della legge finanziaria per l'anno 2027 in aula."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "EspansioneTV / ANSA",
+          "title": "Manovra: ok commissione a Quota 64, in via sperimentale da maggio 2027",
+          "url": "https://www.espansionetv.it/2026/12/19/manovra-ok-commissione-a-quota-64/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "SoldiOnline / ANSA",
+          "title": "Precari della ricerca: arriva l'ok alla stabilizzazione",
+          "url": "https://www.soldionline.it/notizie/economia/precari-ricerca-manovra-2026",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "italia-lampedusa-naufragio-rapporto-media-2026",
+      "category": "italia",
+      "title": "Lampedusa: naufragio al largo dell'isola causa 15 vittime tra i migranti",
+      "summary": "Un barcone salpato dalla Libia si è ribaltato nei pressi di Lampedusa provocando la morte di 15 persone, tra cui sette bambini. L'evento si colloca nel contesto della presentazione del XIV Rapporto 'Carta di Roma' sulla rappresentazione mediatica del fenomeno migratorio.",
+      "published_window": "Ultime 24h (18/12/2026 sera – 19/12/2026)",
+      "location": {
+        "name": "Lampedusa",
+        "country": "Italia",
+        "lat": 35.5017,
+        "lng": 12.6043
+      },
+      "context_box": {
+        "place_context": "Lampedusa costituisce l'avamposto insulare italiano più esposto lungo la rotta del Mediterraneo centrale.",
+        "key_figures": [
+          {
+            "name": "Giuseppe Milazzo",
+            "role": "Curatore del XIV Rapporto Carta di Roma",
+            "brief_bio": "Ricercatore dell'Osservatorio di Pavia specializzato nell'analisi del discorso mediatico sulle migrazioni."
+          }
+        ],
+        "politics_and_bias": "Il tema della gestione dei flussi migratori divide la politica tra approcci di sicurezza e soccorso umanitario nel Mediterraneo.",
+        "acronyms": [
+          {
+            "term": "ANSA",
+            "meaning": "Agenzia Nazionale Stampa Associata, primaria agenzia di informazione italiana."
+          }
+        ],
+        "background": "Nonostante l'abbassamento del numero complessivo di traversate registrato nel corso del 2026, le rotte marittime dal Nord Africa continuano a presentare elevati rischi per le imbarcazioni di fortuna."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Il Fatto Quotidiano",
+          "title": "Lampedusa, altro naufragio: morti 7 bimbi e 8 donne",
+          "url": "https://www.ilfattoquotidiano.it/2026/12/19/lampedusa-naufragio-migranti/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "L'Adige / ANSA",
+          "title": "Meno sbarchi di migranti nel 2026, ma media più allarmisti",
+          "url": "https://www.ladige.it/news/cronaca/2026/12/18/rapporto-carta-di-roma-migranti-2026",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "esteri-usa-guantanamo-migranti-blocco-2026",
+      "category": "esteri",
+      "title": "USA: Giudice federale vieta l'uso di Guantanamo per la detenzione di migranti",
+      "summary": "Una sentenza della Corte Distrettuale di Washington ha stabilito che l'amministrazione statunitense non possiede l'autorità legale per detenere gli immigrati in attesa di espulsione presso la base di Guantanamo. Il magistrato ha chiarito che i poteri di custodia preventiva si fermano ai confini nazionali degli Stati Uniti.",
+      "published_window": "Ultime 24h (19/12/2026)",
+      "location": {
+        "name": "Washington D.C.",
+        "country": "Stati Uniti",
+        "lat": 38.9072,
+        "lng": -77.0369
+      },
+      "context_box": {
+        "place_context": "La capitale federale statunitense è la sede della Corte Distrettuale che esamina i ricorsi costituzionali contro i decreti governativi.",
+        "key_figures": [
+          {
+            "name": "Sparkle Sooknanan",
+            "role": "Giudice Federale USA",
+            "brief_bio": "Magistrato della Corte Distrettuale di Washington D.C., autrice del pronunciamento contro il Dipartimento di Sicurezza Interna."
+          }
+        ],
+        "politics_and_bias": "Le strategie sull'immigrazione governative affrontano un costante vaglio di legalità da parte della magistratura federale indipendente.",
+        "acronyms": [
+          {
+            "term": "DHS",
+            "meaning": "Department of Homeland Security, il Ministero della Sicurezza Interna degli Stati Uniti."
+          }
+        ],
+        "background": "L'amministrazione americana intendeva sfruttare la base navale a Cuba per allestire centri d'accoglienza ed espulsione extra-territoriali, misura ora bloccata dall'azione legale promossa dai difensori dei diritti civili."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Al Jazeera",
+          "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
+          "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-guantanamo-migrant-detention",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Reuters / US Law Reports",
+          "title": "Federal Court rules against extraterritorial immigration detention in Guantanamo",
+          "url": "https://www.reuters.com/world/us/guantanamo-migrant-ruling-2026-12-19/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "esteri-singapore-caccia-f35b-rollout-2026",
+      "category": "esteri",
+      "title": "Singapore presenta il suo primo caccia stealth F-35B negli Stati Uniti",
+      "summary": "La Republic of Singapore Air Force ha svelato ufficialmente il suo primo velivolo di quinta generazione F-35B negli stabilimenti di Fort Worth. L'acquisizione rientra nei piani di ammodernamento della difesa aerea e rafforza l'alleanza militare di Singapore con gli USA.",
+      "published_window": "Ultime 24h (19/12/2026)",
+      "location": {
+        "name": "Fort Worth",
+        "country": "Stati Uniti",
+        "lat": 32.7555,
+        "lng": -97.3308
+      },
+      "context_box": {
+        "place_context": "Fort Worth in Texas accoglie il principale polo aerospaziale della Lockheed Martin per la fabbricazione di caccia avanzati.",
+        "key_figures": [
+          {
+            "name": "Kelvin Fan",
+            "role": "Capo di Stato Maggiore dell'Aeronautica di Singapore",
+            "brief_bio": "Maggiore Generale a capo della RSAF, presente alla cerimonia formale di roll-out dell'aereo."
+          }
+        ],
+        "politics_and_bias": "Singapore mantiene la neutralità diplomatica nella regione Indo-Pacifica pur incrementando la cooperazione tecnologico-militare con gli Stati Uniti.",
+        "acronyms": [
+          {
+            "term": "RSAF",
+            "meaning": "Republic of Singapore Air Force, l'aeronautica militare di Singapore."
+          },
+          {
+            "term": "USAF",
+            "meaning": "United States Air Force, le forze aeree degli Stati Uniti."
+          }
+        ],
+        "background": "Il programma F-35 per Singapore prevede la consegna progressiva delle unità destinate all'addestramento dei piloti negli USA prima del dispiegamento operativo nella città-stato nel 2027."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Ministry of Defence Singapore",
+          "title": "RSAF Rolls Out First F-35B Fighter Aircraft",
+          "url": "https://www.mindef.gov.sg/web/portal/mindef/news-and-events/latest-releases/article-detail/2026/December/19dec26_nr",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Defense News",
+          "title": "Singapore unveils its first F-35B jet in Texas rollout ceremony",
+          "url": "https://www.defensenews.com/air/2026/12/19/singapore-f35b-rollout-texas/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "sotto_riportata-rdc-ebola-avanzata-2026",
+      "category": "sotto_riportata",
+      "title": "RDC: L'epidemia di Ebola si avvicina minacciosamente ai centri urbani",
+      "summary": "Gli operatori sanitari nella Repubblica Democratica del Congo segnalano gravi ostacoli nella prevenzione e nel contenimento del virus Ebola. Il focolaio epidemico sta progressivamente muovendosi verso aree urbane ad alta densità che contano milioni di abitanti.",
+      "published_window": "Ultime 24h (18/12/2026 – 19/12/2026)",
+      "location": {
+        "name": "Kinshasa",
+        "country": "Repubblica Democratica del Congo",
+        "lat": -4.4419,
+        "lng": 15.2663
+      },
+      "context_box": {
+        "place_context": "Kinshasa è la capitale della RDC e rappresenta il principale snodo demografico ed economico dell'intera regione centrale africana.",
+        "key_figures": [
+          {
+            "name": "Tedros Adhanom Ghebreyesus",
+            "role": "Direttore Generale dell'OMS",
+            "brief_bio": "Dirigente responsabile del monitoraggio delle emergenze sanitarie internazionali."
+          }
+        ],
+        "politics_and_bias": "Le epidemie nell'Africa subsahariana affrontano problemi cronici di sottovalutazione mediatica e carenza di fondi internazionali tempestivi.",
+        "acronyms": [
+          {
+            "term": "OMS",
+            "meaning": "Organizzazione Mondiale della Sanità, agenzia dell'ONU per la salute pubblica."
+          },
+          {
+            "term": "RDC",
+            "meaning": "Repubblica Democratica del Congo."
+          }
+        ],
+        "background": "Il Paese combatte da anni la ricorrenza del virus Ebola. L'avanzare del contagio verso le megalopoli rischia di sovraccaricare il sistema sanitario ed esige una risposta globale immediata."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "PBS News Hour",
+          "title": "Health officials in Congo face steep hurdles to containing Ebola outbreak",
+          "url": "https://www.pbs.org/newshour/show/december-18-2026-pbs-newshour-full-episode",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "WHO Africa Bulletin",
+          "title": "Ebola situation report in the Democratic Republic of Congo",
+          "url": "https://www.afro.who.int/news/ebola-rdc-update-december-2026",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "sotto_riportata-cile-condanna-pompieri-incendi-2026",
+      "category": "sotto_riportata",
+      "title": "Cile: Condannati sette vigili del fuoco per gli incendi del 2024 a Valparaíso",
+      "summary": "La corte giudiziaria cilena ha emesso condanne penali nei confronti di sette vigili del fuoco riconosciuti colpevoli per l'innesco dei devastanti roghi boschivi del 2024. Le perizie processuali hanno confermato la volontarietà e la premeditazione nelle azioni degli imputati.",
+      "published_window": "Ultime 24h (19/12/2026)",
+      "location": {
+        "name": "Valparaíso",
+        "country": "Cile",
+        "lat": -33.0472,
+        "lng": -71.6127
+      },
+      "context_box": {
+        "place_context": "Valparaíso è una storica città costiera circondata da colline particolarmente soggette a incendi nei mesi estivi austrati.",
+        "key_figures": [
+          {
+            "name": "Gabriel Boric",
+            "role": "Presidente del Cile",
+            "brief_bio": "Capo dello Stato cileno insediatosi con la promessa di riformare la sicurezza ambientale del Paese."
+          }
+        ],
+        "politics_and_bias": "La sentenza mette a nudo criticità strutturali nell'organizzazione dei corpi di emergenza volontaria in America Latina.",
+        "acronyms": [
+          {
+            "term": "CONAF",
+            "meaning": "Corporación Nacional Forestal, l'autorità forestale pubblica del Cile."
+          }
+        ],
+        "background": "Gli incendi del febbraio 2024 causarono la perdita di oltre 130 vite e la distruzione di interi quartieri a Valparaíso, segnando una delle maggiori catastrofi naturali della storia recente del Cile."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Radio Più",
+          "title": "In Cile condannati sette pompieri per gli incendi del 2024",
+          "url": "https://www.radiopiu.net/rassegna-stampa-19-dicembre-2026/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Prensa Latina / Reuters",
+          "title": "Chilean court sentences firefighters over lethal 2024 forest fires",
+          "url": "https://www.prensa-latina.cu/2026/12/19/chile-valparaiso-fires-sentencing",
+          "language": "en"
+        }
+      ]
+    }
+  ]
+}
