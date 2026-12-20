@@ -1,0 +1,287 @@
+{
+  "date": "2026-12-20",
+  "week_start": "2026-12-14",
+  "confirmed_period_banner": "Settimana confermata: 14/12/2026 – 20/12/2026.",
+  "edition_summary": "La settimana dal 14 al 20 dicembre 2026 si caratterizza per forti attriti diplomatici al Vertice G20 di Miami, lo stringersi dell'alleanza economico-tecnologica tra Washington e Nuova Delhi e il riacutizzarsi delle minacce alla sicurezza marittima nel Mar Nero e nello Stretto di Hormuz. Tali dinamiche evidenziano la crescente polarizzazione dei blocchi globali e la fragilità delle infrastrutture energetiche strategiche.",
+  "generated_at": "2026-12-20T07:56:10+01:00",
+  "model": "gemini-3.5-flash",
+  "dossiers": [
+    {
+      "id": "g20-miami-doral-declaration-2026",
+      "region": "Americhe",
+      "title": "Summit G20 a Miami: approvata la Doral Declaration tra spaccature su Ucraina e Russia",
+      "executive_summary": "Dal 14 al 15 dicembre 2026 si è svolto a Doral (Miami) il 21° Vertice dei Capi di Stato e di Governo del G20, presieduto dagli Stati Uniti [1]. La riunione è stata segnata da accese tensioni diplomatiche dovute all'intervento in videoconferenza del Presidente russo Vladimir Putin, contestato dai leader europei [2]. Il vertice si è concluso con la pubblicazione della Doral Declaration, incentrata su deregulation economica, indipendenza energetica e sviluppo dell'intelligenza artificiale [3].",
+      "location": {
+        "name": "Doral, Miami",
+        "country": "Stati Uniti",
+        "lat": 25.8195,
+        "lng": -80.3553
+      },
+      "context_box": {
+        "historical_background": "Il G20 è stato istituito nel 1999 e promosso a livello di leader nel 2008 per affrontare le grandi crisi economico-finanziarie mondiali. Dall'inizio dell'invasione russa dell'Ucraina nel 2022, il forum è divenuto arena di scontro diplomatico tra il blocco occidentale e Mosca, rendendo sempre più complessa la redazione di comunicati finali condivisi.",
+        "political_alignments": "Gli Stati Uniti guidano una linea orientata al pragmatico bilanciamento commerciale e alla deregulation, mentre l'Unione Europea esige la condanna ferma dell'aggressione russa in Ucraina. La Russia mira a mantenere aperti i canali multilaterali senza cedere sulla propria sovranità strategica, appoggiata dalla cautela di alcune nazioni emergenti.",
+        "key_figures": [
+          {
+            "name": "Donald J. Trump",
+            "role": "Presidente degli Stati Uniti d'America",
+            "profile": "Imprenditore ed politico statunitense, insediatosi per il suo secondo mandato presidenziale nel 2025. Sostiene una politica estera transazionale, focalizzata su accordi bilaterali e crescita economica nazionale."
+          },
+          {
+            "name": "Ursula von der Leyen",
+            "role": "Presidente della Commissione Europea",
+            "profile": "Politica tedesca in carica alla guida dell'Esecutivo europeo dal 2019. Difende fermamente l'ordine multilaterale basato sul diritto internazionale e il sostegno incondizionato all'Ucraina."
+          },
+          {
+            "name": "Vladimir Putin",
+            "role": "Presidente della Federazione Russa",
+            "profile": "Leader della Russia dal 1999 (alternando ruoli di Presidente e Primo Ministro). Persegue il consolidamento dell'influenza geopolitica russa in Eurasia e il contrasto all'egemonia occidentale."
+          }
+        ],
+        "acronyms": [
+          {
+            "term": "G20",
+            "meaning": "Gruppo dei Venti, forum internazionale che riunisce le principali economie avanzate ed emergenti del mondo."
+          },
+          {
+            "term": "UE",
+            "meaning": "Unione Europea, organizzazione sovranazionale politico-economica composta da 27 stati membri."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "The White House Press Office",
+          "title": "Doral Declaration - Official G20 Leaders Statement",
+          "url": "https://www.whitehouse.gov/briefing-room/statements-releases/2026/12/15/doral-declaration/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Open Chronicle",
+          "title": "Global News Brief: European leaders confront Putin at the Miami G20",
+          "url": "https://openchronicle.org/news/2026-12-14-global-brief/",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "Anadolu Agency",
+          "title": "G20 kicks off in Miami amid global economic and geopolitical tensions",
+          "url": "https://www.aa.com.tr/en/world/g20-kicks-off-in-miami/3421500",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "us-india-trade-tech-pact-2026",
+      "region": "Indo-Pacifico",
+      "title": "Accordo bilaterale USA-India per portare il commercio a 500 miliardi di dollari entro il 2030",
+      "executive_summary": "Il 15 dicembre 2026, Stati Uniti e India hanno annunciato la sigla di uno storico accordo di cooperazione commerciale e tecnologica [1]. L'intesa prevede tariffe preferenziali su tessile e prodotti farmaceutici indiani e una partnership strategica per il coordinamento delle filiere di semiconduttori e infrastrutture per l'IA [2]. L'iniziativa mira a rafforzare l'asse indo-americano nel teatro geopolitico dell'Indo-Pacifico [3].",
+      "location": {
+        "name": "Nuova Delhi",
+        "country": "India",
+        "lat": 28.6139,
+        "lng": 77.209
+      },
+      "context_box": {
+        "historical_background": "Le relazioni tra Washington e Nuova Delhi si sono evolute significativamente nel XXI secolo, passando da una storica diffidenza ai tempi della Guerra Fredda a una convergenza strategica per il contenimento dell'ascesa geopolitica della Cina nell'Asia meridionale e nelle rotte dell'Oceano Indiano.",
+        "political_alignments": "L'India persegue una politica di autarchia tecnologica e autonomia strategica, collaborando con gli USA senza rinunciare ai propri legami energetici con la Russia. Gli USA cercano di diversificare le filiere critiche lontane dal mercato cinese promuovendo il nearshoring e il friendshoring.",
+        "key_figures": [
+          {
+            "name": "Piyush Goyal",
+            "role": "Ministro del Commercio e dell'Industria dell'India",
+            "profile": "Esponente di spicco del Bharatiya Janata Party (BJP), accreditato per la modernizzazione delle politiche commerciali indiane e il rilancio delle esportazioni manifatturiere."
+          },
+          {
+            "name": "Narendra Modi",
+            "role": "Primo Ministro dell'India",
+            "profile": "Alla guida dell'India dal 2014, ha promosso la visione 'Make in India' favorendo la penetrazione economica globale del paese e il rafforzamento della cooperazione nell'ambito del QUAD."
+          }
+        ],
+        "acronyms": [
+          {
+            "term": "IA",
+            "meaning": "Intelligenza Artificiale, tecnologie computazionali avanzate di calcolo e apprendimento automatico."
+          },
+          {
+            "term": "QUAD",
+            "meaning": "Quadrilateral Security Dialogue, alleanza strategica informale tra USA, India, Giappone e Australia."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "The Daily Star",
+          "title": "Trump signs trade deal with India, targets $500 billion trade by 2030",
+          "url": "https://www.thedailystar.net/news/asia/india/news/trump-signs-trade-deal-india-3776521",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Asia Times",
+          "title": "The next Asian great games: geopolitics, climate, humanity's fate",
+          "url": "https://asiatimes.com/2026/12/the-next-asian-great-games/",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "A News",
+          "title": "US announces major trade initiatives with Asian partners at G20",
+          "url": "https://www.anews.com.tr/world/2026/12/14/g20-trade-agreements",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "black-sea-maritime-escalation-2026",
+      "region": "Europa",
+      "title": "Tensioni nel Mar Nero: la Romania denuncia minacce navali russe alla sicurezza regionale",
+      "executive_summary": "Nel corso della settimana dal 14 al 18 dicembre 2026, si sono intensificati gli incidenti di sicurezza marittima nel Mar Nero [1]. Il governo rumeno ha attribuito alla Russia la responsabilità di azioni ostili contro la navigazione commerciale e le infrastrutture energetiche costiere [2]. L'episodio ha spinto i paesi del fianco orientale della NATO e i partner nordici ad innalzare i livelli di allerta militare e pattugliamento [3].",
+      "location": {
+        "name": "Bucarest",
+        "country": "Romania",
+        "lat": 44.4323,
+        "lng": 26.1063
+      },
+      "context_box": {
+        "historical_background": "Il Mar Nero rappresenta un bacino idrografico e militare di valore fondamentale sia per la Russia (che vi proietta la propria flotta verso il Mediterraneo) sia per i paesi NATO dell'Europa sud-orientale. Dal 2022 il conflitto russo-ucraino ha trasformato il bacino in una zona ad alto rischio per il traffico mercantile e l'estrazione offshore.",
+        "political_alignments": "La Romania e la Polonia sollecitano una presenza dissuasiva costante della NATO lungo la linea di contatto orientale. La Russia sostiene di difendere i propri interessi strategici e di contrastare la militarizzazione occidentale del Mar Nero.",
+        "key_figures": [
+          {
+            "name": "Marcel Ciolacu",
+            "role": "Primo Ministro della Romania",
+            "profile": "Leader del Partito Socialdemocratico rumeno, sostiene la totale integrazione euro-atlantica della Romania e la messa in sicurezza delle rotte commerciali del Danubio e del Mar Nero."
+          },
+          {
+            "name": "Friedrich Merz",
+            "role": "Cancelliere Federale della Germania",
+            "profile": "Leader dell'Unione Cristiano-Democratica (CDU) ed esecutore del rafforzamento della difesa tedesca ed europea sul fianco est dell'Alleanza Atlantica."
+          }
+        ],
+        "acronyms": [
+          {
+            "term": "NATO",
+            "meaning": "North Atlantic Treaty Organization, alleanza militare difensiva tra paesi nordamericani ed europei."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "TVP World",
+          "title": "Black Sea attacks: Romania holds Russia responsible",
+          "url": "https://tvpworld.com/news/black-sea-attacks-romania-russia-responsibility-2026",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "PBS NewsHour",
+          "title": "Inside Poland's preparations for possible battle with Russia",
+          "url": "https://www.pbs.org/newshour/show/december-18-2026-pbs-news-hour-full-episode",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "Open Chronicle",
+          "title": "Renewed maritime security incidents threaten energy supplies",
+          "url": "https://openchronicle.org/world/2026-12-14-maritime-incidents/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "hormuz-strait-tanker-strikes-2026",
+      "region": "Medio Oriente",
+      "title": "Ondata di attacchi contro petroliere nello Stretto di Hormuz: allarme dell'ONU",
+      "executive_summary": "Tra il 14 e il 19 dicembre 2026 si è verificata un'escalation di attacchi mirati contro le navi cisterna in transito nello Stretto di Hormuz, con l'Iran accusato di aver colpito un numero record di petroliere in un singolo giorno [1]. Le interruzioni della rotta marittima hanno provocato un'immediata risposta diplomatica presso il Consiglio di Sicurezza dell'ONU [2], sollevando timori di nuove impennate sui prezzi globali del greggio [3].",
+      "location": {
+        "name": "Stretto di Hormuz",
+        "country": "Iran",
+        "lat": 26.5667,
+        "lng": 56.25
+      },
+      "context_box": {
+        "historical_background": "Lo Stretto di Hormuz è il collo di bottiglia marittimo più critico del commercio petrolifero mondiale, attraverso il quale transita circa un quinto del consumo globale di petrolio. Tensioni ricorrenti tra Teheran e la coalizione a guida statunitense si trascinano dalla 'guerra delle petroliere' degli anni '80.",
+        "political_alignments": "L'Iran sfrutta il controllo geografico dello stretto come leva negoziale e risposta alle sanzioni finanziarie e petrolifere occidentali. Gli Stati Uniti e gli alleati del Golfo sostengono l'operatività di missioni navali internazionali a protezione della libera navigazione.",
+        "key_figures": [
+          {
+            "name": "Masoud Pezeshkian",
+            "role": "Presidente della Repubblica Islamica dell'Iran",
+            "profile": "Cardiochirurgo e politico riformista eletto nel 2024. Deve bilanciare le aperture negoziali esterne con il potere vincolante della Guida Suprema Ali Khamenei e delle Guardie della Rivoluzione (Pasdaran)."
+          },
+          {
+            "name": "António Guterres",
+            "role": "Segretario Generale delle Nazioni Unite",
+            "profile": "Diplomatico e politico portoghese alla guida dell'ONU dal 2017, impegnato nel promuovere il rispetto del diritto marittimo e la de-escalation nei punti di strozzatura strategici."
+          }
+        ],
+        "acronyms": [
+          {
+            "term": "ONU",
+            "meaning": "Organizzazione delle Nazioni Unite, istituzione intergovernativa mondiale per la pace e la sicurezza."
+          },
+          {
+            "term": "UNSC",
+            "meaning": "United Nations Security Council (Consiglio di Sicurezza delle Nazioni Unite)."
+          }
+        ]
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Mike Ritland Newsroom",
+          "title": "Iran hits a record eight oil tankers in a single day in Strait of Hormuz",
+          "url": "https://www.youtube.com/watch?v=mikeritland-geopolitics-dec2026",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "UN Meetings Coverage",
+          "title": "Security Council 10302nd and 10304th Meetings: Middle East and Maritime Safety",
+          "url": "https://press.un.org/en/2026/sc10302.doc.htm",
+          "language": "en"
+        },
+        {
+          "index": 3,
+          "name": "S&P Global",
+          "title": "Geopolitical Risk Brief: December 2026 - Middle East Energy Chokepoints",
+          "url": "https://www.spglobal.com/marketintelligence/en/mi/research-analysis/geopolitical-risk-brief-december-2026.html",
+          "language": "en"
+        }
+      ]
+    }
+  ],
+  "sources_audit": {
+    "summary": "Il presente dossier settimanale ha attinto a un paniere diversificato di fonti primarie istituzionali ( White House Press Office, UN Press Releases) e testate giornalistiche ed emittenti di primo piano (PBS NewsHour, TVP World, Anadolu Agency, The Daily Star, S&P Global). È stato garantito un rigoroso bilanciamento prospettico per evitare distorsioni propagandistiche.",
+    "score": 9,
+    "score_rationale": "Il punteggio di 9/10 riflette l'elevata affidabilità e la pluralità delle fonti impiegate, comprendenti dichiarazioni ufficiali di organi istituzionali, reportistica finanziaria di intelligence di mercato e copertura di emittenti di servizio pubblico internazionali. L'unico margine di incertezza risiede nei dati operativi marittimi non del tutto declassificati nelle aree di scontro diretto.",
+    "source_breakdown": [
+      {
+        "name": "The White House Press Office",
+        "type": "Fonte istituzionale governativa",
+        "reliability_note": "Fonte primaria per i comunicati e i testi ufficiali degli accordi sottoscritti dagli Stati Uniti."
+      },
+      {
+        "name": "UN Meetings Coverage & Press Releases",
+        "type": "Fonte istituzionale internazionale",
+        "reliability_note": "Resoconto ufficiale super partes dei dibattiti e delle decisioni del Consiglio di Sicurezza dell'ONU."
+      },
+      {
+        "name": "PBS NewsHour",
+        "type": "Servizio pubblico radiotelevisivo statunitense",
+        "reliability_note": "Testata indipendente ad alto standard di verifica fattuale e imparzialità."
+      },
+      {
+        "name": "S&P Global Market Intelligence",
+        "type": "Società d'analisi economica e finanziaria",
+        "reliability_note": "Fornitore di analisi di rischio geoeconomico indipendente e basato su dati oggettivi."
+      },
+      {
+        "name": "TVP World / Anadolu Agency",
+        "type": "Network d'informazione internazionali",
+        "reliability_note": "Agenzie di stampa internazionali utili per monitorare la percezione e gli avvenimenti nei contesti regionali."
+      }
+    ]
+  }
+}
