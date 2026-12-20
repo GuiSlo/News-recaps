@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-20",
+  "confirmed_date_banner": "Data confermata: 20/12/2026. Solo notizie 19/12/2026 – 20/12/2026.",
+  "edition_summary": "La rassegna del 20 dicembre 2026 evidenzia l'inasprirsi della sicurezza marittima nel Mar Nero e la svolta parlamentare sulla Manovra di Bilancio in Italia, affiancata dal drammatico naufragio a Lampedusa. Sul piano internazionale si registrano le nuove forniture militari USA a Israele, l'avvio delle indagini sul sabotaggio in Serbia e l'iniziativa climatica nel Bangsamoro.",
+  "generated_at": "2026-12-20T06:21:24+01:00",
+  "model": "gemini-3.5-flash",
+  "events": [
+    {
+      "id": "lampedusa-naufragio-cala-maluk-2026",
+      "category": "italia",
+      "title": "Lampedusa, sale a 19 il bilancio delle vittime del naufragio di Cala Maluk",
+      "summary": "Nelle ultime 24 ore il bilancio delle vittime del naufragio avvenuto sugli scogli di Cala Maluk a Lampedusa è salito a 19 morti accertati, tra cui 9 bambini, a fronte di 32 superstiti tratti in salvo [1]. La tragedia ha innescato un forte scontro politico sui protocolli di soccorso e sulle operazioni dei velivoli Frontex nell'area [2].",
+      "published_window": "Ultime 24h (19/12/2026 pomeriggio – 20/12/2026 mattina)",
+      "location": {
+        "name": "Lampedusa",
+        "country": "Italia",
+        "lat": 35.5061,
+        "lng": 12.6075
+      },
+      "context_box": {
+        "place_context": "Lampedusa costituisce il punto di approdo europeo più meridionale lungo la rotta migratoria del Mediterraneo centrale.",
+        "key_figures": [
+          {
+            "name": "Matteo Piantedosi",
+            "role": "Ministro dell'Interno",
+            "brief_bio": "Titolare del dicastero dell'Interno del governo italiano, recatosi sull'isola per un vertice di sicurezza."
+          },
+          {
+            "name": "Matteo Zuppi",
+            "role": "Cardinale e Presidente della CEI",
+            "brief_bio": "Presidente della Conferenza Episcopale Italiana, intervenuto con un appello sul dovere morale del soccorso marittimo."
+          }
+        ],
+        "politics_and_bias": "Le opposizioni parlamentari sollecitano chiarimenti sull'efficienza della catena dei soccorsi, mentre la maggioranza ribadisce la responsabilità primaria delle reti illegali di trafficanti.",
+        "acronyms": [
+          {
+            "term": "CEI",
+            "meaning": "Conferenza Episcopale Italiana, l'organismo che riunisce i vescovi della Chiesa cattolica in Italia."
+          },
+          {
+            "term": "FRONTEX",
+            "meaning": "Agenzia europea della guardia di frontiera e costiera."
+          }
+        ],
+        "background": "L'imbarcazione, partita dalle coste nordafricane con oltre cinquanta migranti a bordo, si è infranta sulla scogliera a causa del mare agitato e dell'assenza di comunicazioni tempestive."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Avvenire",
+          "title": "Diciannove lettere dell'alfabeto per i morti di Lampedusa. Le bare in fila, bufera su Piantedosi in visita",
+          "url": "https://www.avvenire.it/attualita/pagine/lampedusa-19-morti-naufragio",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Il Post",
+          "title": "Nel naufragio a Lampedusa sono morte almeno 19 persone",
+          "url": "https://www.ilpost.it/2026/12/19/naufragio-lampedusa-19-morti/",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "italia-manovra-bilancio-commissione-aula-2026",
+      "category": "italia",
+      "title": "Manovra di Bilancio 2027: via libera in Commissione, il testo approda alla Camera",
+      "summary": "Al termine di una sessione maratona conclusasi il 19 dicembre, la Commissione Bilancio della Camera ha approvato il disegno di legge di Bilancio 2027 da circa 26 miliardi di euro [1]. Il provvedimento arriva in Aula il 20 dicembre per la discussione generale, in attesa della questione di fiducia calendarizzata per il 21 dicembre [2].",
+      "published_window": "Ultime 24h (19/12/2026 notte – 20/12/2026)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "context_box": {
+        "place_context": "Roma è la capitale d'Italia e sede di Palazzo Montecitorio, dove si svolgono i lavori dell'Assemblea della Camera.",
+        "key_figures": [
+          {
+            "name": "Giorgia Meloni",
+            "role": "Presidente del Consiglio dei Ministri",
+            "brief_bio": "Capo del governo italiano e leader della coalizione di centrodestra."
+          },
+          {
+            "name": "Giancarlo Giorgetti",
+            "role": "Ministro dell'Economia e delle Finanze",
+            "brief_bio": "Esponente della Lega responsabile dell'impostazione dei conti pubblici della manovra."
+          }
+        ],
+        "politics_and_bias": "Il governo difende la sostenibilità finanziaria e i correttivi sulle pensioni (Quota 64), mentre le opposizioni criticano gli interventi sulle concessioni idroelettriche e le norme fiscali.",
+        "acronyms": [
+          {
+            "term": "DDL",
+            "meaning": "Disegno di Legge, il testo normativo sottoposto all'esame del Parlamento."
+          },
+          {
+            "term": "MEF",
+            "meaning": "Ministero dell'Economia e delle Finanze."
+          }
+        ],
+        "background": "La legge di Bilancio definisce le entrate e le uscite dello Stato per l'anno 2027 e deve completare l'iter parlamentare entro il termine tassativo del 31 dicembre."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Sky TG24",
+          "title": "Tutte le novità sulla manovra, che domani arriva in Aula dopo una notte di scintille",
+          "url": "https://tg24.sky.it/politica/2026/12/17/manovra-calendario-aula-camera",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Fanpage.it",
+          "title": "Via libera alla Manovra nell'ultimo giorno in commissione Bilancio: domani il testo in Aula",
+          "url": "https://www.fanpage.it/politica/via-libera-alla-manovra-in-commissione-bilancio-domani-il-testo-in-aula/",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "romania-f16-abbattimento-drone-mar-nero-2026",
+      "category": "esteri",
+      "title": "La Romania abbatte un drone nel Mar Nero dopo gli attacchi ai mercantili",
+      "summary": "I caccia F-16 dell'Aeronautica militare rumena hanno intercettato e distrutto un drone nello spazio aereo sopra il Mar Nero [1]. L'operazione segue l'attacco subito il giorno precedente da tre navi commerciali dirette verso i porti del Danubio, per il quale il presidente rumeno ha accusato direttamente le forze russe [2].",
+      "published_window": "Ultime 24h (19/12/2026 pomeriggio – 20/12/2026)",
+      "location": {
+        "name": "Sulina (Mar Nero)",
+        "country": "Romania",
+        "lat": 45.1578,
+        "lng": 29.6547
+      },
+      "context_box": {
+        "place_context": "Il Canale di Sulina è l'arteria fluviale strategica che collega il Mar Nero al fiume Danubio, fondamentale per il transito delle merci verso l'Europa centrale.",
+        "key_figures": [
+          {
+            "name": "Nicușor Dan",
+            "role": "Presidente della Romania",
+            "brief_bio": "Capo dello Stato rumeno e vertice delle forze armate del Paese."
+          }
+        ],
+        "politics_and_bias": "La Romania, Stato membro della NATO, definisce gli attacchi un'escalation irresponsabile contro la navigazione civile, mentre Mosca rigetta l'addebito delle azioni di disturbo navale.",
+        "acronyms": [
+          {
+            "term": "NATO",
+            "meaning": "North Atlantic Treaty Organization, alleanza militare difensiva tra Paesi nordamericani ed europei."
+          }
+        ],
+        "background": "Dall'avvio del conflitto in Ucraina, le rotte commerciali marittime del Mar Nero rimangono soggette a droni suicidi, mine di derivazione ed incursioni aeree."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "The Defense Post",
+          "title": "Romanian F-16s Shoot Down Drone Over Black Sea",
+          "url": "https://thedefensepost.com/2026/12/19/romanian-f16-drone-black-sea/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "The Kyiv Independent",
+          "title": "Drones strike 3 ships off Romania's Black Sea coast",
+          "url": "https://kyivindependent.com/drones-strike-3-ships-off-romanias-black-sea-coast/",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "usa-israele-vendita-armi-6-miliardi-2026",
+      "category": "esteri",
+      "title": "Gli Stati Uniti approvano la vendita di armi a Israele per 6 miliardi di dollari",
+      "summary": "L'amministrazione statunitense ha trasmesso al Congresso l'approvazione per un pacchetto di armamenti da 6 miliardi di dollari a favore di Israele, aggirando i blocchi informali posti dai parlamentari Democratici [1]. L'iniziativa giunge alla vigilia dell'incontro ufficiale a Washington tra il presidente Trump e il nuovo premier israeliano Gadi Eisenkot [2].",
+      "published_window": "Ultime 24h (19/12/2026)",
+      "location": {
+        "name": "Washington D.C.",
+        "country": "Stati Uniti",
+        "lat": 38.9072,
+        "lng": -77.0369
+      },
+      "context_box": {
+        "place_context": "Washington D.C. ospita il Dipartimento di Stato e il Congresso degli Stati Uniti, sedi dell'approvazione dei trasferimenti militari internazionali.",
+        "key_figures": [
+          {
+            "name": "Donald Trump",
+            "role": "Presidente degli Stati Uniti",
+            "brief_bio": "Capo dell'amministrazione esecutiva statunitense."
+          },
+          {
+            "name": "Gadi Eisenkot",
+            "role": "Primo Ministro d'Israele",
+            "brief_bio": "Ex generale dell'IDF insediatosi alla guida dell'esecutivo israeliano."
+          },
+          {
+            "name": "Jeanne Shaheen",
+            "role": "Senatrice degli Stati Uniti",
+            "brief_bio": "Esponente democratica della Commissione Affari Esteri del Senato nordamericano."
+          }
+        ],
+        "politics_and_bias": "La Casa Bianca sostiene la necessità di reintegrare le riserve strategiche dell'alleato, mentre i Democratici contestano il ricorso a procedure d'urgenza senza la supervisione parlamentare.",
+        "acronyms": [
+          {
+            "term": "IDF",
+            "meaning": "Israel Defense Forces, le forze armate dello Stato d'Israele."
+          }
+        ],
+        "background": "L'intesa comprende l'invio di munizionamento pesante a guida di precisione e sistemi di difesa volti a rinnovare gli arsenali consumati dai recenti teatri operativi."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Al Arabiya English / AFP",
+          "title": "US approves $6 billion in arms sales to Israel",
+          "url": "https://english.alarabiya.net/News/middle-east/2026/12/19/us-approves-6-billion-in-arms-sales-to-israel",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "NDTV Profit",
+          "title": "Trump Clears $6 Billion Arms Sale To Israel Days Before Hosting PM Eisenkot",
+          "url": "https://www.ndtvprofit.com/world/trump-clears-6-billion-arms-sale-to-israel-days-before-hosting-pm-eisenkot",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "serbia-esplosione-baric-indagine-internazionale-2026",
+      "category": "sotto_riportata",
+      "title": "La Serbia richiede un'indagine internazionale sulle esplosioni di Barič",
+      "summary": "Il Consiglio di Sicurezza Nazionale serbo ha deciso di richiedere l'intervento di esperti internazionali per chiarire le cause dell'esplosione nella fabbrica di armi 'Prva Iskra' a Barič [1]. Nel frattempo, fonti di intelligence nordamericane indicano il possibile coinvolgimento del servizio militare russo GRU [2].",
+      "published_window": "Ultime 24h (19/12/2026)",
+      "location": {
+        "name": "Barič",
+        "country": "Serbia",
+        "lat": 44.6569,
+        "lng": 20.2619
+      },
+      "context_box": {
+        "place_context": "Barič, sobborgo a 30 chilometri da Belgrado, ospita uno dei primari complessi industriali di produzione del trinitrotoluene in Europa centrale.",
+        "key_figures": [
+          {
+            "name": "Aleksandar Čupić",
+            "role": "Presidente ad interim della Serbia",
+            "brief_bio": "Dirigente politico alla guida delle istituzioni di sicurezza serbe durante la fase di transizione."
+          }
+        ],
+        "politics_and_bias": "La Serbia mantiene storicamente un bilanciamento diplomatico tra i legami con Mosca e l'adesione all'UE; l'eventuale conferma del sabotaggio estero rappresenta uno snodo geopolitico delicato.",
+        "acronyms": [
+          {
+            "term": "GRU",
+            "meaning": "Glavnoe Razvedyvatel'noe Upravlenie, il servizio d'intelligence militare delle forze armate russe."
+          },
+          {
+            "term": "TNT",
+            "meaning": "Trinitrotoluene (tritolo), composto chimico utilizzato come esplosivo ad alto potenziale."
+          }
+        ],
+        "background": "L'incidente del 12 dicembre ha provocato la morte di 16 persone e il ferimento di oltre 1.700 residenti, devastando le infrastrutture civili dell'area urbana adiacente."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "AP News",
+          "title": "Serbia seeks international help to investigate blasts at an explosives factory",
+          "url": "https://apnews.com/article/serbia-explosives-factory-blast-investigation-help",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Radio Free Europe / Radio Liberty",
+          "title": "US Intelligence Links Russia's GRU To Deadly Blasts At Serbian Arms Plant",
+          "url": "https://www.rferl.org/a/serbia-explosives-plant-blast-us-intelligence-gru-russia/33245678.html",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "filippine-barmm-piano-clima-infanzia-unicef-2026",
+      "category": "sotto_riportata",
+      "title": "Bangsamoro avvia con l'UNICEF il piano di sviluppo per la resilienza climatica",
+      "summary": "La regione autonoma del Bangsamoro (BARMM) nelle Filippine ha aperto i lavori del 6° Congresso dei Pianificatori per integrare la mappa dei rischi climatici nelle decisioni di spesa pubblica [1]. L'iniziativa, condotta in collaborazione con l'UNICEF, intende garantire priorità agli investimenti per la protezione dei minori nelle zone vulnerabili [2].",
+      "published_window": "Ultime 24h (20/12/2026 mattina)",
+      "location": {
+        "name": "Cotabato City",
+        "country": "Filippine",
+        "lat": 7.2244,
+        "lng": 124.2464
+      },
+      "context_box": {
+        "place_context": "Cotabato City è il capoluogo amministrativo della regione autonoma del Bangsamoro, area insulare esposta a frequenti calamità meteorologiche nel sud delle Filippine.",
+        "key_figures": [
+          {
+            "name": "Frederick Go",
+            "role": "Segretario alle Finanze delle Filippine",
+            "brief_bio": "Ministro delle finanze della Repubblica delle Filippine promotore delle intese per la resilienza territoriale."
+          }
+        ],
+        "politics_and_bias": "Le autorità regionali cercano di rafforzare la governance locale e ridurre i divari economici attraverso la cooperazione strutturata con organismi internazionali ed enti multilaterali.",
+        "acronyms": [
+          {
+            "term": "BARMM",
+            "meaning": "Bangsamoro Autonomous Region in Muslim Mindanao, l'entità territoriale autonoma delle Filippine meridionali."
+          },
+          {
+            "term": "UNICEF",
+            "meaning": "United Nations Children's Fund, agenzia delle Nazioni Unite per l'infanzia."
+          }
+        ],
+        "background": "L'arcipelago filippino figura tra le aree geografiche con il più elevato rischio di disastri ambientali al mondo, con pesanti ricadute sul sistema scolastico e sulla salute dei bambini."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Bangsamoro Information Office",
+          "title": "BARMM advances climate-resilient, child-responsive planning at 6th Planners Congress",
+          "url": "https://bangsamoro.gov.ph/news/latest-news/barmm-advances-climate-resilient-child-responsive-planning-at-6th-planners-congress/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Bankero",
+          "title": "WorldBank greenlights $4.3M grants to support Ph infrastructure, agriculture",
+          "url": "https://bankero.com.ph/worldbank-greenlights-grants-to-support-ph-infrastructure-agriculture/",
+          "language": "en"
+        }
+      ]
+    }
+  ]
+}

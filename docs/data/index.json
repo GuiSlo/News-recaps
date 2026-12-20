@@ -1,8 +1,14 @@
 {
-  "updated_at": "2026-12-19T06:21:30+01:00",
-  "latest_daily": "2026-12-19",
+  "updated_at": "2026-12-20T06:21:24+01:00",
+  "latest_daily": "2026-12-20",
   "latest_weekly": "2026-12-13",
   "daily": [
+    {
+      "date": "2026-12-20",
+      "path": "data/daily/2026-12-20.json",
+      "summary": "La rassegna del 20 dicembre 2026 evidenzia l'inasprirsi della sicurezza marittima nel Mar Nero e la svolta parlamentare sulla Manovra di Bilancio in Italia, affiancata dal drammatico naufragio a Lampedusa. Sul piano internazionale si registrano le nuove forniture militari USA a Israele, l'avvio delle indagini sul sabotaggio in Serbia e l'iniziativa climatica nel Bangsamoro.",
+      "count": 6
+    },
     {
       "date": "2026-12-19",
       "path": "data/daily/2026-12-19.json",
