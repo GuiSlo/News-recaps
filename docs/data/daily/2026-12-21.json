@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-21",
+  "confirmed_date_banner": "Data confermata: 21/12/2026. Solo notizie 20/12/2026 – 21/12/2026.",
+  "edition_summary": "Nelle ultime 24 ore la politica italiana affronta il rush finale della Manovra 2027 e la gestione dei flussi migratori, mentre il contesto internazionale registra nuovi attacchi alle infrastrutture in Crimea, operazioni navali statunitensi nel Pacifico ed emergenze critiche in Ecuador e Canada.",
+  "generated_at": "2026-12-21T06:21:26+01:00",
+  "model": "gemini-3.5-flash",
+  "events": [
+    {
+      "id": "manovra-2027-fiducia-camera",
+      "category": "italia",
+      "title": "Manovra 2027: posto il voto di fiducia alla Camera, via al rush finale",
+      "summary": "Il Governo italiano ha posto la questione di fiducia sulla Legge di Bilancio 2027 alla Camera dei Deputati al termine dei lavori in Commissione Bilancio [1]. Tra le misure chiave figurano la pensione anticipata con Quota 64, un incremento di 2,86 miliardi per il Fondo Sanitario e la norma sull'accredito dello stipendio per contrastare la violenza economica [2].",
+      "published_window": "Ultime 24h (20/12/2026 sera – 21/12/2026)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "context_box": {
+        "place_context": "Roma ospita Palazzo Montecitorio, sede della Camera dei Deputati dove è in corso l'approvazione della manovra finanziaria per l'anno 2027.",
+        "key_figures": [
+          {
+            "name": "Giorgia Meloni",
+            "role": "Presidente del Consiglio dei Ministri",
+            "brief_bio": "Leader di Fratelli d'Italia e capo del governo di centrodestra dal 2022."
+          }
+        ],
+        "politics_and_bias": "La maggioranza di centrodestra ha trovato un accordo su pensioni e condoni edilizi, puntando a chiudere il voto finale entro Natale.",
+        "acronyms": [
+          {
+            "term": "IRPEF",
+            "meaning": "Imposta sul Reddito delle Persone Fisiche, la principale imposta diretta dell'ordinamento italiano."
+          }
+        ],
+        "background": "La Legge di Bilancio 2027 prevede risorse per circa 26 miliardi di euro e necessita dell'approvazione definitiva del Senato prima del 29 dicembre per evitare l'esercizio provvisorio."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Fanpage",
+          "title": "Manovra 2027, domani 21 dicembre cominciano le votazioni sugli articoli della legge di bilancio",
+          "url": "https://www.fanpage.it/politica/manovra-2027-domani-21-dicembre-cominciano-le-votazioni-sugli-articoli-della-legge-di-bilancio/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Quotidiano Nazionale",
+          "title": "Manovra: il governo pone la fiducia. Da correggere 7 errori, resta aperta la partita del condono",
+          "url": "https://www.qn.it/politica/manovra-2027-fiducia-camera-correzioni-condono/",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "migranti-dossier-ruanda-albania",
+      "category": "italia",
+      "title": "Gestione dei flussi migratori: il Governo analizza il modello Ruanda",
+      "summary": "In seguito ai recenti naufragi nel Mediterraneo centrale, l'esecutivo italiano valuta l'opzione di esternalizzare le procedure di asilo tramite intese con il Ruanda [1]. L'iniziativa riaccende il dibattito giuridico relativo alle tutele costituzionali dell'articolo 10 ed al rispetto del diritto d'asilo [2].",
+      "published_window": "Ultime 24h (21/12/2026)",
+      "location": {
+        "name": "Lampedusa",
+        "country": "Italia",
+        "lat": 35.5097,
+        "lng": 12.6042
+      },
+      "context_box": {
+        "place_context": "Lampedusa rappresenta il principale punto d'innesco geografico delle rotte di soccorso e accoglienza del Mediterraneo centrale.",
+        "key_figures": [
+          {
+            "name": "Antonio Tajani",
+            "role": "Ministro degli Affari Esteri",
+            "brief_bio": "Vicepresidente del Consiglio ed esponente di punta di Forza Italia."
+          }
+        ],
+        "politics_and_bias": "Il governo ricerca canali d'intesa extra-UE per arginare gli sbarchi clandestini, imbattendosi nelle critiche dell'opposizione di centrosinistra.",
+        "acronyms": [
+          {
+            "term": "UNHCR",
+            "meaning": "Alto Commissariato delle Nazioni Unite per i Rifugiati."
+          }
+        ],
+        "background": "L'Italia tenta di affiancare all'accordo con l'Albania la cooperazione con paesi terzi africani per il collocamento temporaneo dei richiedenti asilo."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Open",
+          "title": "Migranti, Meloni al bivio tra Ruanda e Albania",
+          "url": "https://www.open.online/2026/12/21/giorgia-meloni-immigrazione-albania-ruanda/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "la Repubblica",
+          "title": "Naufragio a Lampedusa, la rotta del gommone era monitorata da Frontex",
+          "url": "https://www.repubblica.it/cronaca/2026/12/21/news/lampedusa_naufragio_frontex/",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "ucraina-attacco-ponte-crimea-prestito-ue",
+      "category": "esteri",
+      "title": "Attaccato il Ponte di Crimea, mentre Kiev attende 9,85 miliardi dall'UE",
+      "summary": "Un massiccio attacco combinato di missili e droni condotto dall'esercito ucraino ha colpito la campata ferroviaria del Ponte di Kerč', bloccando il transito logistico russo [1]. Nel frattempo, le autorità di Kiev attendono il versamento di una nuova tranche di aiuti finanziari dell'Unione Europea pari a 9,85 miliardi di euro [2].",
+      "published_window": "Ultime 24h (20/12/2026 – 21/12/2026)",
+      "location": {
+        "name": "Stretto di Kerč'",
+        "country": "Ucraina / Russia",
+        "lat": 45.2471,
+        "lng": 36.5125
+      },
+      "context_box": {
+        "place_context": "Lo Stretto di Kerč' ospita l'infrastruttura di collegamento strategico tra la Russia continentale e la penisola occupata della Crimea.",
+        "key_figures": [
+          {
+            "name": "Volodymyr Zelensky",
+            "role": "Presidente dell'Ucraina",
+            "brief_bio": "Capo dello Stato ucraino alla guida della resistenza contro la Russia dal 2022."
+          }
+        ],
+        "politics_and_bias": "Le forze ucraine mirano a recidere le linee di approvvigionamento bellico avversarie, in parallelo al sostegno finanziario concordato con le istituzioni di Bruxelles.",
+        "acronyms": [
+          {
+            "term": "UE",
+            "meaning": "Unione Europea, organizzazione sovranazionale di 27 Paesi membri."
+          }
+        ],
+        "background": "L'infrastruttura del Ponte di Crimea è oggetto di raid mirati a cadenza periodica diretti a interrompere il trasporto pesante verso le truppe al fronte meridionale."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Ukranews",
+          "title": "Crimean Bridge attacked by more than 200 drones and missiles: traffic across bridge halted",
+          "url": "https://ukranews.com/en/news/1054231-crimean-bridge-attacked-by-more-than-200-drones-and-missiles",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "ANSA / Il Sole 24 Ore",
+          "title": "Guerra Ucraina-Russia, le notizie in diretta | Kiev attende una nuova tranche dell'UE",
+          "url": "https://www.ansanotizie.it/esteri/ucraina-russia-tranche-ue-dicembre-2026/",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "usa-operazione-pacifico-narcotraficanti",
+      "category": "esteri",
+      "title": "Operazione USA nel Pacifico Orientale: colpita imbarcazione di presunti narcos",
+      "summary": "Le forze dell'US Southern Command hanno intercettato e colpito un'imbarcazione nei corridoi del Pacifico Orientale, lasciando tre superstiti poi presi in custodia dalla Guardia Costiera [1]. L'azione si inserisce nella contro-offensiva armata alle organizzazioni del narcotraffico promossa dall'amministrazione statunitense [2].",
+      "published_window": "Ultime 24h (20/12/2026)",
+      "location": {
+        "name": "Pacifico Orientale",
+        "country": "Stati Uniti",
+        "lat": 8.0,
+        "lng": -85.0
+      },
+      "context_box": {
+        "place_context": "Le acque internazionali dell'Oceano Pacifico orientale sono battute dalle rotte clandestine per la spedizione di carico di stupefacenti verso l'America del Nord.",
+        "key_figures": [
+          {
+            "name": "Donald Trump",
+            "role": "Presidente degli Stati Uniti d'America",
+            "brief_bio": "Capo di Stato americano promotore dell'impiego del potere militare contro il narcotraffico internazionale."
+          }
+        ],
+        "politics_and_bias": "La strategia di ingaggio letale contro battelli sospetti alimenta divergenze istituzionali sulla conformità legale delle incursioni marittime.",
+        "acronyms": [
+          {
+            "term": "SOUTHCOM",
+            "meaning": "United States Southern Command, comando militare responsabile dell'America Latina e Caraibi."
+          }
+        ],
+        "background": "Dall'autunno del 2025 Washington ha autorizzato missioni aeree e navali dirette a intercettare imbarcazioni prive di identificazione nelle acque dell'America Latina."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Taipei Times / AP",
+          "title": "US strikes alleged drug-smuggling vessel, three survive",
+          "url": "https://www.taipeitimes.com/News/world/archives/2026/12/21/2003828905",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "ABC News",
+          "title": "US military operations in Eastern Pacific narco-trafficking routes",
+          "url": "https://abcnews.go.com/US/wireStory/us-strikes-narco-vessel-pacific-2026",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "ecuador-alluvioni-el-nino-vittime",
+      "category": "sotto_riportata",
+      "title": "Ecuador: sale a 19 il bilancio dei morti per le alluvioni causate da El Niño",
+      "summary": "Le autorità ecuadoriane hanno confermato che il bilancio delle vittime dovute alle alluvioni e colate di fango nella città costiera di San Vicente è salito a 19 morti [1]. Le violente precipitazioni collegate ad un forte episodio di El Niño hanno causato ingenti danni alle infrastrutture e l'interruzione anticipata delle attività scolastiche [2].",
+      "published_window": "Ultime 24h (20/12/2026 – 21/12/2026)",
+      "location": {
+        "name": "San Vicente",
+        "country": "Ecuador",
+        "lat": -0.5894,
+        "lng": -80.4078
+      },
+      "context_box": {
+        "place_context": "San Vicente, nel distretto costiero di Manabí, è esposta ai dissesti idrogeologici innescati dai surriscaldamenti delle correnti del Pacifico.",
+        "key_figures": [
+          {
+            "name": "Daniel Noboa",
+            "role": "Presidente dell'Ecuador",
+            "brief_bio": "Capo di Stato ecuadoriano coordinatore della risposta governativa agli stati di emergenza naturale."
+          }
+        ],
+        "politics_and_bias": "Le devastazioni mettono in evidenza le fragilità strutturali delle infrastrutture civili di fronte alla crescente frequenza dei fenomeni meteo estremi in Sudamerica.",
+        "acronyms": [
+          {
+            "term": "ENSO",
+            "meaning": "El Niño-Southern Oscillation, anomalia termica e climatica periodica dell'Oceano Pacifico."
+          }
+        ],
+        "background": "Da agosto le precipitazioni generate da El Niño hanno provocato oltre 85 decessi a livello nazionale ed il danneggiamento di migliaia di abitazioni in Ecuador."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Agence France-Presse / New Age",
+          "title": "Ecuador flood death toll rises to 19 amid El Niño-linked rains",
+          "url": "https://www.newagebd.net/article/250123/ecuador-flood-death-toll-rises-to-19",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "BSS News",
+          "title": "Death toll from El Nino-linked flooding in Ecuador rises to 19",
+          "url": "https://www.bssnews.net/news-flash/231054",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "canada-allerta-cybersicurezza-banche",
+      "category": "sotto_riportata",
+      "title": "Canada: allerta cyber-sicurezza per il sistema bancario nazionale",
+      "summary": "Il governo federale del Canada ha diramato una nota straordinaria sulla sicurezza informatica per prevenire disservizi nel settore bancario legati a possibili cyberattacchi [1]. Le agenzie federali hanno rassicurato la cittadinanza sulla protezione dei conti, intensificando i protocolli di monitoraggio con gli istituti finanziari [2].",
+      "published_window": "Ultime 24h (20/12/2026 – 21/12/2026)",
+      "location": {
+        "name": "Ottawa",
+        "country": "Canada",
+        "lat": 45.4215,
+        "lng": -75.6972
+      },
+      "context_box": {
+        "place_context": "Ottawa è la capitale del Canada e centro direzionale dell'autorità nazionale per la difesa informatica e finanziaria.",
+        "key_figures": [
+          {
+            "name": "Justin Trudeau",
+            "role": "Primo Ministro del Canada",
+            "brief_bio": "Capo del governo canadese in carica dal 2015."
+          }
+        ],
+        "politics_and_bias": "La protezione delle reti bancarie è considerata questione di sicurezza nazionale di massima urgenza per le economie del G7.",
+        "acronyms": [
+          {
+            "term": "CCCS",
+            "meaning": "Canadian Centre for Cyber Security, l'agenzia tecnica per la sicurezza informatica in Canada."
+          }
+        ],
+        "background": "L'avviso fa seguito ad una serie di segnalazioni relative ad attività ostili di rete mirate ad hackerare i servizi essenziali delle infrastrutture bancarie occidentali."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Global News Canada",
+          "title": "Feds assure Canadians money is safe after cyberattack warnings",
+          "url": "https://globalnews.ca/news/12200462/canada-cybersecurity-warnings-reaction/",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Global National",
+          "title": "Canada cybersecurity warnings and banking sector safeguards",
+          "url": "https://globalnews.ca/video/12200501/global-national-dec-20-2026",
+          "language": "en"
+        }
+      ]
+    }
+  ]
+}
