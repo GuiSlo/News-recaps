@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-22",
+  "confirmed_date_banner": "Data confermata: 22/12/2026. Solo notizie 21/12/2026 – 22/12/2026.",
+  "edition_summary": "La rassegna delle ultime 24 ore vede al centro in Italia la fase decisiva della Legge di Bilancio e l'intesa tra le forze dell'opposizione. Sul fronte internazionale spiccano i colloqui d'emergenza in Medio Oriente con il vertice negli USA e la stretta tecnologica al Senato americano sui chip AI, affiancati da importanti sviluppi di sicurezza in Australia e Groenlandia.",
+  "generated_at": "2026-12-22T06:21:29+01:00",
+  "model": "gemini-3.5-flash",
+  "events": [
+    {
+      "id": "manovra-bilancio-2027-italia",
+      "category": "italia",
+      "title": "Manovra 2027: pacchetto da 10,5 miliardi per le imprese e rinvio conti cointestati",
+      "summary": "Entra nella fase finale l'esame parlamentare della Legge di Bilancio 2027, con un pacchetto di interventi da 10,5 miliardi per il sistema produttivo tra iperammortamenti e credito ZES [1]. Intanto la maggioranza ha concordato l'emendamento che rinvia al 2028 l'obbligo relativo all'accredito degli stipendi sui conti cointestati [2].",
+      "published_window": "Ultime 24h (22/12/2026 mattina)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "context_box": {
+        "place_context": "Roma ospita Palazzo Madama e Montecitorio, sedi del Parlamento dove si svolgono i lavori di approvazione della manovra di bilancio.",
+        "key_figures": [
+          {
+            "name": "Giorgia Meloni",
+            "role": "Presidente del Consiglio dei Ministri",
+            "brief_bio": "Capo del Governo italiano e leader del partito Fratelli d'Italia."
+          }
+        ],
+        "politics_and_bias": "La coalizione di centrodestra enfatizza il sostegno agli investimenti industriali, mentre i sindacati contestano l'impianto generale delle risorse per lavoro e pensioni.",
+        "acronyms": [
+          {
+            "term": "ZES",
+            "meaning": "Zona Economica Speciale: area geografica in cui le imprese beneficiano di agevolazioni fiscali e semplificazioni burocratiche."
+          }
+        ],
+        "background": "La legge finanziaria annuale determina la politica economica del Paese e deve essere approvata entro il 31 dicembre per evitare la gestione provvisoria dello Stato."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Il Sole 24 Ore",
+          "title": "Manovra, pacchetto da 10,5 miliardi per le imprese e proroga ZES",
+          "url": "https://www.ilsole24ore.com/art/manovra-2027-pacchetto-imprese-10-5-miliardi",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Il Fatto Quotidiano",
+          "title": "Manovra, intesa maggioranza per il rinvio sui conti cointestati",
+          "url": "https://www.ilfattoquotidiano.it/2026/12/22/manovra-conti-cointestati-rinvio",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "intesa-centrosinistra-programma-kiev",
+      "category": "italia",
+      "title": "Centrosinistra: trovato l'accordo sul programma, sostegno a Kiev e patrimoni",
+      "summary": "I capigruppo e i leader delle forze d'opposizione di centrosinistra hanno sottoscritto un intesa sul programma di coalizione [1]. L'accordo definisce una posizione unitaria sul supporto alla difesa dell'Ucraina non esclusivamente militare e propone l'introduzione di un contributo straordinario sui patrimoni oltre i 30 milioni di euro [2].",
+      "published_window": "Ultime 24h (21/12/2026 sera – 22/12/2026)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.8919,
+        "lng": 12.5113
+      },
+      "context_box": {
+        "place_context": "Capitale d'Italia e centro di coordinamento politico delle forze parlamentari d'opposizione.",
+        "key_figures": [
+          {
+            "name": "Elly Schlein",
+            "role": "Segretaria del Partito Democratico",
+            "brief_bio": "Leader della principale formazione politica dell'opposizione di centrosinistra."
+          },
+          {
+            "name": "Giuseppe Conte",
+            "role": "Presidente del Movimento 5 Stelle",
+            "brief_bio": "Ex Primo Ministro e guida del M5S nell'alleanza di centrosinistra."
+          }
+        ],
+        "politics_and_bias": "Le forze del 'campo largo' cercano una sintesi condivisa superando i recenti attriti sulla politica di difesa per costruire un programma di governo alternativo.",
+        "acronyms": [
+          {
+            "term": "M5S",
+            "meaning": "Movimento 5 Stelle: movimento politico italiano fondato nel 2009."
+          }
+        ],
+        "background": "Le forti divergenze tra le opposizioni sull'invio di forniture militari a Kiev avevano sospeso le trattative programmatiche nelle settimane passate."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Agenzia Dire",
+          "title": "Centrosinistra, c'è l'intesa: concluso il lavoro sul programma politico",
+          "url": "https://www.dire.it/22-12-2026/centrosinistra-intesa-capigruppo-programma",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Il Fatto Quotidiano",
+          "title": "Intesa centrosinistra: accordo su Kiev e tassa sui super-ricchi",
+          "url": "https://www.ilfattoquotidiano.it/2026/12/22/centrosinistra-intesa-kiev-patrimoniale",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "eisenkot-trump-vertice-mar-a-lago",
+      "category": "esteri",
+      "title": "Israele: il PM Eisenkot vola in Florida per un vertice con Trump a Mar-a-Lago",
+      "summary": "Il Primo Ministro israeliano Gadi Eisenkot è in viaggio verso gli Stati Uniti per incontrare il Presidente Donald Trump nella sua residenza in Florida [1]. Al centro del vertice vi sono l'azione strategica congiunta in Medio Oriente e le misure di sicurezza, mentre in patria continuano le proteste dell'opposizione guidata da Netanyahu [2].",
+      "published_window": "Ultime 24h (22/12/2026)",
+      "location": {
+        "name": "Palm Beach",
+        "country": "Stati Uniti",
+        "lat": 26.6771,
+        "lng": -80.0369
+      },
+      "context_box": {
+        "place_context": "Sede del complesso di Mar-a-Lago in Florida, luogo d'incontro della diplomazia e presidenza americana.",
+        "key_figures": [
+          {
+            "name": "Gadi Eisenkot",
+            "role": "Primo Ministro d'Israele",
+            "brief_bio": "Ex Capo di Stato Maggiore delle forze armate israeliane, eletto alla guida del nuovo governo."
+          },
+          {
+            "name": "Donald Trump",
+            "role": "Presidente degli Stati Uniti d'America",
+            "brief_bio": "Capo di Stato americano impegnato nei dossier geopolitici e nelle alleanze strategiche esterne."
+          }
+        ],
+        "politics_and_bias": "Il nuovo governo di Tel Aviv cerca un solido coordinamento strategico con la Casa Bianca per contrastare le minacce regionali e stabilizzare il fronte interno.",
+        "acronyms": [
+          {
+            "term": "IDF",
+            "meaning": "Israel Defense Forces: le forze di difesa israeliane."
+          }
+        ],
+        "background": "L'insediamento del governo Eisenkot ha avviato una nuova fase nelle relazioni diplomatiche di Israele con gli Stati Uniti e la regione mediorientale."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "The Times of Israel",
+          "title": "Eisenkot, taking off for US, says he and Trump will discuss joint action",
+          "url": "https://www.timesofisrael.com/eisenkot-taking-off-for-us-trump-meeting-dec-2026",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Westfair Communications / CNN",
+          "title": "Israeli Prime Minister Eisenkot arrives in US for Mar-a-Lago summit",
+          "url": "https://westfaironline.com/world-news-december-21-2026",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "usa-senato-chip-nvidia-lutnick",
+      "category": "esteri",
+      "title": "USA: il Congresso approva nuove regole sull'export dei chip AI Nvidia in Cina",
+      "summary": "Il Congresso degli Stati Uniti ha introdotto nuove disposizioni che impongono la notifica obbligatoria al governo e vietano la vendita dei chip AI avanzati Blackwell di Nvidia verso la Cina [1]. In Senato, la Commissione Bancaria ha tenuto un'audizione del Segretario al Commercio Howard Lutnick sulla compliance e la sicurezza tecnologica [2].",
+      "published_window": "Ultime 24h (21/12/2026 – 22/12/2026)",
+      "location": {
+        "name": "Washington D.C.",
+        "country": "Stati Uniti",
+        "lat": 38.8951,
+        "lng": -77.0364
+      },
+      "context_box": {
+        "place_context": "Washington D.C. è la capitale federale degli Stati Uniti e sede del Congresso americano.",
+        "key_figures": [
+          {
+            "name": "Howard Lutnick",
+            "role": "Segretario al Commercio degli Stati Uniti",
+            "brief_bio": "Titolare del Dipartimento del Commercio responsabile dei controlli commerciali sulle tecnologie critiche."
+          },
+          {
+            "name": "Jensen Huang",
+            "role": "Amministratore Delegato di Nvidia",
+            "brief_bio": "Fondatore e guida della principale azienda mondiale produttrice di microchip per l'intelligenza artificiale."
+          }
+        ],
+        "politics_and_bias": "La rivalità strategica ed economica tra Washington e Pechino raccoglie un consenso bipartitico al Congresso per limitare l'accesso della Cina ai semiconduttori di ultima generazione.",
+        "acronyms": [
+          {
+            "term": "AI",
+            "meaning": "Artificial Intelligence (Intelligenza Artificiale): tecnologia avanzata d'importanza strategica e industriale."
+          }
+        ],
+        "background": "L'amministrazione USA applica da tempo severe limitazioni al trasferimento di microprocessori avanzati per ragioni di sicurezza nazionale."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "The Straits Times / Reuters",
+          "title": "US Bill requires administration to notify Congress of chip sales to China",
+          "url": "https://www.straitstimes.com/tech/us-chip-sales-china-nvidia-2026",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Reuters",
+          "title": "US Commerce Secretary Howard Lutnick testifies at Senate Banking Committee",
+          "url": "https://www.reuters.com/business/tech/lutnick-senate-hearing-nvidia-2026",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "australia-cyberattacchi-intelligence-asd",
+      "category": "sotto_riportata",
+      "title": "Australia: l'intelligence attribuisce la serie di cyberattacchi a gruppi criminali",
+      "summary": "L'agenzia cibernetica australiana ASD ha confermato che l'ondata di attacchi informatici contro banche e distributori nazionali è opera di organizzazioni criminali offshore anziché di attori statali [1]. Il Primo Ministro Anthony Albanese ha richiamato l'attenzione sulla crescente sofisticazione delle intrusioni guidate dall'IA [2].",
+      "published_window": "Ultime 24h (22/12/2026)",
+      "location": {
+        "name": "Canberra",
+        "country": "Australia",
+        "lat": -35.2809,
+        "lng": 149.13
+      },
+      "context_box": {
+        "place_context": "Canberra è la capitale istituzionale dell'Australia e sede dei comandi di difesa e dell'Australian Signals Directorate.",
+        "key_figures": [
+          {
+            "name": "Anthony Albanese",
+            "role": "Primo Ministro dell'Australia",
+            "brief_bio": "Capo del governo australiano in carica dal maggio 2022."
+          },
+          {
+            "name": "Abigail Bradshaw",
+            "role": "Direttrice Generale dell'ASD",
+            "brief_bio": "Responsabile dell'agenzia nazionale per la sicurezza informatica e l'intelligence dei segnali esteri."
+          }
+        ],
+        "politics_and_bias": "Le autorità australiane puntano a rassicurare i consumatori sui depositi finanziari per evitare allarmismi di mercato mantenendo un profilo sobrio sull'attribuzione geopolitica.",
+        "acronyms": [
+          {
+            "term": "ASD",
+            "meaning": "Australian Signals Directorate: agenzia federale di intelligence difensiva e operazioni cibernetiche dell'Australia."
+          }
+        ],
+        "background": "Nelle ultime settimane una serie di attacchi ransomware ha colpito catene di grande distribuzione e sistemi informatici nel Paese."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Al Jazeera",
+          "title": "Australia's spy agency blames opportunistic criminals for cyberattacks",
+          "url": "https://www.aljazeera.com/news/2026/12/22/australia-cyberattacks-asd-criminals",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Global News",
+          "title": "Australia PM Albanese notes AI role in escalating cyber threats",
+          "url": "https://globalnews.ca/news/australia-cyberattack-security-2026",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "groenlandia-nielsen-sicurezza-artico",
+      "category": "sotto_riportata",
+      "title": "Groenlandia: il PM Nielsen chiarisce i piani d'emergenza sulla sicurezza artica",
+      "summary": "Il Primo Ministro della Groenlandia Jens-Frederik Nielsen ha illustrato la gestione dei piani di emergenza relativi alla tutela dell'autonomia e delle basi strategiche nell'Artico [1]. I chiarimenti seguono la firma dell'intesa trilaterale di sicurezza stipulata tra Stati Uniti, Danimarca e il governo di Nuuk [2].",
+      "published_window": "Ultime 24h (22/12/2026)",
+      "location": {
+        "name": "Nuuk",
+        "country": "Groenlandia",
+        "lat": 64.1814,
+        "lng": -51.6941
+      },
+      "context_box": {
+        "place_context": "Nuuk è la capitale amministrativa del territorio autonomo della Groenlandia, snodo chiave per il controllo delle rotte polari.",
+        "key_figures": [
+          {
+            "name": "Jens-Frederik Nielsen",
+            "role": "Primo Ministro della Groenlandia",
+            "brief_bio": "Leader del governo autonomo di Nuuk impegnato a preservare la sovranità locale e la cooperazione difensiva."
+          }
+        ],
+        "politics_and_bias": "Le autorità groenlandesi e danesi lavorano per bilanciare l'integrazione di difesa difensiva all'interno della NATO garantendo la completa autonomia politica di Nuuk.",
+        "acronyms": [
+          {
+            "term": "NATO",
+            "meaning": "North Atlantic Treaty Organization: alleanza politico-militare difensiva dei Paesi occidentali."
+          }
+        ],
+        "background": "L'isola rappresenta un'area di crescente rilevanza geostrategica ed economica per la presenza di risorse minerali e l'apertura delle rotte marittime polari."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "South China Morning Post / AP",
+          "title": "Greenland leaders reveal contingency plans on Arctic security deal",
+          "url": "https://www.scmp.com/news/world/europe/article/greenland-arctic-security-deal-2026",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "DR (Danmarks Radio)",
+          "title": "Jens-Frederik Nielsen om Grønlands sikkerhedsaftale og selvstændighed",
+          "url": "https://www.dr.dk/nyheder/indland/groenland-nielsen-sikkerhed-2026",
+          "language": "da"
+        }
+      ]
+    }
+  ]
+}
