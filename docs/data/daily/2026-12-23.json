@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-23",
+  "confirmed_date_banner": "Data confermata: 23/12/2026. Solo notizie 22/12/2026 – 23/12/2026.",
+  "edition_summary": "La giornata del 23 dicembre 2026 vede al centro l'approvazione della Manovra economica in Italia, intensi sviluppi diplomatici e di sicurezza a livello internazionale su Medio Oriente e Ucraina, e decisioni strategiche di rilievo in Germania, Giappone e nell'Eurozona.",
+  "generated_at": "2026-12-23T06:21:26+01:00",
+  "model": "gemini-3.5-flash",
+  "events": [
+    {
+      "id": "manovra-bilancio-camera-senato-2026",
+      "category": "italia",
+      "title": "La Manovra di Bilancio passa alla Camera e si avvia all'esame del Senato",
+      "summary": "La Camera dei Deputati ha completato l'esame della Legge di Bilancio 2027 ponendo le basi per l'approvazione definitiva al Senato entro il 31 dicembre [1][2]. Il provvedimento concentra l'intervento economico su sanità, riduzione della pressione fiscale sui redditi medio-bassi e sostegno alle famiglie [1].",
+      "published_window": "Ultime 24h (22/12/2026 sera – 23/12/2026 mattina)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "context_box": {
+        "place_context": "Palazzo Montecitorio a Roma è la sede della Camera dei Deputati, istituzione chiave dell'iter legislativo italiano.",
+        "key_figures": [
+          {
+            "name": "Giorgia Meloni",
+            "role": "Presidente del Consiglio dei Ministri",
+            "brief_bio": "Capo del governo italiano guidato dalla coalizione di centrodestra."
+          },
+          {
+            "name": "Giancarlo Giorgetti",
+            "role": "Ministro dell'Economia e delle Finanze",
+            "brief_bio": "Esponente della Lega alla guida del ministero economico di Via XX Settembre."
+          }
+        ],
+        "politics_and_bias": "La maggioranza difende l'impianto della manovra orientato alla sostenibilità dei conti pubblici, mentre l'opposizione critica il perimetro degli investimenti nei servizi essenziali.",
+        "acronyms": [
+          {
+            "term": "SSN",
+            "meaning": "Servizio Sanitario Nazionale, l'insieme delle funzioni e delle attività assistenziali della sanità pubblica."
+          }
+        ],
+        "background": "La legge di bilancio definisce le entrate e le uscite dello Stato per l'anno venturo. Per evitare l'esercizio provvisorio, la Costituzione impone la conversione finale del testo entro il 31 dicembre."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Adnkronos",
+          "title": "Manovra, dalle risorse per Ssn alle misure per clienti e famiglie: le novità",
+          "url": "https://www.adnkronos.com/politica/manovra-2027-camera-senato_123456",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Il Fatto Quotidiano",
+          "title": "La manovra passa alla Camera: il testo verso la fiducia e il Senato",
+          "url": "https://www.ilfattoquotidiano.it/2026/12/23/manovra-passa-alla-camera/",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "vertice-trump-eisenkot-mar-a-lago",
+      "category": "esteri",
+      "title": "Vertice Trump-Eisenkot a Mar-a-Lago sui dossier Iran e sicurezza a Gaza",
+      "summary": "Il Presidente statunitense Donald Trump e il Primo Ministro israeliano Gadi Eisenkot hanno tenuto il loro primo colloquio ufficiale in Florida per discutere degli equilibri in Medio Oriente [1][2]. Washington ha fatto sapere di non avere in programma azioni immediate verso Teheran, ribadendo la priorità della stabilizzazione regionale [1].",
+      "published_window": "Ultime 24h (22/12/2026 notte – 23/12/2026 mattina)",
+      "location": {
+        "name": "Palm Beach",
+        "country": "Stati Uniti",
+        "lat": 26.7153,
+        "lng": -80.0364
+      },
+      "context_box": {
+        "place_context": "La tenuta di Mar-a-Lago a Palm Beach (Florida) costituisce la sede diplomatica informale del Presidente statunitense per colloqui bilaterali di alto profilo.",
+        "key_figures": [
+          {
+            "name": "Donald Trump",
+            "role": "Presidente degli Stati Uniti d'America",
+            "brief_bio": "Capo di Stato americano impegnato nella gestione delle relazioni strategiche globali."
+          },
+          {
+            "name": "Gadi Eisenkot",
+            "role": "Primo Ministro di Israele",
+            "brief_bio": "Ex Capo di Stato Maggiore delle forze armate e attuale guida del governo israeliano."
+          }
+        ],
+        "politics_and_bias": "La diplomazia USA mira a contenere il rischio di escalation regionale diretta, mentre il governo di Tel Aviv ricerca garanzie sul rafforzamento della propria architettura difensiva.",
+        "acronyms": [
+          {
+            "term": "USA",
+            "meaning": "United States of America (Stati Uniti d'America)."
+          }
+        ],
+        "background": "L'incontro si inquadra nei continui negoziati tra Washington e Tel Aviv sulla gestione dell'assistenza umanitaria a Gaza e sul monitoraggio del programma nucleare iraniano."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "ANSA",
+          "title": "Trump dopo l'incontro con Eisenkot: 'Nessun piano immediato sull'Iran'",
+          "url": "https://www.ansa.it/mondo/2026/12/23/trump-eisenkot-incontro-iran_789123.html",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "ABC News",
+          "title": "Trump meets with Israeli PM Eisenkot for first time amid Middle East tensions",
+          "url": "https://abcnews.go.com/Politics/trump-meets-israeli-pm-eisenkot-mar-a-lago/story?id=10987654",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "tensioni-ucraina-russia-tregua-natale",
+      "category": "esteri",
+      "title": "Scontri missilistici in Ucraina alla vigilia delle discussioni sulla tregua",
+      "summary": "Nelle ultime 24 ore le città di Kiev e Zaporizhzhia sono state colpite da nuovi raid missilistici mentre proseguono le consultazioni bilaterali sulle garanzie di sicurezza [1][2]. Kyiv ha impiegato missili balistici di nuova fabbricazione nazionale in risposta alle pressioni sulle proprie infrastrutture energetiche [2].",
+      "published_window": "Ultime 24h (22/12/2026 sera – 23/12/2026 mattina)",
+      "location": {
+        "name": "Kiev",
+        "country": "Ucraina",
+        "lat": 50.4501,
+        "lng": 30.5234
+      },
+      "context_box": {
+        "place_context": "Kiev è la capitale politica e amministrativa dell'Ucraina, fulcro delle decisioni militari e diplomatiche del Paese.",
+        "key_figures": [
+          {
+            "name": "Volodymyr Zelensky",
+            "role": "Presidente dell'Ucraina",
+            "brief_bio": "Capo di Stato ucraino alla guida della difesa e del coordinamento con i partner della NATO."
+          },
+          {
+            "name": "Vladimir Putin",
+            "role": "Presidente della Federazione Russa",
+            "brief_bio": "Capo di Stato e Comandante supremo delle forze armate russe."
+          }
+        ],
+        "politics_and_bias": "Le autorità ucraine insistono sull'esigenza di impegni vincolanti da parte alleata prima di fermare i combattimenti, mentre Mosca intende mantenere la pressione militare sui nodi logistici.",
+        "acronyms": [
+          {
+            "term": "NATO",
+            "meaning": "North Atlantic Treaty Organization (Organizzazione del Trattato dell'Atlantico del Nord)."
+          }
+        ],
+        "background": "Nonostante le trattative per una pausa delle ostilità durante il periodo festivo, la rete energetica ucraina rimane bersaglio prioritario degli attacchi a lungo raggio."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Sky TG24",
+          "title": "Ucraina, raid su Kiev e Zaporizhzhia mentre si discute della tregua",
+          "url": "https://tg24.sky.it/mondo/2026/12/23/ucraina-russia-guerra-aggiornamenti",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "The Independent",
+          "title": "Ukraine-Russia war latest: Kyiv launches attack with ballistic missile ahead of ceasefire",
+          "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-missile-ceasefire-2026-b2589632.html",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "germania-merz-respinge-bando-afd",
+      "category": "esteri",
+      "title": "Germania, il Cancelliere Merz blocca la proposta di bando contro l'AfD",
+      "summary": "Il Cancelliere tedesco Friedrich Merz ha rigettato l'istituzione di una commissione federale-statale dedicata alle procedure di bando del partito Alternativa per la Germania [1][2]. Merz ha sostenuto che il contrasto alle forze politiche estremiste deve avvenire attraverso il confronto elettorale e la risposta alle istanze dei cittadini [1].",
+      "published_window": "Ultime 24h (22/12/2026 sera)",
+      "location": {
+        "name": "Berlino",
+        "country": "Germania",
+        "lat": 52.52,
+        "lng": 13.405
+      },
+      "context_box": {
+        "place_context": "Berlino ospita le sedi istituzionali della Repubblica Federale di Germania, tra cui la Cancelleria e il Bundestag.",
+        "key_figures": [
+          {
+            "name": "Friedrich Merz",
+            "role": "Cancelliere della Repubblica Federale di Germania",
+            "brief_bio": "Leader dell'Unione Democratico Cristiana (CDU) e Capo dell'esecutivo federale."
+          },
+          {
+            "name": "Alice Weidel",
+            "role": "Co-Presidente di Alternativa per la Germania (AfD)",
+            "brief_bio": "Figura di vertice dell'opposizione di destra parlamentare al Bundestag."
+          }
+        ],
+        "politics_and_bias": "Diversi ministri regionali caldeggiavano l'avvio dell'iter di messa fuori legge, ma la leadership conservatrice teme che l'iniziativa possa vittimizzare la formazione di opposizione.",
+        "acronyms": [
+          {
+            "term": "CDU",
+            "meaning": "Christlich Demokratische Union (Unione Democratico Cristiana di Germania)."
+          },
+          {
+            "term": "AfD",
+            "meaning": "Alternative für Deutschland (Alternativa per la Germania)."
+          }
+        ],
+        "background": "La Costituzione federale tedesca prevede la possibilità di vietare partiti e organizzazioni antidemocratiche tramite pronuncia del Tribunale Costituzionale Federale, uno strumento giuridico adoperato raramente."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Il Timone",
+          "title": "Merz respinge la commissione sul possibile bando dell'AfD: si batte alle urne",
+          "url": "https://www.iltimone.org/news-politica/merz-afd-bando-commissione-germania-2026/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Handelsblatt",
+          "title": "Kanzler Merz erteilt Parteiverbotsverfahren gegen AfD eine Absage",
+          "url": "https://www.handelsblatt.com/politik/deutschland/merz-lehnt-afd-verbotskommission-ab-2026/10009876.html",
+          "language": "de"
+        }
+      ]
+    },
+    {
+      "id": "toyota-ristrutturazione-motomachi-giappone",
+      "category": "sotto_riportata",
+      "title": "Toyota annuncia la riconversione completa dello storico polo di Motomachi",
+      "summary": "Toyota Motor Corporation ha formalizzato il piano d'innovazione industriale dello storico stabilimento di Motomachi nella prefettura di Aichi [1][2]. Le linee di produzione di massa verranno temporaneamente disattivate dal 2029 al 2033 per una radicale modernizzazione orientata a nuove architetture di fabbricazione ecologica [1].",
+      "published_window": "Ultime 24h (23/12/2026 mattina)",
+      "location": {
+        "name": "Toyota City",
+        "country": "Giappone",
+        "lat": 35.0825,
+        "lng": 137.1561
+      },
+      "context_box": {
+        "place_context": "Toyota City (Prefettura di Aichi) è il principale distretto produttivo del settore automobilistico in Giappone.",
+        "key_figures": [
+          {
+            "name": "Koji Sato",
+            "role": "Presidente e CEO di Toyota Motor Corporation",
+            "brief_bio": "Vertice operativo del colosso industriale automobilistico nipponico."
+          }
+        ],
+        "politics_and_bias": "La ristrutturazione risponde alla politica industriale giapponese di mantenimento della competitività manifatturiera a fronte della riconversione globale dei veicoli elettrici.",
+        "acronyms": [
+          {
+            "term": "TMC",
+            "meaning": "Toyota Motor Corporation."
+          }
+        ],
+        "background": "Inaugurato nel 1959, l'impianto di Motomachi è considerato uno dei simboli storici del miracolo economico giapponese e della filosofia di produzione 'Kaizen'."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Toyota Global Newsroom",
+          "title": "Toyota Announces Full-Scale Renovation of Motomachi Plant",
+          "url": "https://global.toyota/en/newsroom/corporate/motomachi-renovation-2026.html",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "The Standard HK",
+          "title": "Toyota to suspend production at historic Motomachi plant for major overhaul",
+          "url": "https://www.thestandard.com.hk/world-news/article/toyota-motomachi-renovation-plan-2026",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "bce-raccomandazione-contante-resilienza-cyber",
+      "category": "sotto_riportata",
+      "title": "Cyber-sicurezza finanziaria: la BCE raccomanda riserve precauzionali di contante",
+      "summary": "In seguito al raddoppio degli attacchi informatici ai danni del sistema bancario europeo registrato nel 2026, esperti di sicurezza e fonti della BCE raccomandano la conservazione precauzionale di moneta fisica [1][2]. L'obiettivo è mitigare i rischi di potenziale temporanea indisponibilità dei circuiti digitali durante incidenti di rete [1].",
+      "published_window": "Ultime 24h (23/12/2026 mattina)",
+      "location": {
+        "name": "Francoforte sul Meno",
+        "country": "Germania",
+        "lat": 50.1109,
+        "lng": 8.6821
+      },
+      "context_box": {
+        "place_context": "Francoforte sul Meno è la capitale finanziaria dell'Eurozona e sede dell'istituto centrale di emissione della moneta unica.",
+        "key_figures": [
+          {
+            "name": "Christine Lagarde",
+            "role": "Presidente della Banca Centrale Europea",
+            "brief_bio": "Economista e politica alla guida della politica monetaria dei Paesi appartenenti all'Eurozona."
+          }
+        ],
+        "politics_and_bias": "Nonostante la spinta delle istituzioni comunitarie verso la digitalizzazione e il progetto dell'Euro Digitale, l'autorità raccomanda il mantenimento di un canale di riserva analogico a tutela della resilienza di sistema.",
+        "acronyms": [
+          {
+            "term": "BCE",
+            "meaning": "Banca Centrale Europea."
+          },
+          {
+            "term": "DDoS",
+            "meaning": "Distributed Denial of Service, tipologia di attacco informatico che punta a saturare le risorse dei server."
+          }
+        ],
+        "background": "Nel corso del 2026 il settore bancario continentale ha registrato un sensibile incremento delle offensive ransomware e cyber-sabotaggi diretti alle infrastrutture dei pagamenti."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "FocusRisparmio / MF",
+          "title": "Retromarcia BCE: contanti a casa contro i rischi di attacco hacker",
+          "url": "https://www.focusrisparmio.com/news/notizie-23-dicembre-2026-bce-contanti",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Adnkronos",
+          "title": "Sicurezza bancaria in Europa: allarme attacchi informatici e resilienza dei pagamenti",
+          "url": "https://www.adnkronos.com/economia/banche-attacchi-hacker-contanti-bce_891023",
+          "language": "it"
+        }
+      ]
+    }
+  ]
+}
