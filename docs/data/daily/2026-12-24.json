@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-24",
+  "confirmed_date_banner": "Data confermata: 24/12/2026. Solo notizie 23/12/2026 – 24/12/2026.",
+  "edition_summary": "Nelle ultime 24 ore la diplomazia internazionale segna l'avvio della tregua natalizia in Ucraina e la proroga dell'accordo commerciale tra Stati Uniti e Cina. Sul fronte interno italiano la Manovra 2027 approda al Senato, mentre dall'America Latina e dal Medio Oriente giungono notizie di gravi crisi umanitarie e militati sotto-riportate.",
+  "generated_at": "2026-12-24T06:21:08+01:00",
+  "model": "gemini-3.5-flash",
+  "events": [
+    {
+      "id": "tregua-natale-ucraina-russia-2026",
+      "category": "esteri",
+      "title": "In vigore la tregua natalizia di 48 ore in Ucraina tra diplomazia e attacchi della vigilia",
+      "summary": "Dalla mezzanotte di Mosca del 24 dicembre è scattata la prima tregua di 48 ore tra Russia e Ucraina [1]. L'intesa, sollecitata dalla diplomazia statunitense, è stata preceduta da intensi raid su Kiev e Zaporizhzhia, scatenando la dura reazione della Casa Bianca e gli appelli della Santa Sede per una pace duratura [1][2].",
+      "published_window": "24/12/2026 mattina",
+      "location": {
+        "name": "Kiev",
+        "country": "Ucraina",
+        "lat": 50.4501,
+        "lng": 30.5234
+      },
+      "context_box": {
+        "place_context": "Capitale dell'Ucraina e centro politico amministrativo maggiormente esposto ai raid missilistici e alle trattative diplomatiche di pace.",
+        "key_figures": [
+          {
+            "name": "Donald Trump",
+            "role": "Presidente degli Stati Uniti d'America",
+            "brief_bio": "Promotore dell'iniziativa diplomatica per la tregua di Natale tra Mosca e Kiev."
+          },
+          {
+            "name": "Volodymyr Zelensky",
+            "role": "Presidente dell'Ucraina",
+            "brief_bio": "Capo di Stato ucraino impegnato nei colloqui con i leader internazionali e la Santa Sede."
+          }
+        ],
+        "politics_and_bias": "La tregua riflette le pressioni della nuova amministrazione statunitense per congelare il conflitto, sollevando riserve da parte di chi teme un riposizionamento tattico russo.",
+        "acronyms": [
+          {
+            "term": "CICR",
+            "meaning": "Comitato Internazionale della Croce Rossa, la cui sede a Kiev è stata danneggiata dai raid precedenti al cessate il fuoco."
+          }
+        ],
+        "background": "Dopo quasi quattro anni di conflitto aperto, la diplomazia internazionale ha negoziato una finestra di cessate il fuoco temporaneo strutturata su più festività (Natale cattolico, Capodanno e Natale ortodosso)."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Sky TG24",
+          "title": "Guerra Ucraina Russia, in vigore tregua di Natale. Trump: 'Rispetto per impegni presi'",
+          "url": "https://tg24.sky.it/mondo/2026/12/24/guerra-russia-ucraina-diretta",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Xinhua News Agency",
+          "title": "Xinhua world news summary at 0030 GMT, Dec. 24",
+          "url": "https://english.news.cn/20261224/summary.html",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "proroga-tregua-commerciale-usa-cina",
+      "category": "esteri",
+      "title": "Stati Uniti e Cina concordano la proroga di sei mesi della tregua sui dazi commerciali",
+      "summary": "Washington e Pechino hanno confermato ufficialmente il prolungamento fino al 10 luglio 2027 dell'accordo per evitare l'escalation tariffaria reciproca [1]. La notizia è giunta al termine di negoziati bilaterali sul commercio globale, rassicurando i mercati asiatici ed occidentali [1][2].",
+      "published_window": "24/12/2026 mattina",
+      "location": {
+        "name": "Pechino",
+        "country": "Cina",
+        "lat": 39.9042,
+        "lng": 116.4074
+      },
+      "context_box": {
+        "place_context": "Sede del Ministero del Commercio della Repubblica Popolare Cinese che ha ufficializzato la proroga dell'accordo.",
+        "key_figures": [
+          {
+            "name": "Scott Bessent",
+            "role": "Segretario al Tesoro degli Stati Uniti",
+            "brief_bio": "Negoziatore chiave dell'amministrazione statunitense sulle relazioni commerciali ed economiche internazionali."
+          }
+        ],
+        "politics_and_bias": "La decisione riflette la volontà pragmatica di entrambe le superpotenze di stabilizzare la crescita economica interna ed evitare shock sulle catene di fornitura globali.",
+        "acronyms": [
+          {
+            "term": "PIL",
+            "meaning": "Prodotto Interno Lordo, indicatore economico primario influenzato direttamente dal commercio bilaterale Usa-Cina."
+          }
+        ],
+        "background": "La disputa sui dazi e sulle restrizioni tecnologiche ha caratterizzato le relazioni bilaterali per anni; l'accordo estende una moratoria temporanea concordata nei mesi scorsi."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Associated Press",
+          "title": "Asian shares advance on US-China trade truce extension and a rally by US stocks",
+          "url": "https://apnews.com/article/financial-markets-us-china-trade-truce-2026",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "ANSA",
+          "title": "Bessent, 'Usa e Cina prorogano la tregua commerciale fino al 10 luglio 2027'",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/23/usa-cina-tregua-commerciale-proroga.html",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "manovra-2027-approdo-senato",
+      "category": "italia",
+      "title": "La Legge di Bilancio 2027 approda al Senato dopo la prima approvazione della Camera",
+      "summary": "In seguito al via libera di Montecitorio ottenuto il 22 dicembre, il testo della Manovra economica 2027 è stato incardinato ufficialmente a Palazzo Madama [1]. L'esame del disegno di legge prosegue a tappe forzate per garantire il completamento dell'iter parlamentare prima della fine dell'anno [1][2].",
+      "published_window": "23/12/2026 sera",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.8919,
+        "lng": 12.5113
+      },
+      "context_box": {
+        "place_context": "Capitale d'Italia e sede del Parlamento italiano dove si discute e si approva la legge di bilancio dello Stato.",
+        "key_figures": [
+          {
+            "name": "Giorgia Meloni",
+            "role": "Presidente del Consiglio dei Ministri",
+            "brief_bio": "Capo del governo italiano sostenuto dalla coalizione di centrodestra responsabile dell'impostazione finanziaria."
+          }
+        ],
+        "politics_and_bias": "La maggioranza punta al blindaggio del testo per evitare l'esercizio provvisorio, mentre le opposizioni criticano i tagli alla spesa e i tempi ristretti per il dibattito in aula.",
+        "acronyms": [
+          {
+            "term": "DDL",
+            "meaning": "Disegno Di Legge, la proposta normativa presentata dall'esecutivo attualmente all'esame del Senato."
+          }
+        ],
+        "background": "La Manovra 2027 fissa gli obiettivi di finanza pubblica, pressione fiscale e incentivi per le imprese in conformità con i vincoli di bilancio europei."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "MetroToday",
+          "title": "Le decisioni non bastano, il nodo Gaza — MetroZibaldone del 24/12",
+          "url": "https://metrotoday.it/metrozibaldone-20261224-manovra-senato/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Associazione Segretari Comunali e Provinciali",
+          "title": "La Legge di Bilancio 2027 è stata approvata alla Camera",
+          "url": "https://www.segretaricomunali.it/2026/12/24/notizie-24-dicembre-2026/",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "houthi-attacchi-infrastrutture-arabia-saudita",
+      "category": "sotto_riportata",
+      "title": "Gli Houthi rivendicano tre raid contro raffinerie e centrali elettriche in Arabia Saudita",
+      "summary": "Il portavoce militare del movimento Houthi ha dichiarato l'avvenuta esecuzione di tre attacchi con droni e missili contro la raffineria di Yanbu e la centrale elettrica di Riad [1]. I raid arrivano in ritorsione ai bombardamenti aerei condotti dalla coalizione saudita a Sana'a [1][2].",
+      "published_window": "24/12/2026 mattina",
+      "location": {
+        "name": "Riad",
+        "country": "Arabia Saudita",
+        "lat": 24.7136,
+        "lng": 46.6753
+      },
+      "context_box": {
+        "place_context": "Capitale del Regno dell'Arabia Saudita e polo energetico-industriale strategico per la produzione petrolifera globale.",
+        "key_figures": [
+          {
+            "name": "Yahya Saree",
+            "role": "Portavoce militare del movimento Houthi",
+            "brief_bio": "Generale yemenita responsabile dell'annuncio delle operazioni militari e strategiche dell'organizzazione."
+          }
+        ],
+        "politics_and_bias": "La ripresa delle ostilità transfrontaliere rischia di compromettere la fragile tregua regionale in Medio Oriente e aumenta le tensioni sul prezzo del greggio.",
+        "acronyms": [
+          {
+            "term": "ANSA",
+            "meaning": "Agenzia Nazionale Stampa Associata, primaria agenzia di informazione italiana."
+          }
+        ],
+        "background": "Il conflitto in Yemen vede contrapposti da anni gli insorti Houthi legati all'Iran e la coalizione a guida saudita a sostegno del governo riconosciuto."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "EspansioneTV (ANSA)",
+          "title": "Houthi, 'a segno tre attacchi contro l'Arabia Saudita'",
+          "url": "https://espansionetv.it/2026/12/24/houthi-a-segno-tre-attacchi-contro-larabia-saudita/",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Xinhua News Agency",
+          "title": "One killed, 11 wounded in Saudi airstrikes on Yemeni capital Sanaa and Taiz",
+          "url": "https://english.news.cn/20261224/yemen-saudi-attacks.html",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "peru-frana-interoceanica-puno-vittime",
+      "category": "sotto_riportata",
+      "title": "Perù: sale a 54 morti il bilancio della devastante frana sull'autostrada a Puno",
+      "summary": "Le autorità di soccorso peruviane hanno aggiornato a 54 vittime il bilancio della colata di fango che ha travolto diversi autoveicoli lungo la rotta Interoceanica PE-34B [1]. Le operazioni di soccorso nella regione montuosa di Puno proseguono tra enormi difficoltà logistiche [1].",
+      "published_window": "24/12/2026 mattina",
+      "location": {
+        "name": "Puno",
+        "country": "Perù",
+        "lat": -15.8402,
+        "lng": -70.0219
+      },
+      "context_box": {
+        "place_context": "Regione delle Ande sud-orientali del Perù attraversata dall'arteria stradale di collegamento transcontinentale.",
+        "key_figures": [
+          {
+            "name": "Responsabile COER Puno",
+            "role": "Coordinatore della protezione civile regionale",
+            "brief_bio": "Funzionario a capo delle operazioni di emergenza e ricerca dei dispersi dopo la frana."
+          }
+        ],
+        "politics_and_bias": "Il disastro riaccende le polemiche sulla sicurezza e sulla scarsa manutenzione delle infrastrutture viarie nelle regioni interne periferiche del Paese.",
+        "acronyms": [
+          {
+            "term": "COER",
+            "meaning": "Centro de Operaciones de Emergencia Regional, l'organismo statale peruviano di risposta alle calamità."
+          }
+        ],
+        "background": "Le forti piogge stagionali causano frequentemente smottamenti nelle zone andine del Perù, mettendo a rischio la viabilità sulle grandi arterie di comunicazione."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Xinhua News Agency",
+          "title": "Death toll from Peru mudslide rises to 54 in Puno region",
+          "url": "https://english.news.cn/20261224/peru-mudslide-death-toll.html",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "MetroToday",
+          "title": "Notizie dal mondo: disastro naturale lungo la Carretera Interoceánica",
+          "url": "https://metrotoday.it/peru-frana-puno-20261224/",
+          "language": "it"
+        }
+      ]
+    }
+  ]
+}

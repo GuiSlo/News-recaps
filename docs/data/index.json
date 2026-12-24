@@ -1,8 +1,14 @@
 {
-  "updated_at": "2026-12-23T06:21:26+01:00",
-  "latest_daily": "2026-12-23",
+  "updated_at": "2026-12-24T06:21:08+01:00",
+  "latest_daily": "2026-12-24",
   "latest_weekly": "2026-12-20",
   "daily": [
+    {
+      "date": "2026-12-24",
+      "path": "data/daily/2026-12-24.json",
+      "summary": "Nelle ultime 24 ore la diplomazia internazionale segna l'avvio della tregua natalizia in Ucraina e la proroga dell'accordo commerciale tra Stati Uniti e Cina. Sul fronte interno italiano la Manovra 2027 approda al Senato, mentre dall'America Latina e dal Medio Oriente giungono notizie di gravi crisi umanitarie e militati sotto-riportate.",
+      "count": 5
+    },
     {
       "date": "2026-12-23",
       "path": "data/daily/2026-12-23.json",
