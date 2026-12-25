@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-25",
+  "confirmed_date_banner": "Data confermata: 25/12/2026. Solo notizie 24/12/2026 – 25/12/2026.",
+  "edition_summary": "La rassegna stampa del 25 dicembre 2026 evidenzia l'entrata in vigore della tregua temporanea di Natale in Ucraina e l'avvio di importanti manovre diplomatiche e infrastrutturali internazionali, dalla riapertura del principale aeroporto della Libia alle rinnovate tensioni nello Stretto di Taiwan e nei Caraibi.",
+  "generated_at": "2026-12-25T06:21:36+01:00",
+  "model": "gemini-3.5-flash",
+  "events": [
+    {
+      "id": "meloni-visita-contingente-bosnia-sarajevo",
+      "category": "italia",
+      "title": "Meloni in visita al contingente italiano della missione EUFOR in Bosnia",
+      "summary": "La presidente del Consiglio Giorgia Meloni si è recata in visita alla base di Camp Butmir a Sarajevo per portare gli auguri natalizi ai militari italiani impiegati nelle missioni EUFOR Althea e NATO [1][2]. Durante la visita si è collegata in videoconferenza con tutti i contingenti italiani operativi all'estero, sottolineando la rilevanza strategica della stabilità nei Balcani occidentali [1].",
+      "published_window": "Ultime 24h (24/12/2026 pomeriggio - 25/12/2026 mattina)",
+      "location": {
+        "name": "Sarajevo",
+        "country": "Bosnia ed Erzegovina",
+        "lat": 43.8563,
+        "lng": 18.4131
+      },
+      "context_box": {
+        "place_context": "Camp Butmir a Sarajevo è il quartiere generale della forza di mantenimento della pace dell'Unione Europea (EUFOR Althea) e della presenza NATO nell'area balcanica.",
+        "key_figures": [
+          {
+            "name": "Giorgia Meloni",
+            "role": "Presidente del Consiglio dei Ministri dell'Italia",
+            "brief_bio": "Capo del governo italiano in carica dal 2022 e leader di Fratelli d'Italia."
+          },
+          {
+            "name": "Maurizio Fronda",
+            "role": "Generale di Divisione e Comandante di EUFOR Althea",
+            "brief_bio": "Alto ufficiale dell'Esercito Italiano alla guida della missione europea di pace nei Balcani."
+          }
+        ],
+        "politics_and_bias": "La presenza militare italiana nei Balcani gode di un ampio consenso bipartisan in Parlamento, in quanto considerata prioritaria per la sicurezza e la stabilità dell'Adriatico.",
+        "acronyms": [
+          {
+            "term": "EUFOR",
+            "meaning": "European Union Force, forza di pace militare a guida UE operante in Bosnia ed Erzegovina."
+          }
+        ],
+        "background": "L'operazione EUFOR Althea garantisce il rispetto degli accordi di pace di Dayton del 1995 e il mantenimento della stabilità istituzionale nella regione balcanica."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "La Sicilia",
+          "title": "Meloni a Sarajevo per Natale in visita ai militari italiani: 'La pace si difende anche con la forza'",
+          "url": "https://lasicilia.it",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Askanews",
+          "title": "Meloni a Sarajevo visita il contingente italiano in Bosnia-Erzegovina",
+          "url": "https://askanews.it",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "tregua-natale-ucraina-colloqui-trump",
+      "category": "esteri",
+      "title": "Entra in vigore la tregua natalizia in Ucraina e i colloqui USA-Mosca-Kiev",
+      "summary": "È entrato ufficialmente in vigore il cessate il fuoco temporaneo di 48 ore in Ucraina concordato per il periodo natalizio [1][2]. Il presidente statunitense Donald Trump ha confermato di aver avuto colloqui con Vladimir Putin e Volodymyr Zelensky per sollecitare il rispetto della tregua in vista dei successivi passaggi diplomatici [1].",
+      "published_window": "Ultime 24h (24/12/2026 sera - 25/12/2026 mattina)",
+      "location": {
+        "name": "Kiev",
+        "country": "Ucraina",
+        "lat": 50.4501,
+        "lng": 30.5234
+      },
+      "context_box": {
+        "place_context": "La capitale ucraina rappresenta il centro politico e decisionale da cui si coordinano le attività di difesa e i negoziati di pace.",
+        "key_figures": [
+          {
+            "name": "Donald Trump",
+            "role": "Presidente degli Stati Uniti d'America",
+            "brief_bio": "Quarantasettesimo presidente degli Stati Uniti d'America."
+          },
+          {
+            "name": "Volodymyr Zelensky",
+            "role": "Presidente dell'Ucraina",
+            "brief_bio": "Capo di Stato ucraino in carica dall'inizio del conflitto iniziato nel 2022."
+          }
+        ],
+        "politics_and_bias": "La diplomazia statunitense punta a sospensioni temporanee dei combattimenti per valutare la disponibilità delle parti a un accordo quadro duraturo.",
+        "acronyms": [
+          {
+            "term": "CICR",
+            "meaning": "Comitato Internazionale della Croce Rossa, organizzazione umanitaria neutrale."
+          }
+        ],
+        "background": "La proposta di tregue festive concordate punta a ridurre l'impatto dei raid sulla popolazione civile e sulle infrastrutture energetiche durante la stagione invernale."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "ANSA",
+          "title": "Trump, 'parlato con Putin e Zelensky, speriamo che accordo regga'",
+          "url": "https://www.ansa.it",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Al Jazeera",
+          "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+          "url": "https://www.aljazeera.com",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "tensioni-usa-cuba-dichiarazioni-trump-onu",
+      "category": "esteri",
+      "title": "Trump ammonisce L'Avana sulle armi e Cuba ribadisce la propria sovranità",
+      "summary": "Il presidente statunitense Donald Trump ha dichiarato che Cuba si trova in estrema debolezza e che gli USA non tollereranno presenze militari nell'isola capaci di minacciare la sicurezza americana [1]. L'ambasciatore cubano all'ONU ha risposto affermando che non esiste alcuna giustificazione per azioni ostili e che L'Avana difenderà il proprio diritto internazionale [2].",
+      "published_window": "Ultime 24h (24/12/2026 notte - 25/12/2026 mattina)",
+      "location": {
+        "name": "L'Avana",
+        "country": "Cuba",
+        "lat": 23.1136,
+        "lng": -82.3666
+      },
+      "context_box": {
+        "place_context": "L'isola caraibica dista circa 150 km dalle coste della Florida ed è da decenni al centro delle tensioni geopolitiche con Washington.",
+        "key_figures": [
+          {
+            "name": "Marco Rubio",
+            "role": "Segretario di Stato degli Stati Uniti d'America",
+            "brief_bio": "Capo della diplomazia americana con diretta supervisione sulla politica verso l'America Latina."
+          },
+          {
+            "name": "Ernesto Soberón Guzmán",
+            "role": "Rappresentante Permanente di Cuba presso le Nazioni Unite",
+            "brief_bio": "Diplomatico caraibico incaricato di difendere la posizione cubana nei consessi internazionali."
+          }
+        ],
+        "politics_and_bias": "L'amministrazione USA mantiene una linea di massima pressione economica e diplomatica, mentre L'Avana denuncia violazioni del diritto d'autodeterminazione.",
+        "acronyms": [
+          {
+            "term": "ONU",
+            "meaning": "Organizzazione delle Nazioni Unite."
+          }
+        ],
+        "background": "Le relazioni tra Washington e L'Avana vedono periodici inasprimenti legati alla sicurezza nell'emisfero occidentale e al regime sanzionatorio commerciale."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "ANSA",
+          "title": "Trump, 'Cuba non deve avere armi, nulla che possa minacciare minimamente gli Usa'",
+          "url": "https://www.ansa.it",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "La Gazzetta del Mezzogiorno",
+          "title": "L'Avana, 'Trump? Noi siamo pronti ad affrontarlo, nessuno pensa a scappare'",
+          "url": "https://www.lagazzettadelmezzogiorno.it",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "taiwan-esercitazioni-marittime-cina-navigazione",
+      "category": "esteri",
+      "title": "Taiwan respinge i pattugliamenti della Cina e sollecita la navigazione autonoma",
+      "summary": "Le autorità marittime di Taiwan hanno invitato i navigli commerciali in transito nell'area orientale dell'isola a ignorare le direttive di controllo del traffico emanate da Pechino [1][2]. L'iniziativa segue il lancio da parte della Cina di operazioni straordinarie di pattugliamento e soccorso nello Stretto [1].",
+      "published_window": "Ultime 24h (24/12/2026 sera - 25/12/2026 mattina)",
+      "location": {
+        "name": "Taipei",
+        "country": "Taiwan",
+        "lat": 25.033,
+        "lng": 121.5654
+      },
+      "context_box": {
+        "place_context": "Lo Stretto di Taiwan è uno dei corridoi marittimi di navigazione commerciale e strategica più frequentati del pianeta.",
+        "key_figures": [
+          {
+            "name": "Lai Ching-te",
+            "role": "Presidente di Taiwan",
+            "brief_bio": "Leader dell'amministrazione democratica taiwanese."
+          }
+        ],
+        "politics_and_bias": "Pechino considera Taiwan parte inalienabile del proprio territorio, mentre Taipei e gli alleati occidentali sostengono lo status quo e la libertà di navigazione commerciale.",
+        "acronyms": [
+          {
+            "term": "UNCLOS",
+            "meaning": "Convenzione delle Nazioni Unite sul diritto del mare."
+          }
+        ],
+        "background": "Le manovre cinesi giungono in risposta all'avvio di consultazioni sui confini marittimi condotte da Paesi vicini nell'area del Pacifico occidentale."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Reuters",
+          "title": "Taiwan condemns China maritime drills, urges ships to disregard orders",
+          "url": "https://www.reuters.com",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Internazionale",
+          "title": "Taiwan condanna le esercitazioni navali della Cina ed esorta le proprie navi a ignorare gli ordini",
+          "url": "https://www.internazionale.it",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "riapertura-aeroporto-internazionale-tripoli-libia",
+      "category": "sotto_riportata",
+      "title": "La Libia riapre l'Aeroporto Internazionale di Tripoli dopo 12 anni di blocco",
+      "summary": "Il Governo di Unità Nazionale della Libia ha riaperto ufficialmente ai voli commerciali l'Aeroporto Internazionale di Tripoli, rimasto chiuso dal 2014 a causa delle ostilità belligeranti [1][2]. Il premier Abdulhamid Dbeibah ha presenziato all'inaugurazione del Terminal 1 e annunciato la costruzione del Terminal 2 per incrementare la ricettività dello scalo [1].",
+      "published_window": "Ultime 24h (24/12/2026 pomeriggio - 25/12/2026 mattina)",
+      "location": {
+        "name": "Tripoli",
+        "country": "Libia",
+        "lat": 32.8872,
+        "lng": 13.1913
+      },
+      "context_box": {
+        "place_context": "L'infrastruttura aeroportuale sorge a circa 25 km a sud della capitale ed era stata distrutta durante i combattimenti fra fazioni nel 2014.",
+        "key_figures": [
+          {
+            "name": "Abdulhamid Dbeibah",
+            "role": "Primo Ministro del Governo di Unità Nazionale della Libia",
+            "brief_bio": "Capo del governo riconosciuto dalla comunità internazionale con sede a Tripoli."
+          }
+        ],
+        "politics_and_bias": "La riapertura dello scalo mira a rilanciare l'economia e proiettare un'immagine di stabilizzazione istituzionale nella Tripolitania.",
+        "acronyms": [
+          {
+            "term": "GNU",
+            "meaning": "Government of National Unity, Governo di Unità Nazionale libico riconosciuto dall'ONU."
+          }
+        ],
+        "background": "Dal 2014 il traffico aereo della capitale libica era stato deviato sul più piccolo scalo militare e civile di Mitiga."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Reuters",
+          "title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure",
+          "url": "https://www.reuters.com",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Al Jazeera",
+          "title": "Libya reopens Tripoli International Airport after 12 years of closure",
+          "url": "https://www.aljazeera.com",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "scontri-violenti-taiz-yemen-houthi-governo",
+      "category": "sotto_riportata",
+      "title": "Violenti scontri nel governatorato di Taiz in Yemen tra governativi e Houthi",
+      "summary": "Intensi combattimenti e raid aerei sono stati registrati nel governatorato di Taiz, nel sud-ovest dello Yemen, lungo le posizioni di scontro tra le forze dell'esercito governativo e i ribelli Houthi [1][2]. I comandi militari hanno riferito di scontri sia sul fronte orientale sia su quello occidentale con pesanti bilanci operativi [1].",
+      "published_window": "Ultime 24h (24/12/2026 sera - 25/12/2026 mattina)",
+      "location": {
+        "name": "Taiz",
+        "country": "Yemen",
+        "lat": 13.5789,
+        "lng": 44.0219
+      },
+      "context_box": {
+        "place_context": "Taiz è una città strategica situata tra le alture interne e la costa del Mar Rosso, parzialmente assediata da anni.",
+        "key_figures": [
+          {
+            "name": "Turki al-Maliki",
+            "role": "Portavoce della Coalizione a guida saudita",
+            "brief_bio": "Ufficiale responsabile delle comunicazioni militari dell'alleanza a sostegno del governo yemenita."
+          }
+        ],
+        "politics_and_bias": "Il conflitto in Yemen contrappone il Governo internazionalmente riconosciuto alle milizie Ansar Allah (Houthi), con ripercussioni sulla sicurezza della navigazione nel Mar Rosso.",
+        "acronyms": [
+          {
+            "term": "PLC",
+            "meaning": "Presidential Leadership Council, il Consiglio direttivo presidenziale dello Yemen."
+          }
+        ],
+        "background": "Il governatorato di Taiz è uno dei principali teatri di scontro di lungo corso nel Paese caraibico-arabo, con rilevanti conseguenze sulla popolazione civile."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "ANSA",
+          "title": "Media, 'violenti scontri a Taiz in Yemen tra Houthi e coalizione saudita'",
+          "url": "https://www.ansa.it",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Corriere delle Alpi",
+          "title": "Violenti scontri a Taiz in Yemen tra Houthi e coalizione saudita",
+          "url": "https://corrierealpi.gelocal.it",
+          "language": "it"
+        }
+      ]
+    }
+  ]
+}

@@ -1,8 +1,14 @@
 {
-  "updated_at": "2026-12-24T06:21:08+01:00",
-  "latest_daily": "2026-12-24",
+  "updated_at": "2026-12-25T06:21:36+01:00",
+  "latest_daily": "2026-12-25",
   "latest_weekly": "2026-12-20",
   "daily": [
+    {
+      "date": "2026-12-25",
+      "path": "data/daily/2026-12-25.json",
+      "summary": "La rassegna stampa del 25 dicembre 2026 evidenzia l'entrata in vigore della tregua temporanea di Natale in Ucraina e l'avvio di importanti manovre diplomatiche e infrastrutturali internazionali, dalla riapertura del principale aeroporto della Libia alle rinnovate tensioni nello Stretto di Taiwan e nei Caraibi.",
+      "count": 6
+    },
     {
       "date": "2026-12-24",
       "path": "data/daily/2026-12-24.json",
