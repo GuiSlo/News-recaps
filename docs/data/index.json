@@ -1,8 +1,14 @@
 {
-  "updated_at": "2026-12-25T06:21:36+01:00",
-  "latest_daily": "2026-12-25",
+  "updated_at": "2026-12-26T06:21:22+01:00",
+  "latest_daily": "2026-12-26",
   "latest_weekly": "2026-12-20",
   "daily": [
+    {
+      "date": "2026-12-26",
+      "path": "data/daily/2026-12-26.json",
+      "summary": "Nelle ultime 24 ore la fine della breve tregua natalizia ha fatto riprendere gli attacchi missilistici sull'Ucraina, mentre in Europa del Nord la Finlandia ha confermato l'abbattimento di un missile russo. Crescono inoltre le tensioni navali tra USA e Cuba e si registra una grave tragedia sociale in Nigeria, mentre in Italia prosegue l'iter finale della Manovra al Senato.",
+      "count": 6
+    },
     {
       "date": "2026-12-25",
       "path": "data/daily/2026-12-25.json",

@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-26",
+  "confirmed_date_banner": "Data confermata: 26/12/2026. Solo notizie 25/12/2026 – 26/12/2026.",
+  "edition_summary": "Nelle ultime 24 ore la fine della breve tregua natalizia ha fatto riprendere gli attacchi missilistici sull'Ucraina, mentre in Europa del Nord la Finlandia ha confermato l'abbattimento di un missile russo. Crescono inoltre le tensioni navali tra USA e Cuba e si registra una grave tragedia sociale in Nigeria, mentre in Italia prosegue l'iter finale della Manovra al Senato.",
+  "generated_at": "2026-12-26T06:21:22+01:00",
+  "model": "gemini-3.5-flash",
+  "events": [
+    {
+      "id": "manovra-bilancio-senato-scadenza-emendamenti",
+      "category": "italia",
+      "title": "Manovra 2027: al Senato il termine emendamenti verso la fiducia finale",
+      "summary": "Il Senato italiano ha fissato la scadenza per la presentazione degli emendamenti al disegno di legge di Bilancio da 26 miliardi di euro per la giornata di domenica [1]. Il testo, licenziato dalla Camera, approderà in aula dove il governo conta di porre la fiducia per licenziare il provvedimento entro il 29 dicembre [2].",
+      "published_window": "Ultime 24h (25/12/2026 sera – 26/12/2026 mattina)",
+      "location": {
+        "name": "Roma",
+        "country": "Italia",
+        "lat": 41.9028,
+        "lng": 12.4964
+      },
+      "context_box": {
+        "place_context": "Roma è la capitale d'Italia e sede del Senato della Repubblica a Palazzo Madama.",
+        "key_figures": [
+          {
+            "name": "Giancarlo Giorgetti",
+            "role": "Ministro dell'Economia e delle Finanze",
+            "brief_bio": "Esponente della Lega, guida il dicastero economico garantendo il rispetto dei saldi di bilancio concordati con l'UE."
+          }
+        ],
+        "politics_and_bias": "La maggioranza di centrodestra punta a blindare il provvedimento per rispettare le scadenze di fine anno, mentre l'opposizione critica la concentrazione delle risorse e l'uso ripetuto della fiducia.",
+        "acronyms": [
+          {
+            "term": "IRPEF",
+            "meaning": "Imposta sul Reddito delle Persone Fisiche, la principale imposta diretta del sistema fiscale italiano."
+          }
+        ],
+        "background": "La legge di Bilancio definisce la manovra economica dello Stato per il triennio successivo e necessita di approvazione perentoria entro il 31 dicembre per evitare l'esercizio provvisorio."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Quotidiano Nazionale",
+          "title": "Manovra, cosa cambia su pensioni, Irpef, giovani e bonus",
+          "url": "https://www.quotidiano.net",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "ANSA",
+          "title": "Eventi e scadenze sulla legge di Bilancio al Senato",
+          "url": "https://www.ansa.it",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "sciopero-commercio-santo-stefano-toscana",
+      "category": "italia",
+      "title": "Toscana, sciopero del commercio a Santo Stefano contro le aperture festive",
+      "summary": "Nella giornata del 26 dicembre i sindacati Filcams Cgil e Uiltucs hanno indetto uno sciopero dei lavoratori del commercio in Toscana, concentrando la protesta sul centro commerciale I Gigli [1]. Le sigle sindacali contestano la scelta della grande distribuzione di mantenere aperte le strutture durante la festività di Santo Stefano [2].",
+      "published_window": "Ultime 24h (26/12/2026 mattina)",
+      "location": {
+        "name": "Campi Bisenzio",
+        "country": "Italia",
+        "lat": 43.8242,
+        "lng": 11.1337
+      },
+      "context_box": {
+        "place_context": "Campi Bisenzio ospita 'I Gigli', uno dei parchi commerciali e di retail più grandi del centro Italia.",
+        "key_figures": [
+          {
+            "name": "Maurizio Landini",
+            "role": "Segretario Generale CGIL",
+            "brief_bio": "Leader del principale sindacato confederale italiano, sostenitore dei diritti dei lavoratori nell'ambito del lavoro festivo."
+          }
+        ],
+        "politics_and_bias": "I sindacati sostengono la tutela della conciliazione tra vita familiare e lavoro, mentre le aziende del retail difendono la libertà d'impresa e il servizio ai consumatori durante i ponti festivi.",
+        "acronyms": [
+          {
+            "term": "FILCAMS",
+            "meaning": "Federazione Italiana Lavoratori Commercio, Turismo e Servizi, sindacato di categoria della CGIL."
+          }
+        ],
+        "background": "La liberalizzazione degli orari commerciali introdotta in Italia con il decreto Salva Italia del 2011 permette alle attività di rimanere aperte 365 giorni l'anno senza vincoli comunali."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "CGIL Informazione",
+          "title": "Calendario scioperi: mobilitazione nel commercio a Santo Stefano",
+          "url": "https://www.cgil.it",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "La Nazione",
+          "title": "Aperture a Santo Stefano: la protesta dei sindacati nei centri commerciali",
+          "url": "https://www.lanazione.it",
+          "language": "it"
+        }
+      ]
+    },
+    {
+      "id": "fine-tregua-natale-attacchi-missilistici-kiev",
+      "category": "esteri",
+      "title": "Scaduta la tregua natalizia: la Russia riprende gli attacchi su Kiev",
+      "summary": "Poco dopo lo scadere della cessazione delle ostilità natalizia di 48 ore, le forze russe hanno sferrato nuovi raid missilistici balistici contro la capitale ucraina [1]. Nella notte tra il 25 e il 26 dicembre sono state registrate diverse esplosioni a Kiev a seguito dell'allarme aereo [2].",
+      "published_window": "Ultime 24h (25/12/2026 notte – 26/12/2026 mattina)",
+      "location": {
+        "name": "Kiev",
+        "country": "Ucraina",
+        "lat": 50.4501,
+        "lng": 30.5234
+      },
+      "context_box": {
+        "place_context": "Kiev è la capitale dell'Ucraina, principale centro politico e bersaglio frequente dei sistemi d'attacco a lungo raggio russi.",
+        "key_figures": [
+          {
+            "name": "Volodymyr Zelensky",
+            "role": "Presidente dell'Ucraina",
+            "brief_bio": "Capo di Stato ucraino, guida la resistenza nazionale dall'inizio dell'invasione russa nel 2022."
+          }
+        ],
+        "politics_and_bias": "Entrambe le parti belligeranti si sono scambiate accuse reciproche di violazione formale del cessate il fuoco concordato prima del lancio della nuova offensiva missilistica.",
+        "acronyms": [
+          {
+            "term": "AFP",
+            "meaning": "Agence France-Presse, agenzia di stampa internazionale con sede a Parigi."
+          }
+        ],
+        "background": "La tregua temporanea per le festività natalizie del 2026 era stata concordata tramite canali negoziali indiretti per concedere due giorni di pausa alle zone di combattimento."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "ANSA",
+          "title": "Allarme missilistico ed esplosioni a Kiev poco dopo la fine della tregua",
+          "url": "https://www.ansa.it",
+          "language": "it"
+        },
+        {
+          "index": 2,
+          "name": "Reuters",
+          "title": "Russian missiles target Kyiv after Christmas ceasefire ends",
+          "url": "https://www.reuters.com",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "nave-guerra-usa-avvistata-coste-cuba",
+      "category": "esteri",
+      "title": "Nave da guerra USA avvistata a 12 km da Cuba: si alza la tensione nel Caraibi",
+      "summary": "La nave da guerra della Marina americana USS Hershel 'Woody' Williams è stata filmata a soli 12 chilometri dalle coste settentrionali di Cuba durante il periodo natalizio [1]. L'avvistamento ha intensificato le speculazioni e i timori di un'imminente azione militare statunitense contro l'isola [2].",
+      "published_window": "Ultime 24h (25/12/2026 – 26/12/2026)",
+      "location": {
+        "name": "L'Avana",
+        "country": "Cuba",
+        "lat": 23.1136,
+        "lng": -82.3666
+      },
+      "context_box": {
+        "place_context": "L'isola di Cuba si trova nel Mar dei Caraibi, a breve distanza dalle acque territoriali degli Stati Uniti.",
+        "key_figures": [
+          {
+            "name": "Miguel Díaz-Canel",
+            "role": "Presidente di Cuba",
+            "brief_bio": "Primo segretario del Partito Comunista Cubano e presidente della Repubblica dal 2019."
+          }
+        ],
+        "politics_and_bias": "Washington continua a incrementare la pressione economica e navale nel bacino caraibico, mentre il governo cubano accusa gli USA di condurre manovre intimidatorie e lesive della sovranità.",
+        "acronyms": [
+          {
+            "term": "ESB",
+            "meaning": "Expeditionary Sea Base, classe di navi d'assalto e supporto logistico avanzato della US Navy."
+          }
+        ],
+        "background": "I rapporti tra USA e Cuba sono peggiorati dopo recenti operazioni americane nella regione e il rafforzamento delle misure di blocco energetico e finanziario."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Reuters",
+          "title": "US warship spotted off coast of Cuba amid fears of military action",
+          "url": "https://www.reuters.com",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "The Times of Israel",
+          "title": "US warship spotted off coast of Cuba amid fears of military action",
+          "url": "https://www.timesofisrael.com",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "finlandia-conferma-abbattimento-missile-russo-kh101",
+      "category": "sotto_riportata",
+      "title": "La Finlandia conferma: abbattuto missile da crociera russo nello spazio aereo",
+      "summary": "Il presidente finlandese Alexander Stubb ha dichiarato in conferenza stampa che l'oggetto abbattuto dall'Aeronautica il 23 dicembre era con elevata probabilità un missile da crociera russo Kh-101 [1]. Stubb ha precisato che l'incursione è un fatto grave ma al momento non risulta essere un attacco deliberato contro il Paese NATO [2].",
+      "published_window": "Ultime 24h (25/12/2026 pomeriggio – 26/12/2026)",
+      "location": {
+        "name": "Helsinki",
+        "country": "Finlandia",
+        "lat": 60.1699,
+        "lng": 24.9384
+      },
+      "context_box": {
+        "place_context": "Helsinki è la capitale della Finlandia, nazione del nord Europa con oltre 1.300 km di confine terrestre con la Russia.",
+        "key_figures": [
+          {
+            "name": "Alexander Stubb",
+            "role": "Presidente della Finlandia",
+            "brief_bio": "Capo di Stato finlandese dal 2024, impegnato nel rafforzamento delle difese confinarie dell'Alleanza."
+          }
+        ],
+        "politics_and_bias": "I Paesi baltici e scandinavi sollecitano la NATO ad adottare regole d'ingaggio più rigide contro le violazioni dello spazio aereo, evitando tuttavia un'escalation diretta con Mosca.",
+        "acronyms": [
+          {
+            "term": "NATO",
+            "meaning": "North Atlantic Treaty Organization, alleanza militare difensiva dei Paesi occidentali."
+          }
+        ],
+        "background": "La Finlandia è entrata ufficialmente nella NATO nel 2023, ponendo fine a decenni di neutralità militare a seguito dello scoppio della guerra in Ucraina."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Reuters",
+          "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
+          "url": "https://www.reuters.com",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Associated Press",
+          "title": "Finnish president says it's highly likely downed object was a Russian cruise missile",
+          "url": "https://apnews.com",
+          "language": "en"
+        }
+      ]
+    },
+    {
+      "id": "nigeria-calca-tragica-calabar-falsa-notizia-riso",
+      "category": "sotto_riportata",
+      "title": "Nigeria: 19 morti a Calabar per una calca scatenata da una falsa notizia di aiuti",
+      "summary": "Almeno 19 persone sono rimaste uccise e 12 ferite a Calabar a causa di una calca tra la folla radunatasi a Natale [1]. La tragedia è stata innescata dalla diffusione di un falso annuncio riguardante la distribuzione gratuita di sacchi di riso e aiuti alimentari [2].",
+      "published_window": "Ultime 24h (25/12/2026 sera – 26/12/2026)",
+      "location": {
+        "name": "Calabar",
+        "country": "Nigeria",
+        "lat": 4.9589,
+        "lng": 8.3269
+      },
+      "context_box": {
+        "place_context": "Calabar è la capitale dello Stato di Cross River, situata nella regione costiera sud-orientale della Nigeria.",
+        "key_figures": [
+          {
+            "name": "Bola Tinubu",
+            "role": "Presidente della Nigeria",
+            "brief_bio": "Capo di Stato e di governo della Nigeria, in carica dal maggio 2023."
+          }
+        ],
+        "politics_and_bias": "Le organizzazioni umanitarie denunciano come l'estrema povertà e il carovita spingano le fasce vulnerabili della popolazione ad affollarsi disperatamente in occasione di presunte distribuzioni benefiche.",
+        "acronyms": [
+          {
+            "term": "DW",
+            "meaning": "Deutsche Welle, il servizio pubblico di informazione internazionale della Germania."
+          }
+        ],
+        "background": "La Nigeria sta attraversando una delle peggiori crisi di inflazione e costo della vita degli ultimi decenni dopo le recenti riforme monetarie e sui carburanti."
+      },
+      "sources": [
+        {
+          "index": 1,
+          "name": "Reuters",
+          "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
+          "url": "https://www.reuters.com",
+          "language": "en"
+        },
+        {
+          "index": 2,
+          "name": "Associated Press",
+          "title": "Stampede at Christmas charity event in southern Nigeria leaves at least 19 dead",
+          "url": "https://apnews.com",
+          "language": "en"
+        }
+      ]
+    }
+  ]
+}
